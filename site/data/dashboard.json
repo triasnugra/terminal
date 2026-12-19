@@ -1,8 +1,8 @@
 {
-  "generatedAtUtc": "2026-12-19T05:36:26.145Z",
-  "generatedAtWib": "2026-12-19 12:36",
+  "generatedAtUtc": "2026-12-19T11:25:50.973Z",
+  "generatedAtWib": "2026-12-19 18:25",
   "counts": {
-    "setups": 6417,
+    "setups": 6434,
     "engines": 9
   },
   "commonFromUtc": "2026-10-23T15:58:50.182Z",
@@ -32,8 +32,8 @@
         "warnings": [],
         "cards": 118,
         "failureStreak": 0,
-        "lastOkUtc": "2026-12-19T05:33:53.597Z",
-        "runs": 191,
+        "lastOkUtc": "2026-12-19T11:23:39.309Z",
+        "runs": 192,
         "uptime": 1,
         "newestSetupUtc": "2026-10-19T02:27:09.028Z",
         "forward": {
@@ -68,8 +68,8 @@
         ],
         "cards": 0,
         "failureStreak": 0,
-        "lastOkUtc": "2026-12-19T05:33:53.597Z",
-        "runs": 191,
+        "lastOkUtc": "2026-12-19T11:23:39.309Z",
+        "runs": 192,
         "uptime": 1,
         "newestSetupUtc": null,
         "forward": null
@@ -90,9 +90,9 @@
         ],
         "warnings": [],
         "cards": 0,
-        "failureStreak": 191,
+        "failureStreak": 192,
         "lastOkUtc": null,
-        "runs": 191,
+        "runs": 192,
         "uptime": 0,
         "newestSetupUtc": null,
         "forward": null
@@ -112,8 +112,8 @@
         "warnings": [],
         "cards": 2,
         "failureStreak": 0,
-        "lastOkUtc": "2026-12-19T05:33:53.597Z",
-        "runs": 191,
+        "lastOkUtc": "2026-12-19T11:23:39.309Z",
+        "runs": 192,
         "uptime": 1,
         "newestSetupUtc": "2026-10-21T01:23:57.568Z",
         "forward": {
@@ -148,9 +148,9 @@
           "Extractor belum tersedia untuk sumber ini."
         ],
         "cards": 0,
-        "failureStreak": 191,
+        "failureStreak": 192,
         "lastOkUtc": null,
-        "runs": 191,
+        "runs": 192,
         "uptime": 0,
         "newestSetupUtc": null,
         "forward": null
@@ -168,12 +168,12 @@
         "emptyKind": null,
         "errors": [],
         "warnings": [],
-        "cards": 13,
+        "cards": 14,
         "failureStreak": 0,
-        "lastOkUtc": "2026-12-19T05:33:53.597Z",
-        "runs": 191,
-        "uptime": 0.9057591623036649,
-        "newestSetupUtc": "2026-12-19T05:33:53.885Z",
+        "lastOkUtc": "2026-12-19T11:23:39.309Z",
+        "runs": 192,
+        "uptime": 0.90625,
+        "newestSetupUtc": "2026-12-19T11:23:39.538Z",
         "forward": null
       }
     },
@@ -191,10 +191,10 @@
         "warnings": [],
         "cards": 34,
         "failureStreak": 0,
-        "lastOkUtc": "2026-12-19T05:33:53.597Z",
+        "lastOkUtc": "2026-12-19T11:23:39.309Z",
         "runs": 200,
-        "uptime": 0.935,
-        "newestSetupUtc": "2026-12-19T05:33:53.885Z",
+        "uptime": 0.94,
+        "newestSetupUtc": "2026-12-19T11:23:39.538Z",
         "forward": null
       }
     },
@@ -212,7 +212,7 @@
         "warnings": [],
         "cards": 1428,
         "failureStreak": 0,
-        "lastOkUtc": "2026-12-19T05:33:53.597Z",
+        "lastOkUtc": "2026-12-19T11:23:39.309Z",
         "runs": 200,
         "uptime": 1,
         "newestSetupUtc": "2026-12-19T04:36:51.737Z",
@@ -247,9 +247,9 @@
         ],
         "warnings": [],
         "cards": 0,
-        "failureStreak": 191,
+        "failureStreak": 192,
         "lastOkUtc": null,
-        "runs": 191,
+        "runs": 192,
         "uptime": 0,
         "newestSetupUtc": null,
         "forward": null
@@ -3043,29 +3043,29 @@
       },
       "grok": {
         "summary": {
-          "published": 434,
-          "triggered": 230,
+          "published": 436,
+          "triggered": 231,
           "counts": {
-            "PENDING": 2,
+            "PENDING": 1,
             "TP": 72,
-            "SL": 157,
+            "SL": 158,
             "CANCELLED": 0,
             "EXPIRED": 151,
-            "INVALID": 52,
+            "INVALID": 54,
             "AMBIGUOUS": 0
           },
-          "resolved": 229,
-          "winRate": 0.314410480349345,
+          "resolved": 230,
+          "winRate": 0.3130434782608696,
           "winRateCI95": [
-            0.25775821413324984,
-            0.3771867441559906
+            0.2565978190769944,
+            0.3756318611852003
           ],
-          "expectancyR": -0.14000218922661392,
-          "avgR": -0.14000218922661392,
-          "totalR": -32.06050133289459,
+          "expectancyR": -0.14374131014301994,
+          "avgR": -0.14374131014301994,
+          "totalR": -33.06050133289459,
           "maxDrawdownR": 45.25821048264474,
-          "avgMinutesToEntry": 157.81504420289855,
-          "avgMinutesToResult": 971.7614293304229
+          "avgMinutesToEntry": 157.13230339105337,
+          "avgMinutesToResult": 968.1237792753631
         },
         "byTicker": {
           "ADA": {
@@ -3169,7 +3169,7 @@
             "avgMinutesToResult": 1043.3926929824563
           },
           "DOGE": {
-            "published": 38,
+            "published": 39,
             "triggered": 20,
             "counts": {
               "PENDING": 0,
@@ -3177,7 +3177,7 @@
               "SL": 10,
               "CANCELLED": 0,
               "EXPIRED": 12,
-              "INVALID": 6,
+              "INVALID": 7,
               "AMBIGUOUS": 0
             },
             "resolved": 20,
@@ -3269,7 +3269,7 @@
             "avgMinutesToResult": 1388.7466297101446
           },
           "TAO": {
-            "published": 50,
+            "published": 51,
             "triggered": 28,
             "counts": {
               "PENDING": 0,
@@ -3277,7 +3277,7 @@
               "SL": 20,
               "CANCELLED": 0,
               "EXPIRED": 13,
-              "INVALID": 9,
+              "INVALID": 10,
               "AMBIGUOUS": 0
             },
             "resolved": 28,
@@ -3295,33 +3295,33 @@
           },
           "XRP": {
             "published": 39,
-            "triggered": 20,
+            "triggered": 21,
             "counts": {
-              "PENDING": 1,
+              "PENDING": 0,
               "TP": 6,
-              "SL": 14,
+              "SL": 15,
               "CANCELLED": 0,
               "EXPIRED": 15,
               "INVALID": 3,
               "AMBIGUOUS": 0
             },
-            "resolved": 20,
-            "winRate": 0.3,
+            "resolved": 21,
+            "winRate": 0.2857142857142857,
             "winRateCI95": [
-              0.14547527396899385,
-              0.5189767762289793
+              0.13813675745628204,
+              0.49956773822837586
             ],
-            "expectancyR": -0.0921822760507002,
-            "avgR": -0.0921822760507002,
-            "totalR": -1.843645521014004,
+            "expectancyR": -0.13541169147685733,
+            "avgR": -0.13541169147685733,
+            "totalR": -2.843645521014004,
             "maxDrawdownR": 5.51515151515158,
-            "avgMinutesToEntry": 386.99611083333326,
-            "avgMinutesToResult": 1000.7961108333335
+            "avgMinutesToEntry": 368.57257777777767,
+            "avgMinutesToResult": 959.572577777778
           }
         },
         "byDirection": {
           "LONG": {
-            "published": 229,
+            "published": 231,
             "triggered": 140,
             "counts": {
               "PENDING": 1,
@@ -3329,7 +3329,7 @@
               "SL": 105,
               "CANCELLED": 0,
               "EXPIRED": 64,
-              "INVALID": 25,
+              "INVALID": 27,
               "AMBIGUOUS": 0
             },
             "resolved": 139,
@@ -3347,55 +3347,55 @@
           },
           "SHORT": {
             "published": 205,
-            "triggered": 90,
+            "triggered": 91,
             "counts": {
-              "PENDING": 1,
+              "PENDING": 0,
               "TP": 38,
-              "SL": 52,
+              "SL": 53,
               "CANCELLED": 0,
               "EXPIRED": 87,
               "INVALID": 27,
               "AMBIGUOUS": 0
             },
-            "resolved": 90,
-            "winRate": 0.4222222222222222,
+            "resolved": 91,
+            "winRate": 0.4175824175824176,
             "winRateCI95": [
-              0.32542241309246966,
-              0.525390019773125
+              0.32161134602464436,
+              0.5202302087361358
             ],
-            "expectancyR": 0.19636749037426807,
-            "avgR": 0.19636749037426807,
-            "totalR": 17.673074133684125,
+            "expectancyR": 0.18322059487564973,
+            "avgR": 0.18322059487564973,
+            "totalR": 16.673074133684125,
             "maxDrawdownR": 18,
-            "avgMinutesToEntry": 134.73815185185182,
-            "avgMinutesToResult": 729.9714851851853
+            "avgMinutesToEntry": 133.25863278388275,
+            "avgMinutesToResult": 723.4344569597071
           }
         },
         "byReason": {
           "Break Monday High, deviation, lalu kembali masuk range.": {
             "published": 178,
-            "triggered": 90,
+            "triggered": 91,
             "counts": {
-              "PENDING": 1,
+              "PENDING": 0,
               "TP": 38,
-              "SL": 52,
+              "SL": 53,
               "CANCELLED": 0,
               "EXPIRED": 87,
               "INVALID": 0,
               "AMBIGUOUS": 0
             },
-            "resolved": 90,
-            "winRate": 0.4222222222222222,
+            "resolved": 91,
+            "winRate": 0.4175824175824176,
             "winRateCI95": [
-              0.32542241309246966,
-              0.525390019773125
+              0.32161134602464436,
+              0.5202302087361358
             ],
-            "expectancyR": 0.19636749037426807,
-            "avgR": 0.19636749037426807,
-            "totalR": 17.673074133684125,
+            "expectancyR": 0.18322059487564973,
+            "avgR": 0.18322059487564973,
+            "totalR": 16.673074133684125,
             "maxDrawdownR": 18,
-            "avgMinutesToEntry": 134.73815185185182,
-            "avgMinutesToResult": 729.9714851851853
+            "avgMinutesToEntry": 133.25863278388275,
+            "avgMinutesToResult": 723.4344569597071
           },
           "Deviation + reclaim di Supply / resistance.": {
             "published": 27,
@@ -3420,7 +3420,7 @@
             "avgMinutesToResult": null
           },
           "Sweep + reclaim di Demand / support.": {
-            "published": 25,
+            "published": 27,
             "triggered": 0,
             "counts": {
               "PENDING": 0,
@@ -3428,7 +3428,7 @@
               "SL": 0,
               "CANCELLED": 0,
               "EXPIRED": 0,
-              "INVALID": 25,
+              "INVALID": 27,
               "AMBIGUOUS": 0
             },
             "resolved": 0,
@@ -3778,10 +3778,10 @@
           },
           {
             "period": "2026-12-19",
-            "resolved": 6,
+            "resolved": 7,
             "tp": 3,
-            "sl": 3,
-            "totalR": 6.587617845039095
+            "sl": 4,
+            "totalR": 5.587617845039095
           }
         ],
         "weekly": [
@@ -3843,10 +3843,10 @@
           },
           {
             "period": "2026-W51",
-            "resolved": 34,
+            "resolved": 35,
             "tp": 8,
-            "sl": 26,
-            "totalR": -3.0760540304598276
+            "sl": 27,
+            "totalR": -4.076054030459828
           }
         ],
         "monthly": [
@@ -3866,10 +3866,10 @@
           },
           {
             "period": "2026-12",
-            "resolved": 71,
+            "resolved": 72,
             "tp": 24,
-            "sl": 47,
-            "totalR": 3.909200505839111
+            "sl": 48,
+            "totalR": 2.909200505839111
           }
         ],
         "curve": [
@@ -4788,34 +4788,38 @@
           [
             "2026-12-19T01:42:00.000Z",
             -32.061
+          ],
+          [
+            "2026-12-19T07:49:00.000Z",
+            -33.061
           ]
         ]
       },
       "crypto": {
         "summary": {
-          "published": 2102,
-          "triggered": 1093,
+          "published": 2105,
+          "triggered": 1094,
           "counts": {
-            "PENDING": 112,
+            "PENDING": 111,
             "TP": 191,
-            "SL": 832,
+            "SL": 836,
             "CANCELLED": 0,
             "EXPIRED": 932,
             "INVALID": 35,
             "AMBIGUOUS": 0
           },
-          "resolved": 1023,
-          "winRate": 0.18670576735092864,
+          "resolved": 1027,
+          "winRate": 0.18597857838364168,
           "winRateCI95": [
-            0.1640145001830407,
-            0.21174121520675265
+            0.16336751128226362,
+            0.21093014996850473
           ],
-          "expectancyR": -0.26042707804561416,
-          "avgR": -0.26042707804561416,
-          "totalR": -266.4169008406633,
-          "maxDrawdownR": 270.0941080106158,
-          "avgMinutesToEntry": 822.9418877096708,
-          "avgMinutesToResult": 4148.9805917074145
+          "expectancyR": -0.26330759575527096,
+          "avgR": -0.26330759575527096,
+          "totalR": -270.4169008406633,
+          "maxDrawdownR": 270.4169008406633,
+          "avgMinutesToEntry": 822.1998036410758,
+          "avgMinutesToResult": 4184.884466082457
         },
         "byTicker": {
           "(tidak tersedia)": {
@@ -6394,10 +6398,10 @@
             "avgMinutesToResult": 13013.731075
           },
           "HYPE": {
-            "published": 49,
+            "published": 50,
             "triggered": 24,
             "counts": {
-              "PENDING": 1,
+              "PENDING": 2,
               "TP": 6,
               "SL": 17,
               "CANCELLED": 0,
@@ -6779,26 +6783,26 @@
             "published": 61,
             "triggered": 35,
             "counts": {
-              "PENDING": 4,
+              "PENDING": 2,
               "TP": 5,
-              "SL": 28,
+              "SL": 30,
               "CANCELLED": 0,
               "EXPIRED": 24,
               "INVALID": 0,
               "AMBIGUOUS": 0
             },
-            "resolved": 33,
-            "winRate": 0.15151515151515152,
+            "resolved": 35,
+            "winRate": 0.14285714285714285,
             "winRateCI95": [
-              0.06650359257960956,
-              0.30920213138460484
+              0.06260138804853496,
+              0.2937588030867426
             ],
-            "expectancyR": -0.4673137687411175,
-            "avgR": -0.4673137687411175,
-            "totalR": -15.421354368456878,
-            "maxDrawdownR": 15.421354368456878,
+            "expectancyR": -0.49775298195591083,
+            "avgR": -0.49775298195591083,
+            "totalR": -17.42135436845688,
+            "maxDrawdownR": 17.42135436845688,
             "avgMinutesToEntry": 754.1545209523813,
-            "avgMinutesToResult": 3445.341171717172
+            "avgMinutesToResult": 3371.8973780952383
           },
           "LUNC": {
             "published": 3,
@@ -7249,10 +7253,10 @@
             "avgMinutesToResult": 5958.26145873016
           },
           "ONDO": {
-            "published": 12,
+            "published": 13,
             "triggered": 6,
             "counts": {
-              "PENDING": 0,
+              "PENDING": 1,
               "TP": 2,
               "SL": 4,
               "CANCELLED": 0,
@@ -8141,26 +8145,26 @@
             "published": 51,
             "triggered": 32,
             "counts": {
-              "PENDING": 4,
+              "PENDING": 3,
               "TP": 5,
-              "SL": 24,
+              "SL": 25,
               "CANCELLED": 0,
               "EXPIRED": 18,
               "INVALID": 0,
               "AMBIGUOUS": 0
             },
-            "resolved": 29,
-            "winRate": 0.1724137931034483,
+            "resolved": 30,
+            "winRate": 0.16666666666666666,
             "winRateCI95": [
-              0.07597745271479928,
-              0.34548800572815114
+              0.07336434240351683,
+              0.33564705185680177
             ],
-            "expectancyR": -0.1601858801713098,
-            "avgR": -0.1601858801713098,
-            "totalR": -4.6453905249679845,
+            "expectancyR": -0.1881796841655995,
+            "avgR": -0.1881796841655995,
+            "totalR": -5.6453905249679845,
             "maxDrawdownR": 8,
             "avgMinutesToEntry": 687.5402109375,
-            "avgMinutesToResult": 4003.242566091954
+            "avgMinutesToResult": 4308.691589999999
           },
           "SYN": {
             "published": 1,
@@ -8501,26 +8505,26 @@
             "published": 43,
             "triggered": 20,
             "counts": {
-              "PENDING": 4,
+              "PENDING": 3,
               "TP": 5,
-              "SL": 13,
+              "SL": 14,
               "CANCELLED": 0,
               "EXPIRED": 21,
               "INVALID": 0,
               "AMBIGUOUS": 0
             },
-            "resolved": 18,
-            "winRate": 0.2777777777777778,
+            "resolved": 19,
+            "winRate": 0.2631578947368421,
             "winRateCI95": [
-              0.12499569146355474,
-              0.5087307754619452
+              0.11806238339540162,
+              0.48791968441070643
             ],
-            "expectancyR": 0.6774853801169585,
-            "avgR": 0.6774853801169585,
-            "totalR": 12.194736842105252,
+            "expectancyR": 0.5891966759002765,
+            "avgR": 0.5891966759002765,
+            "totalR": 11.194736842105252,
             "maxDrawdownR": 5.105263157894731,
             "avgMinutesToEntry": 440.70762250000007,
-            "avgMinutesToResult": 3655.0084092592606
+            "avgMinutesToResult": 5356.4468350877205
           },
           "WLFI": {
             "published": 5,
@@ -8668,7 +8672,7 @@
           },
           "XRP": {
             "published": 55,
-            "triggered": 34,
+            "triggered": 35,
             "counts": {
               "PENDING": 4,
               "TP": 10,
@@ -8688,7 +8692,7 @@
             "avgR": 0.1545231224223967,
             "totalR": 4.944739917516695,
             "maxDrawdownR": 7,
-            "avgMinutesToEntry": 779.331099509804,
+            "avgMinutesToEntry": 757.3816942857143,
             "avgMinutesToResult": 4654.3487921875
           },
           "YB": {
@@ -8739,10 +8743,10 @@
             "avgMinutesToResult": 17679.11863333333
           },
           "ZEC": {
-            "published": 49,
+            "published": 50,
             "triggered": 28,
             "counts": {
-              "PENDING": 3,
+              "PENDING": 4,
               "TP": 7,
               "SL": 20,
               "CANCELLED": 0,
@@ -8860,10 +8864,10 @@
         },
         "byDirection": {
           "LONG": {
-            "published": 1136,
+            "published": 1139,
             "triggered": 684,
             "counts": {
-              "PENDING": 84,
+              "PENDING": 87,
               "TP": 37,
               "SL": 606,
               "CANCELLED": 0,
@@ -8886,28 +8890,28 @@
           },
           "SHORT": {
             "published": 966,
-            "triggered": 409,
+            "triggered": 410,
             "counts": {
-              "PENDING": 28,
+              "PENDING": 24,
               "TP": 154,
-              "SL": 226,
+              "SL": 230,
               "CANCELLED": 0,
               "EXPIRED": 539,
               "INVALID": 19,
               "AMBIGUOUS": 0
             },
-            "resolved": 380,
-            "winRate": 0.4052631578947368,
+            "resolved": 384,
+            "winRate": 0.4010416666666667,
             "winRateCI95": [
-              0.3570875131773188,
-              0.4553351111552184
+              0.35323424011862287,
+              0.45080947257233156
             ],
-            "expectancyR": 0.5165822915721037,
-            "avgR": 0.5165822915721037,
-            "totalR": 196.30127079739938,
-            "maxDrawdownR": 41.08293019713966,
-            "avgMinutesToEntry": 619.7321288916066,
-            "avgMinutesToResult": 3998.76353859649
+            "expectancyR": 0.5007845593682275,
+            "avgR": 0.5007845593682275,
+            "totalR": 192.30127079739938,
+            "maxDrawdownR": 42.99207221916768,
+            "avgMinutesToEntry": 618.2476649593507,
+            "avgMinutesToResult": 4096.352463585068
           }
         },
         "byReason": {
@@ -8915,26 +8919,26 @@
             "published": 197,
             "triggered": 165,
             "counts": {
-              "PENDING": 13,
+              "PENDING": 12,
               "TP": 65,
-              "SL": 84,
+              "SL": 85,
               "CANCELLED": 0,
               "EXPIRED": 34,
               "INVALID": 1,
               "AMBIGUOUS": 0
             },
-            "resolved": 149,
-            "winRate": 0.436241610738255,
+            "resolved": 150,
+            "winRate": 0.43333333333333335,
             "winRateCI95": [
-              0.35920559062811763,
-              0.5164827036582547
+              0.35667455895269157,
+              0.5133215929334043
             ],
-            "expectancyR": 0.5008585255800844,
-            "avgR": 0.5008585255800844,
-            "totalR": 74.62792031143258,
+            "expectancyR": 0.4908528020762172,
+            "avgR": 0.4908528020762172,
+            "totalR": 73.62792031143258,
             "maxDrawdownR": 24,
             "avgMinutesToEntry": 496.1548685858582,
-            "avgMinutesToResult": 5023.660576062641
+            "avgMinutesToResult": 5230.051762222223
           },
           "Breakout dengan acceptance, retest level": {
             "published": 14,
@@ -9063,34 +9067,34 @@
           },
           "Sweep Monday High, lalu kembali masuk": {
             "published": 495,
-            "triggered": 136,
+            "triggered": 137,
             "counts": {
-              "PENDING": 10,
+              "PENDING": 7,
               "TP": 56,
-              "SL": 72,
+              "SL": 75,
               "CANCELLED": 0,
               "EXPIRED": 350,
               "INVALID": 7,
               "AMBIGUOUS": 0
             },
-            "resolved": 128,
-            "winRate": 0.4375,
+            "resolved": 131,
+            "winRate": 0.42748091603053434,
             "winRateCI95": [
-              0.35462168452480924,
-              0.5240205649624543
+              0.34601929472299015,
+              0.513074634746847
             ],
-            "expectancyR": 0.8290125497959479,
-            "avgR": 0.8290125497959479,
-            "totalR": 106.11360637388132,
-            "maxDrawdownR": 17,
-            "avgMinutesToEntry": 681.1704862745092,
-            "avgMinutesToResult": 3349.052820052081
+            "expectancyR": 0.7871267662128345,
+            "avgR": 0.7871267662128345,
+            "totalR": 103.11360637388132,
+            "maxDrawdownR": 20,
+            "avgMinutesToEntry": 676.2794748175178,
+            "avgMinutesToResult": 3405.844456615774
           },
           "Sweep Monday Low, lalu reclaim": {
-            "published": 331,
+            "published": 333,
             "triggered": 183,
             "counts": {
-              "PENDING": 14,
+              "PENDING": 16,
               "TP": 22,
               "SL": 155,
               "CANCELLED": 0,
@@ -9162,10 +9166,10 @@
             "avgMinutesToResult": 6255.865346698113
           },
           "Three Tap: 2 sentuhan, lalu sweep dan reclaim": {
-            "published": 110,
+            "published": 111,
             "triggered": 67,
             "counts": {
-              "PENDING": 7,
+              "PENDING": 8,
               "TP": 0,
               "SL": 63,
               "CANCELLED": 0,
@@ -9692,10 +9696,10 @@
           },
           {
             "period": "2026-12-19",
-            "resolved": 22,
+            "resolved": 26,
             "tp": 5,
-            "sl": 17,
-            "totalR": -1.7261696313287018
+            "sl": 21,
+            "totalR": -5.726169631328702
           }
         ],
         "weekly": [
@@ -9764,10 +9768,10 @@
           },
           {
             "period": "2026-W51",
-            "resolved": 89,
+            "resolved": 93,
             "tp": 11,
-            "sl": 78,
-            "totalR": -40.90202563428018
+            "sl": 82,
+            "totalR": -44.90202563428018
           }
         ],
         "monthly": [
@@ -9787,10 +9791,10 @@
           },
           {
             "period": "2026-12",
-            "resolved": 272,
+            "resolved": 276,
             "tp": 55,
-            "sl": 217,
-            "totalR": -41.071130282223166
+            "sl": 221,
+            "totalR": -45.071130282223166
           }
         ],
         "curve": [
@@ -13885,6 +13889,22 @@
           [
             "2026-12-19T05:18:00.000Z",
             -266.417
+          ],
+          [
+            "2026-12-19T06:37:00.000Z",
+            -267.417
+          ],
+          [
+            "2026-12-19T06:37:00.000Z",
+            -268.417
+          ],
+          [
+            "2026-12-19T06:43:00.000Z",
+            -269.417
+          ],
+          [
+            "2026-12-19T07:51:00.000Z",
+            -270.417
           ]
         ]
       },
@@ -13893,26 +13913,26 @@
           "published": 1196,
           "triggered": 397,
           "counts": {
-            "PENDING": 29,
+            "PENDING": 28,
             "TP": 155,
-            "SL": 220,
+            "SL": 221,
             "CANCELLED": 0,
             "EXPIRED": 776,
             "INVALID": 16,
             "AMBIGUOUS": 0
           },
-          "resolved": 375,
-          "winRate": 0.41333333333333333,
+          "resolved": 376,
+          "winRate": 0.4122340425531915,
           "winRateCI95": [
-            0.3646167713637338,
-            0.4638075621835851
+            0.36361101561633474,
+            0.4626323447738911
           ],
-          "expectancyR": 0.24001612465301952,
-          "avgR": 0.24001612465301952,
-          "totalR": 90.00604674488233,
+          "expectancyR": 0.23671820942787852,
+          "avgR": 0.23671820942787852,
+          "totalR": 89.00604674488233,
           "maxDrawdownR": 23.995569833728155,
           "avgMinutesToEntry": 719.6661122166255,
-          "avgMinutesToResult": 5654.945644088893
+          "avgMinutesToResult": 5648.149653945039
         },
         "byTicker": {
           "(tidak tersedia)": {
@@ -15577,26 +15597,26 @@
             "published": 37,
             "triggered": 16,
             "counts": {
-              "PENDING": 1,
+              "PENDING": 0,
               "TP": 2,
-              "SL": 13,
+              "SL": 14,
               "CANCELLED": 0,
               "EXPIRED": 21,
               "INVALID": 0,
               "AMBIGUOUS": 0
             },
-            "resolved": 15,
-            "winRate": 0.13333333333333333,
+            "resolved": 16,
+            "winRate": 0.125,
             "winRateCI95": [
-              0.0373604698913593,
-              0.3788249920651624
+              0.034976749337057134,
+              0.3602333143674828
             ],
-            "expectancyR": -0.5999768438115088,
-            "avgR": -0.5999768438115088,
-            "totalR": -8.999652657172632,
-            "maxDrawdownR": 9,
+            "expectancyR": -0.6249782910732895,
+            "avgR": -0.6249782910732895,
+            "totalR": -9.999652657172632,
+            "maxDrawdownR": 10,
             "avgMinutesToEntry": 563.0043895833335,
-            "avgMinutesToResult": 3463.494458888889
+            "avgMinutesToResult": 3440.7543895833332
           },
           "LUNC": {
             "published": 1,
@@ -17155,26 +17175,26 @@
             "published": 676,
             "triggered": 186,
             "counts": {
-              "PENDING": 9,
+              "PENDING": 8,
               "TP": 116,
-              "SL": 61,
+              "SL": 62,
               "CANCELLED": 0,
               "EXPIRED": 480,
               "INVALID": 10,
               "AMBIGUOUS": 0
             },
-            "resolved": 177,
-            "winRate": 0.655367231638418,
+            "resolved": 178,
+            "winRate": 0.651685393258427,
             "winRateCI95": [
-              0.5827210092294253,
-              0.7214125529598054
+              0.579157646067053,
+              0.7178041052593763
             ],
-            "expectancyR": 0.9661148850140767,
-            "avgR": 0.9661148850140767,
-            "totalR": 171.00233464749158,
-            "maxDrawdownR": 12,
+            "expectancyR": 0.9550692957724246,
+            "avgR": 0.9550692957724246,
+            "totalR": 170.00233464749158,
+            "maxDrawdownR": 13,
             "avgMinutesToEntry": 779.2748555555556,
-            "avgMinutesToResult": 7239.981697834276
+            "avgMinutesToResult": 7216.721426217229
           }
         },
         "byReason": {
@@ -19409,26 +19429,26 @@
             "published": 261,
             "triggered": 52,
             "counts": {
-              "PENDING": 3,
+              "PENDING": 2,
               "TP": 42,
-              "SL": 7,
+              "SL": 8,
               "CANCELLED": 0,
               "EXPIRED": 206,
               "INVALID": 3,
               "AMBIGUOUS": 0
             },
-            "resolved": 49,
-            "winRate": 0.8571428571428571,
+            "resolved": 50,
+            "winRate": 0.84,
             "winRateCI95": [
-              0.7333202681083708,
-              0.9290366627945541
+              0.7148551903823401,
+              0.9166267863791231
             ],
-            "expectancyR": 1.5715555044829128,
-            "avgR": 1.5715555044829128,
-            "totalR": 77.00621971966272,
+            "expectancyR": 1.5201243943932545,
+            "avgR": 1.5201243943932545,
+            "totalR": 76.00621971966272,
             "maxDrawdownR": 3,
             "avgMinutesToEntry": 856.1660262820515,
-            "avgMinutesToResult": 5749.778728231295
+            "avgMinutesToResult": 5696.776220666668
           },
           "sweep Monday High lalu reclaim": {
             "published": 70,
@@ -20257,10 +20277,10 @@
           },
           {
             "period": "2026-12-19",
-            "resolved": 7,
+            "resolved": 8,
             "tp": 1,
-            "sl": 6,
-            "totalR": -3.9992156862745105
+            "sl": 7,
+            "totalR": -4.9992156862745105
           }
         ],
         "weekly": [
@@ -20336,10 +20356,10 @@
           },
           {
             "period": "2026-W51",
-            "resolved": 45,
+            "resolved": 46,
             "tp": 12,
-            "sl": 33,
-            "totalR": -8.997981633009719
+            "sl": 34,
+            "totalR": -9.997981633009719
           }
         ],
         "monthly": [
@@ -20359,10 +20379,10 @@
           },
           {
             "period": "2026-12",
-            "resolved": 128,
+            "resolved": 129,
             "tp": 59,
-            "sl": 69,
-            "totalR": 49.00579649326945
+            "sl": 70,
+            "totalR": 48.00579649326945
           }
         ],
         "curve": [
@@ -21865,6 +21885,10 @@
           [
             "2026-12-19T04:37:00.000Z",
             90.006
+          ],
+          [
+            "2026-12-19T06:36:00.000Z",
+            89.006
           ]
         ]
       },
@@ -24783,29 +24807,29 @@
       },
       "grok": {
         "summary": {
-          "published": 791,
-          "triggered": 393,
+          "published": 794,
+          "triggered": 394,
           "counts": {
-            "PENDING": 2,
+            "PENDING": 1,
             "TP": 132,
-            "SL": 260,
+            "SL": 261,
             "CANCELLED": 0,
             "EXPIRED": 235,
-            "INVALID": 162,
+            "INVALID": 165,
             "AMBIGUOUS": 0
           },
-          "resolved": 392,
-          "winRate": 0.336734693877551,
+          "resolved": 393,
+          "winRate": 0.33587786259541985,
           "winRateCI95": [
-            0.29173543249223627,
-            0.38490289960828067
+            0.29097061086629417,
+            0.38396266225829756
           ],
-          "expectancyR": -0.0471993594393299,
-          "avgR": -0.0471993594393299,
-          "totalR": -18.50214890021732,
+          "expectancyR": -0.0496237885501713,
+          "avgR": -0.0496237885501713,
+          "totalR": -19.50214890021732,
           "maxDrawdownR": 49.04054163241689,
-          "avgMinutesToEntry": 200.91964580152666,
-          "avgMinutesToResult": 958.5237957908162
+          "avgMinutesToEntry": 200.4099561336717,
+          "avgMinutesToResult": 956.4285747243425
         },
         "byTicker": {
           "ADA": {
@@ -24834,7 +24858,7 @@
             "avgMinutesToResult": 1091.264789784946
           },
           "AVAX": {
-            "published": 79,
+            "published": 80,
             "triggered": 46,
             "counts": {
               "PENDING": 0,
@@ -24842,7 +24866,7 @@
               "SL": 27,
               "CANCELLED": 0,
               "EXPIRED": 27,
-              "INVALID": 6,
+              "INVALID": 7,
               "AMBIGUOUS": 0
             },
             "resolved": 46,
@@ -24909,7 +24933,7 @@
             "avgMinutesToResult": 1039.3230127192983
           },
           "DOGE": {
-            "published": 81,
+            "published": 82,
             "triggered": 37,
             "counts": {
               "PENDING": 0,
@@ -24917,7 +24941,7 @@
               "SL": 20,
               "CANCELLED": 0,
               "EXPIRED": 24,
-              "INVALID": 20,
+              "INVALID": 21,
               "AMBIGUOUS": 0
             },
             "resolved": 37,
@@ -25009,7 +25033,7 @@
             "avgMinutesToResult": 1070.7119396396397
           },
           "TAO": {
-            "published": 90,
+            "published": 91,
             "triggered": 42,
             "counts": {
               "PENDING": 0,
@@ -25017,7 +25041,7 @@
               "SL": 29,
               "CANCELLED": 0,
               "EXPIRED": 23,
-              "INVALID": 25,
+              "INVALID": 26,
               "AMBIGUOUS": 0
             },
             "resolved": 42,
@@ -25035,33 +25059,33 @@
           },
           "XRP": {
             "published": 70,
-            "triggered": 38,
+            "triggered": 39,
             "counts": {
-              "PENDING": 1,
+              "PENDING": 0,
               "TP": 11,
-              "SL": 27,
+              "SL": 28,
               "CANCELLED": 0,
               "EXPIRED": 23,
               "INVALID": 8,
               "AMBIGUOUS": 0
             },
-            "resolved": 38,
-            "winRate": 0.2894736842105263,
+            "resolved": 39,
+            "winRate": 0.28205128205128205,
             "winRateCI95": [
-              0.17003106263656131,
-              0.44757438266189764
+              0.16543325013943294,
+              0.43775617322477384
             ],
-            "expectancyR": -0.21527377442531284,
-            "avgR": -0.21527377442531284,
-            "totalR": -8.180403428161888,
+            "expectancyR": -0.23539495969645868,
+            "avgR": -0.23539495969645868,
+            "totalR": -9.180403428161888,
             "maxDrawdownR": 11.36774220928973,
-            "avgMinutesToEntry": 317.8261837719299,
-            "avgMinutesToResult": 878.957762719298
+            "avgMinutesToEntry": 309.67940769230773,
+            "avgMinutesToResult": 859.8845358974356
           }
         },
         "byDirection": {
           "LONG": {
-            "published": 404,
+            "published": 407,
             "triggered": 229,
             "counts": {
               "PENDING": 1,
@@ -25069,7 +25093,7 @@
               "SL": 162,
               "CANCELLED": 0,
               "EXPIRED": 103,
-              "INVALID": 72,
+              "INVALID": 75,
               "AMBIGUOUS": 0
             },
             "resolved": 228,
@@ -25087,55 +25111,55 @@
           },
           "SHORT": {
             "published": 387,
-            "triggered": 164,
+            "triggered": 165,
             "counts": {
-              "PENDING": 1,
+              "PENDING": 0,
               "TP": 66,
-              "SL": 98,
+              "SL": 99,
               "CANCELLED": 0,
               "EXPIRED": 132,
               "INVALID": 90,
               "AMBIGUOUS": 0
             },
-            "resolved": 164,
-            "winRate": 0.4024390243902439,
+            "resolved": 165,
+            "winRate": 0.4,
             "winRateCI95": [
-              0.3304480764064882,
-              0.47889597179133647
+              0.3283440734963893,
+              0.47620646381195175
             ],
-            "expectancyR": 0.21973090727118771,
-            "avgR": 0.21973090727118771,
-            "totalR": 36.03586879247479,
+            "expectancyR": 0.21233859874227143,
+            "avgR": 0.21233859874227143,
+            "totalR": 35.03586879247479,
             "maxDrawdownR": 30,
-            "avgMinutesToEntry": 197.4576364837399,
-            "avgMinutesToResult": 787.0247096544717
+            "avgMinutesToEntry": 196.26154121212127,
+            "avgMinutesToResult": 783.0736624242426
           }
         },
         "byReason": {
           "Break Monday High, deviation, lalu kembali masuk range.": {
             "published": 297,
-            "triggered": 164,
+            "triggered": 165,
             "counts": {
-              "PENDING": 1,
+              "PENDING": 0,
               "TP": 66,
-              "SL": 98,
+              "SL": 99,
               "CANCELLED": 0,
               "EXPIRED": 132,
               "INVALID": 0,
               "AMBIGUOUS": 0
             },
-            "resolved": 164,
-            "winRate": 0.4024390243902439,
+            "resolved": 165,
+            "winRate": 0.4,
             "winRateCI95": [
-              0.3304480764064882,
-              0.47889597179133647
+              0.3283440734963893,
+              0.47620646381195175
             ],
-            "expectancyR": 0.21973090727118771,
-            "avgR": 0.21973090727118771,
-            "totalR": 36.03586879247479,
+            "expectancyR": 0.21233859874227143,
+            "avgR": 0.21233859874227143,
+            "totalR": 35.03586879247479,
             "maxDrawdownR": 30,
-            "avgMinutesToEntry": 197.4576364837399,
-            "avgMinutesToResult": 787.0247096544717
+            "avgMinutesToEntry": 196.26154121212127,
+            "avgMinutesToResult": 783.0736624242426
           },
           "Deviation + reclaim di Supply / resistance.": {
             "published": 90,
@@ -25160,7 +25184,7 @@
             "avgMinutesToResult": null
           },
           "Sweep + reclaim di Demand / support.": {
-            "published": 72,
+            "published": 75,
             "triggered": 0,
             "counts": {
               "PENDING": 0,
@@ -25168,7 +25192,7 @@
               "SL": 0,
               "CANCELLED": 0,
               "EXPIRED": 0,
-              "INVALID": 72,
+              "INVALID": 75,
               "AMBIGUOUS": 0
             },
             "resolved": 0,
@@ -25539,10 +25563,10 @@
           },
           {
             "period": "2026-12-19",
-            "resolved": 6,
+            "resolved": 7,
             "tp": 3,
-            "sl": 3,
-            "totalR": 6.587617845039095
+            "sl": 4,
+            "totalR": 5.587617845039095
           }
         ],
         "weekly": [
@@ -25604,10 +25628,10 @@
           },
           {
             "period": "2026-W51",
-            "resolved": 39,
+            "resolved": 40,
             "tp": 9,
-            "sl": 30,
-            "totalR": -3.5241216633100567
+            "sl": 31,
+            "totalR": -4.524121663310057
           }
         ],
         "monthly": [
@@ -25627,10 +25651,10 @@
           },
           {
             "period": "2026-12",
-            "resolved": 96,
+            "resolved": 97,
             "tp": 37,
-            "sl": 59,
-            "totalR": 17.621115209957377
+            "sl": 60,
+            "totalR": 16.621115209957377
           }
         ],
         "curve": [
@@ -27201,34 +27225,38 @@
           [
             "2026-12-19T01:42:00.000Z",
             -18.502
+          ],
+          [
+            "2026-12-19T07:49:00.000Z",
+            -19.502
           ]
         ]
       },
       "crypto": {
         "summary": {
-          "published": 4027,
-          "triggered": 1960,
+          "published": 4041,
+          "triggered": 1961,
           "counts": {
-            "PENDING": 182,
+            "PENDING": 183,
             "TP": 335,
-            "SL": 1537,
+            "SL": 1543,
             "CANCELLED": 0,
-            "EXPIRED": 1916,
+            "EXPIRED": 1923,
             "INVALID": 57,
             "AMBIGUOUS": 0
           },
-          "resolved": 1872,
-          "winRate": 0.17895299145299146,
+          "resolved": 1878,
+          "winRate": 0.17838125665601703,
           "winRateCI95": [
-            0.16225153385122604,
-            0.19696941529501322
+            0.1617282138969471,
+            0.19634740734556336
           ],
-          "expectancyR": -0.2516129209627044,
-          "avgR": -0.2516129209627044,
-          "totalR": -471.01938804218264,
+          "expectancyR": -0.25400393399477245,
+          "avgR": -0.25400393399477245,
+          "totalR": -477.01938804218264,
           "maxDrawdownR": 573.8796932001391,
-          "avgMinutesToEntry": 908.3374368877551,
-          "avgMinutesToResult": 4049.410496857195
+          "avgMinutesToEntry": 907.8798971018188,
+          "avgMinutesToResult": 4085.1676983493085
         },
         "byTicker": {
           "(tidak tersedia)": {
@@ -27636,10 +27664,10 @@
             "avgMinutesToResult": 1997.1314966666669
           },
           "AVAX": {
-            "published": 97,
+            "published": 98,
             "triggered": 41,
             "counts": {
-              "PENDING": 0,
+              "PENDING": 1,
               "TP": 5,
               "SL": 36,
               "CANCELLED": 0,
@@ -28131,14 +28159,14 @@
             "avgMinutesToResult": null
           },
           "CRCLB": {
-            "published": 114,
+            "published": 115,
             "triggered": 61,
             "counts": {
               "PENDING": 2,
               "TP": 11,
               "SL": 49,
               "CANCELLED": 0,
-              "EXPIRED": 52,
+              "EXPIRED": 53,
               "INVALID": 0,
               "AMBIGUOUS": 0
             },
@@ -28303,11 +28331,11 @@
             "published": 76,
             "triggered": 24,
             "counts": {
-              "PENDING": 1,
+              "PENDING": 0,
               "TP": 5,
               "SL": 19,
               "CANCELLED": 0,
-              "EXPIRED": 51,
+              "EXPIRED": 52,
               "INVALID": 0,
               "AMBIGUOUS": 0
             },
@@ -28810,14 +28838,14 @@
             "avgMinutesToResult": 13013.731075
           },
           "HYPE": {
-            "published": 119,
+            "published": 120,
             "triggered": 52,
             "counts": {
               "PENDING": 2,
               "TP": 10,
               "SL": 41,
               "CANCELLED": 0,
-              "EXPIRED": 66,
+              "EXPIRED": 67,
               "INVALID": 0,
               "AMBIGUOUS": 0
             },
@@ -29145,14 +29173,14 @@
             "avgMinutesToResult": 4165.743686363636
           },
           "LISTA": {
-            "published": 5,
+            "published": 6,
             "triggered": 1,
             "counts": {
               "PENDING": 1,
               "TP": 0,
               "SL": 1,
               "CANCELLED": 0,
-              "EXPIRED": 3,
+              "EXPIRED": 4,
               "INVALID": 0,
               "AMBIGUOUS": 0
             },
@@ -29195,29 +29223,29 @@
             "avgMinutesToResult": 188.73041666666666
           },
           "LTC": {
-            "published": 137,
+            "published": 138,
             "triggered": 67,
             "counts": {
-              "PENDING": 12,
+              "PENDING": 10,
               "TP": 7,
-              "SL": 57,
+              "SL": 60,
               "CANCELLED": 0,
               "EXPIRED": 61,
               "INVALID": 0,
               "AMBIGUOUS": 0
             },
-            "resolved": 64,
-            "winRate": 0.109375,
+            "resolved": 67,
+            "winRate": 0.1044776119402985,
             "winRateCI95": [
-              0.054000447526830544,
-              0.20898863291938535
+              0.05153704291423214,
+              0.20031497623835617
             ],
-            "expectancyR": -0.5897912179006122,
-            "avgR": -0.5897912179006122,
-            "totalR": -37.74663794563918,
-            "maxDrawdownR": 37.74663794563918,
+            "expectancyR": -0.6081587753080474,
+            "avgR": -0.6081587753080474,
+            "totalR": -40.74663794563918,
+            "maxDrawdownR": 40.74663794563918,
             "avgMinutesToEntry": 713.5331465174129,
-            "avgMinutesToResult": 2892.2964684895833
+            "avgMinutesToResult": 2867.8167286069656
           },
           "LUNC": {
             "published": 3,
@@ -29383,14 +29411,14 @@
             "avgMinutesToResult": 11359.79125
           },
           "MMT": {
-            "published": 20,
+            "published": 21,
             "triggered": 6,
             "counts": {
               "PENDING": 1,
               "TP": 0,
               "SL": 6,
               "CANCELLED": 0,
-              "EXPIRED": 7,
+              "EXPIRED": 8,
               "INVALID": 6,
               "AMBIGUOUS": 0
             },
@@ -29452,10 +29480,10 @@
             "avgMinutesToResult": null
           },
           "MSTRB": {
-            "published": 97,
+            "published": 98,
             "triggered": 57,
             "counts": {
-              "PENDING": 9,
+              "PENDING": 10,
               "TP": 22,
               "SL": 32,
               "CANCELLED": 0,
@@ -29527,10 +29555,10 @@
             "avgMinutesToResult": 1219.2154416666667
           },
           "NEAR": {
-            "published": 134,
+            "published": 135,
             "triggered": 89,
             "counts": {
-              "PENDING": 4,
+              "PENDING": 5,
               "TP": 18,
               "SL": 68,
               "CANCELLED": 0,
@@ -29646,11 +29674,11 @@
             "published": 74,
             "triggered": 32,
             "counts": {
-              "PENDING": 3,
+              "PENDING": 2,
               "TP": 4,
               "SL": 28,
               "CANCELLED": 0,
-              "EXPIRED": 39,
+              "EXPIRED": 40,
               "INVALID": 0,
               "AMBIGUOUS": 0
             },
@@ -29668,10 +29696,10 @@
             "avgMinutesToResult": 4733.040269791666
           },
           "ONDO": {
-            "published": 19,
+            "published": 20,
             "triggered": 10,
             "counts": {
-              "PENDING": 0,
+              "PENDING": 1,
               "TP": 2,
               "SL": 8,
               "CANCELLED": 0,
@@ -29840,10 +29868,10 @@
             "avgMinutesToResult": 2589.2368055555557
           },
           "PEPE": {
-            "published": 75,
+            "published": 76,
             "triggered": 39,
             "counts": {
-              "PENDING": 0,
+              "PENDING": 1,
               "TP": 2,
               "SL": 37,
               "CANCELLED": 0,
@@ -30291,10 +30319,10 @@
             "avgMinutesToResult": 15454.521283333333
           },
           "SNDKB": {
-            "published": 84,
+            "published": 85,
             "triggered": 42,
             "counts": {
-              "PENDING": 5,
+              "PENDING": 6,
               "TP": 1,
               "SL": 41,
               "CANCELLED": 0,
@@ -30416,10 +30444,10 @@
             "avgMinutesToResult": 3330.5746476744184
           },
           "SOXSB": {
-            "published": 33,
+            "published": 34,
             "triggered": 12,
             "counts": {
-              "PENDING": 1,
+              "PENDING": 2,
               "TP": 0,
               "SL": 12,
               "CANCELLED": 0,
@@ -30560,26 +30588,26 @@
             "published": 93,
             "triggered": 54,
             "counts": {
-              "PENDING": 7,
+              "PENDING": 6,
               "TP": 7,
-              "SL": 42,
+              "SL": 43,
               "CANCELLED": 0,
               "EXPIRED": 37,
               "INVALID": 0,
               "AMBIGUOUS": 0
             },
-            "resolved": 49,
-            "winRate": 0.14285714285714285,
+            "resolved": 50,
+            "winRate": 0.14,
             "winRateCI95": [
-              0.07096333720544586,
-              0.2666797318916292
+              0.06950745262022862,
+              0.2618645719852809
             ],
-            "expectancyR": -0.2607810899561402,
-            "avgR": -0.2607810899561402,
-            "totalR": -12.778273407850868,
+            "expectancyR": -0.2755654681570174,
+            "avgR": -0.2755654681570174,
+            "totalR": -13.778273407850868,
             "maxDrawdownR": 17,
             "avgMinutesToEntry": 622.6624574074075,
-            "avgMinutesToResult": 3594.9387023809522
+            "avgMinutesToResult": 3786.374194
           },
           "SYN": {
             "published": 1,
@@ -30848,11 +30876,11 @@
             "published": 140,
             "triggered": 74,
             "counts": {
-              "PENDING": 1,
+              "PENDING": 0,
               "TP": 16,
               "SL": 58,
               "CANCELLED": 0,
-              "EXPIRED": 65,
+              "EXPIRED": 66,
               "INVALID": 0,
               "AMBIGUOUS": 0
             },
@@ -30920,26 +30948,26 @@
             "published": 75,
             "triggered": 25,
             "counts": {
-              "PENDING": 6,
+              "PENDING": 4,
               "TP": 7,
-              "SL": 15,
+              "SL": 17,
               "CANCELLED": 0,
               "EXPIRED": 47,
               "INVALID": 0,
               "AMBIGUOUS": 0
             },
-            "resolved": 22,
-            "winRate": 0.3181818181818182,
+            "resolved": 24,
+            "winRate": 0.2916666666666667,
             "winRateCI95": [
-              0.1636038735469248,
-              0.5268177721716065
+              0.14914460334164278,
+              0.49168063658709704
             ],
-            "expectancyR": 0.9539066196960927,
-            "avgR": 0.9539066196960927,
-            "totalR": 20.98594563331404,
+            "expectancyR": 0.7910810680547516,
+            "avgR": 0.7910810680547516,
+            "totalR": 18.98594563331404,
             "maxDrawdownR": 6.805263157894731,
             "avgMinutesToEntry": 423.01230133333337,
-            "avgMinutesToResult": 3421.528076515152
+            "avgMinutesToResult": 6104.943539583334
           },
           "WLFI": {
             "published": 9,
@@ -30989,10 +31017,10 @@
             "avgMinutesToResult": null
           },
           "XAUT": {
-            "published": 78,
+            "published": 79,
             "triggered": 32,
             "counts": {
-              "PENDING": 6,
+              "PENDING": 7,
               "TP": 6,
               "SL": 23,
               "CANCELLED": 0,
@@ -31087,7 +31115,7 @@
           },
           "XRP": {
             "published": 98,
-            "triggered": 58,
+            "triggered": 59,
             "counts": {
               "PENDING": 6,
               "TP": 21,
@@ -31107,7 +31135,7 @@
             "avgR": 0.5943067519381315,
             "totalR": 33.281178108535364,
             "maxDrawdownR": 13,
-            "avgMinutesToEntry": 1101.6553267241377,
+            "avgMinutesToEntry": 1083.1713706214687,
             "avgMinutesToResult": 5277.462730654763
           },
           "YB": {
@@ -31158,10 +31186,10 @@
             "avgMinutesToResult": 17679.11863333333
           },
           "ZEC": {
-            "published": 114,
+            "published": 115,
             "triggered": 48,
             "counts": {
-              "PENDING": 12,
+              "PENDING": 13,
               "TP": 15,
               "SL": 31,
               "CANCELLED": 0,
@@ -31279,14 +31307,14 @@
         },
         "byDirection": {
           "LONG": {
-            "published": 2217,
+            "published": 2230,
             "triggered": 1320,
             "counts": {
-              "PENDING": 143,
+              "PENDING": 149,
               "TP": 93,
               "SL": 1174,
               "CANCELLED": 0,
-              "EXPIRED": 783,
+              "EXPIRED": 790,
               "INVALID": 24,
               "AMBIGUOUS": 0
             },
@@ -31304,29 +31332,29 @@
             "avgMinutesToResult": 3987.863350526184
           },
           "SHORT": {
-            "published": 1810,
-            "triggered": 640,
+            "published": 1811,
+            "triggered": 641,
             "counts": {
-              "PENDING": 39,
+              "PENDING": 34,
               "TP": 242,
-              "SL": 363,
+              "SL": 369,
               "CANCELLED": 0,
               "EXPIRED": 1133,
               "INVALID": 33,
               "AMBIGUOUS": 0
             },
-            "resolved": 605,
-            "winRate": 0.4,
+            "resolved": 611,
+            "winRate": 0.3960720130932897,
             "winRateCI95": [
-              0.36171152588852673,
-              0.43955041153493446
+              0.35805660317260934,
+              0.43538613069575605
             ],
-            "expectancyR": 0.5328518536311401,
-            "avgR": 0.5328518536311401,
-            "totalR": 322.3753714468397,
+            "expectancyR": 0.5177992986036657,
+            "avgR": 0.5177992986036657,
+            "totalR": 316.3753714468397,
             "maxDrawdownR": 65.40091553021162,
-            "avgMinutesToEntry": 681.6518984114571,
-            "avgMinutesToResult": 4178.303446280998
+            "avgMinutesToEntry": 680.6057985959425,
+            "avgMinutesToResult": 4286.942835324611
           }
         },
         "byReason": {
@@ -31334,26 +31362,26 @@
             "published": 292,
             "triggered": 250,
             "counts": {
-              "PENDING": 18,
+              "PENDING": 16,
               "TP": 108,
-              "SL": 121,
+              "SL": 123,
               "CANCELLED": 0,
               "EXPIRED": 44,
               "INVALID": 1,
               "AMBIGUOUS": 0
             },
-            "resolved": 229,
-            "winRate": 0.47161572052401746,
+            "resolved": 231,
+            "winRate": 0.4675324675324675,
             "winRateCI95": [
-              0.4079621166652149,
-              0.5362059357790219
+              0.4042466289582329,
+              0.5318805307954053
             ],
-            "expectancyR": 0.6795553935090696,
-            "avgR": 0.6795553935090696,
-            "totalR": 155.61818511357694,
+            "expectancyR": 0.665013788370463,
+            "avgR": 0.665013788370463,
+            "totalR": 153.61818511357694,
             "maxDrawdownR": 31.86597744360901,
             "avgMinutesToEntry": 426.8832105333332,
-            "avgMinutesToResult": 5236.549949708883
+            "avgMinutesToResult": 5499.631886363641
           },
           "Breakout dengan acceptance, retest level": {
             "published": 17,
@@ -31406,10 +31434,10 @@
             "avgMinutesToResult": 2367.24714964539
           },
           "Double Deviation: sweep ke-2 lebih dangkal, tekanan jual melemah": {
-            "published": 945,
+            "published": 946,
             "triggered": 615,
             "counts": {
-              "PENDING": 73,
+              "PENDING": 74,
               "TP": 21,
               "SL": 564,
               "CANCELLED": 0,
@@ -31481,39 +31509,39 @@
             "avgMinutesToResult": 2174.1785958333335
           },
           "Sweep Monday High, lalu kembali masuk": {
-            "published": 1127,
-            "triggered": 252,
+            "published": 1128,
+            "triggered": 253,
             "counts": {
-              "PENDING": 15,
+              "PENDING": 12,
               "TP": 94,
-              "SL": 149,
+              "SL": 153,
               "CANCELLED": 0,
               "EXPIRED": 853,
               "INVALID": 16,
               "AMBIGUOUS": 0
             },
-            "resolved": 243,
-            "winRate": 0.3868312757201646,
+            "resolved": 247,
+            "winRate": 0.3805668016194332,
             "winRateCI95": [
-              0.32780980971510637,
-              0.44937523526920736
+              0.32228266531826305,
+              0.442509139549829
             ],
-            "expectancyR": 0.6435120193002132,
-            "avgR": 0.6435120193002132,
-            "totalR": 156.37342068995181,
-            "maxDrawdownR": 21.581676549238477,
-            "avgMinutesToEntry": 921.3825725529115,
-            "avgMinutesToResult": 3819.985126954735
+            "expectancyR": 0.6168964400402908,
+            "avgR": 0.6168964400402908,
+            "totalR": 152.37342068995181,
+            "maxDrawdownR": 25,
+            "avgMinutesToEntry": 917.7846252964441,
+            "avgMinutesToResult": 3839.9184047233493
           },
           "Sweep Monday Low, lalu reclaim": {
-            "published": 725,
+            "published": 736,
             "triggered": 369,
             "counts": {
-              "PENDING": 44,
+              "PENDING": 48,
               "TP": 51,
               "SL": 308,
               "CANCELLED": 0,
-              "EXPIRED": 316,
+              "EXPIRED": 323,
               "INVALID": 6,
               "AMBIGUOUS": 0
             },
@@ -31581,10 +31609,10 @@
             "avgMinutesToResult": 5893.163494188597
           },
           "Three Tap: 2 sentuhan, lalu sweep dan reclaim": {
-            "published": 182,
+            "published": 183,
             "triggered": 107,
             "counts": {
-              "PENDING": 8,
+              "PENDING": 9,
               "TP": 1,
               "SL": 101,
               "CANCELLED": 0,
@@ -32118,10 +32146,10 @@
           },
           {
             "period": "2026-12-19",
-            "resolved": 33,
+            "resolved": 39,
             "tp": 8,
-            "sl": 25,
-            "totalR": 2.198670987979085
+            "sl": 31,
+            "totalR": -3.801329012020915
           }
         ],
         "weekly": [
@@ -32190,10 +32218,10 @@
           },
           {
             "period": "2026-W51",
-            "resolved": 122,
+            "resolved": 128,
             "tp": 21,
-            "sl": 101,
-            "totalR": -34.063179882438334
+            "sl": 107,
+            "totalR": -40.063179882438334
           }
         ],
         "monthly": [
@@ -32213,10 +32241,10 @@
           },
           {
             "period": "2026-12",
-            "resolved": 396,
+            "resolved": 402,
             "tp": 99,
-            "sl": 297,
-            "totalR": 51.05869721156448
+            "sl": 303,
+            "totalR": 45.05869721156448
           }
         ],
         "curve": [
@@ -39707,6 +39735,30 @@
           [
             "2026-12-19T05:18:00.000Z",
             -471.019
+          ],
+          [
+            "2026-12-19T06:37:00.000Z",
+            -472.019
+          ],
+          [
+            "2026-12-19T06:37:00.000Z",
+            -473.019
+          ],
+          [
+            "2026-12-19T06:37:00.000Z",
+            -474.019
+          ],
+          [
+            "2026-12-19T06:43:00.000Z",
+            -475.019
+          ],
+          [
+            "2026-12-19T06:43:00.000Z",
+            -476.019
+          ],
+          [
+            "2026-12-19T07:51:00.000Z",
+            -477.019
           ]
         ]
       },
@@ -39715,26 +39767,26 @@
           "published": 1428,
           "triggered": 447,
           "counts": {
-            "PENDING": 30,
+            "PENDING": 29,
             "TP": 174,
-            "SL": 250,
+            "SL": 251,
             "CANCELLED": 0,
             "EXPIRED": 957,
             "INVALID": 17,
             "AMBIGUOUS": 0
           },
-          "resolved": 424,
-          "winRate": 0.41037735849056606,
+          "resolved": 425,
+          "winRate": 0.40941176470588236,
           "winRateCI95": [
-            0.3645636084651341,
-            0.4578005562163742
+            0.3636757811537684,
+            0.4567707426909332
           ],
-          "expectancyR": 0.23115021527558682,
-          "avgR": 0.23115021527558682,
-          "totalR": 98.00769127684882,
+          "expectancyR": 0.22825339123964428,
+          "avgR": 0.22825339123964428,
+          "totalR": 97.00769127684882,
           "maxDrawdownR": 29.995271237132144,
           "avgMinutesToEntry": 738.1954976137229,
-          "avgMinutesToResult": 5617.537509591196
+          "avgMinutesToResult": 5611.61307627451
         },
         "byTicker": {
           "(tidak tersedia)": {
@@ -41399,26 +41451,26 @@
             "published": 43,
             "triggered": 17,
             "counts": {
-              "PENDING": 1,
+              "PENDING": 0,
               "TP": 2,
-              "SL": 14,
+              "SL": 15,
               "CANCELLED": 0,
               "EXPIRED": 26,
               "INVALID": 0,
               "AMBIGUOUS": 0
             },
-            "resolved": 16,
-            "winRate": 0.125,
+            "resolved": 17,
+            "winRate": 0.11764705882352941,
             "winRateCI95": [
-              0.034976749337057134,
-              0.3602333143674828
+              0.03287908001292092,
+              0.3433684249770991
             ],
-            "expectancyR": -0.6249782910732895,
-            "avgR": -0.6249782910732895,
-            "totalR": -9.999652657172632,
-            "maxDrawdownR": 9.999652657172632,
+            "expectancyR": -0.6470383915983902,
+            "avgR": -0.6470383915983902,
+            "totalR": -10.999652657172632,
+            "maxDrawdownR": 10.999652657172632,
             "avgMinutesToEntry": 572.2203441176472,
-            "avgMinutesToResult": 3419.50578125
+            "avgMinutesToResult": 3400.690932352941
           },
           "LUNC": {
             "published": 1,
@@ -42977,26 +43029,26 @@
             "published": 838,
             "triggered": 204,
             "counts": {
-              "PENDING": 9,
+              "PENDING": 8,
               "TP": 125,
-              "SL": 70,
+              "SL": 71,
               "CANCELLED": 0,
               "EXPIRED": 623,
               "INVALID": 11,
               "AMBIGUOUS": 0
             },
-            "resolved": 195,
-            "winRate": 0.6410256410256411,
+            "resolved": 196,
+            "winRate": 0.6377551020408163,
             "winRateCI95": [
-              0.571569038230063,
-              0.7050330410129125
+              0.5684134540478329,
+              0.7018005554476874
             ],
-            "expectancyR": 0.9230908173000095,
-            "avgR": 0.9230908173000095,
-            "totalR": 180.00270937350186,
-            "maxDrawdownR": 14,
+            "expectancyR": 0.9132791294566421,
+            "avgR": 0.9132791294566421,
+            "totalR": 179.00270937350186,
+            "maxDrawdownR": 15,
             "avgMinutesToEntry": 771.634765359477,
-            "avgMinutesToResult": 7234.569894957265
+            "avgMinutesToResult": 7213.47338197279
           }
         },
         "byReason": {
@@ -45303,26 +45355,26 @@
             "published": 354,
             "triggered": 60,
             "counts": {
-              "PENDING": 3,
+              "PENDING": 2,
               "TP": 47,
-              "SL": 10,
+              "SL": 11,
               "CANCELLED": 0,
               "EXPIRED": 290,
               "INVALID": 4,
               "AMBIGUOUS": 0
             },
-            "resolved": 57,
-            "winRate": 0.8245614035087719,
+            "resolved": 58,
+            "winRate": 0.8103448275862069,
             "winRateCI95": [
-              0.7063240094940684,
-              0.9018125286640339
+              0.6914738161458368,
+              0.8906585995743256
             ],
-            "expectancyR": 1.47380171540943,
-            "avgR": 1.47380171540943,
-            "totalR": 84.00669777833751,
+            "expectancyR": 1.4311499616954744,
+            "avgR": 1.4311499616954744,
+            "totalR": 83.00669777833751,
             "maxDrawdownR": 3,
             "avgMinutesToEntry": 847.4578413888889,
-            "avgMinutesToResult": 5997.6841192982465
+            "avgMinutesToResult": 5947.718071551724
           },
           "sweep Monday High lalu reclaim": {
             "published": 87,
@@ -46158,10 +46210,10 @@
           },
           {
             "period": "2026-12-19",
-            "resolved": 7,
+            "resolved": 8,
             "tp": 1,
-            "sl": 6,
-            "totalR": -3.9992156862745105
+            "sl": 7,
+            "totalR": -4.9992156862745105
           }
         ],
         "weekly": [
@@ -46237,10 +46289,10 @@
           },
           {
             "period": "2026-W51",
-            "resolved": 51,
+            "resolved": 52,
             "tp": 16,
-            "sl": 35,
-            "totalR": -2.996900604140933
+            "sl": 36,
+            "totalR": -3.996900604140933
           }
         ],
         "monthly": [
@@ -46260,10 +46312,10 @@
           },
           {
             "period": "2026-12",
-            "resolved": 143,
+            "resolved": 144,
             "tp": 68,
-            "sl": 75,
-            "totalR": 61.00719519588924
+            "sl": 76,
+            "totalR": 60.00719519588924
           }
         ],
         "curve": [
@@ -47962,6 +48014,10 @@
           [
             "2026-12-19T04:37:00.000Z",
             98.008
+          ],
+          [
+            "2026-12-19T06:36:00.000Z",
+            97.008
           ]
         ]
       },
@@ -48155,29 +48211,29 @@
       },
       "grok": {
         "summary": {
-          "published": 434,
-          "triggered": 230,
+          "published": 436,
+          "triggered": 231,
           "counts": {
-            "PENDING": 2,
+            "PENDING": 1,
             "TP": 72,
-            "SL": 157,
+            "SL": 158,
             "CANCELLED": 0,
             "EXPIRED": 151,
-            "INVALID": 52,
+            "INVALID": 54,
             "AMBIGUOUS": 0
           },
-          "resolved": 229,
-          "winRate": 0.314410480349345,
+          "resolved": 230,
+          "winRate": 0.3130434782608696,
           "winRateCI95": [
-            0.25775821413324984,
-            0.3771867441559906
+            0.2565978190769944,
+            0.3756318611852003
           ],
-          "expectancyR": -0.14000218922661392,
-          "avgR": -0.14000218922661392,
-          "totalR": -32.06050133289459,
+          "expectancyR": -0.14374131014301994,
+          "avgR": -0.14374131014301994,
+          "totalR": -33.06050133289459,
           "maxDrawdownR": 45.25821048264474,
-          "avgMinutesToEntry": 157.81504420289855,
-          "avgMinutesToResult": 971.7614293304229
+          "avgMinutesToEntry": 157.13230339105337,
+          "avgMinutesToResult": 968.1237792753631
         },
         "byTicker": {
           "ADA": {
@@ -48281,7 +48337,7 @@
             "avgMinutesToResult": 1043.3926929824563
           },
           "DOGE": {
-            "published": 38,
+            "published": 39,
             "triggered": 20,
             "counts": {
               "PENDING": 0,
@@ -48289,7 +48345,7 @@
               "SL": 10,
               "CANCELLED": 0,
               "EXPIRED": 12,
-              "INVALID": 6,
+              "INVALID": 7,
               "AMBIGUOUS": 0
             },
             "resolved": 20,
@@ -48381,7 +48437,7 @@
             "avgMinutesToResult": 1388.7466297101446
           },
           "TAO": {
-            "published": 50,
+            "published": 51,
             "triggered": 28,
             "counts": {
               "PENDING": 0,
@@ -48389,7 +48445,7 @@
               "SL": 20,
               "CANCELLED": 0,
               "EXPIRED": 13,
-              "INVALID": 9,
+              "INVALID": 10,
               "AMBIGUOUS": 0
             },
             "resolved": 28,
@@ -48407,33 +48463,33 @@
           },
           "XRP": {
             "published": 39,
-            "triggered": 20,
+            "triggered": 21,
             "counts": {
-              "PENDING": 1,
+              "PENDING": 0,
               "TP": 6,
-              "SL": 14,
+              "SL": 15,
               "CANCELLED": 0,
               "EXPIRED": 15,
               "INVALID": 3,
               "AMBIGUOUS": 0
             },
-            "resolved": 20,
-            "winRate": 0.3,
+            "resolved": 21,
+            "winRate": 0.2857142857142857,
             "winRateCI95": [
-              0.14547527396899385,
-              0.5189767762289793
+              0.13813675745628204,
+              0.49956773822837586
             ],
-            "expectancyR": -0.0921822760507002,
-            "avgR": -0.0921822760507002,
-            "totalR": -1.843645521014004,
+            "expectancyR": -0.13541169147685733,
+            "avgR": -0.13541169147685733,
+            "totalR": -2.843645521014004,
             "maxDrawdownR": 5.51515151515158,
-            "avgMinutesToEntry": 386.99611083333326,
-            "avgMinutesToResult": 1000.7961108333335
+            "avgMinutesToEntry": 368.57257777777767,
+            "avgMinutesToResult": 959.572577777778
           }
         },
         "byDirection": {
           "LONG": {
-            "published": 229,
+            "published": 231,
             "triggered": 140,
             "counts": {
               "PENDING": 1,
@@ -48441,7 +48497,7 @@
               "SL": 105,
               "CANCELLED": 0,
               "EXPIRED": 64,
-              "INVALID": 25,
+              "INVALID": 27,
               "AMBIGUOUS": 0
             },
             "resolved": 139,
@@ -48459,55 +48515,55 @@
           },
           "SHORT": {
             "published": 205,
-            "triggered": 90,
+            "triggered": 91,
             "counts": {
-              "PENDING": 1,
+              "PENDING": 0,
               "TP": 38,
-              "SL": 52,
+              "SL": 53,
               "CANCELLED": 0,
               "EXPIRED": 87,
               "INVALID": 27,
               "AMBIGUOUS": 0
             },
-            "resolved": 90,
-            "winRate": 0.4222222222222222,
+            "resolved": 91,
+            "winRate": 0.4175824175824176,
             "winRateCI95": [
-              0.32542241309246966,
-              0.525390019773125
+              0.32161134602464436,
+              0.5202302087361358
             ],
-            "expectancyR": 0.19636749037426807,
-            "avgR": 0.19636749037426807,
-            "totalR": 17.673074133684125,
+            "expectancyR": 0.18322059487564973,
+            "avgR": 0.18322059487564973,
+            "totalR": 16.673074133684125,
             "maxDrawdownR": 18,
-            "avgMinutesToEntry": 134.73815185185182,
-            "avgMinutesToResult": 729.9714851851853
+            "avgMinutesToEntry": 133.25863278388275,
+            "avgMinutesToResult": 723.4344569597071
           }
         },
         "byReason": {
           "Break Monday High, deviation, lalu kembali masuk range.": {
             "published": 178,
-            "triggered": 90,
+            "triggered": 91,
             "counts": {
-              "PENDING": 1,
+              "PENDING": 0,
               "TP": 38,
-              "SL": 52,
+              "SL": 53,
               "CANCELLED": 0,
               "EXPIRED": 87,
               "INVALID": 0,
               "AMBIGUOUS": 0
             },
-            "resolved": 90,
-            "winRate": 0.4222222222222222,
+            "resolved": 91,
+            "winRate": 0.4175824175824176,
             "winRateCI95": [
-              0.32542241309246966,
-              0.525390019773125
+              0.32161134602464436,
+              0.5202302087361358
             ],
-            "expectancyR": 0.19636749037426807,
-            "avgR": 0.19636749037426807,
-            "totalR": 17.673074133684125,
+            "expectancyR": 0.18322059487564973,
+            "avgR": 0.18322059487564973,
+            "totalR": 16.673074133684125,
             "maxDrawdownR": 18,
-            "avgMinutesToEntry": 134.73815185185182,
-            "avgMinutesToResult": 729.9714851851853
+            "avgMinutesToEntry": 133.25863278388275,
+            "avgMinutesToResult": 723.4344569597071
           },
           "Deviation + reclaim di Supply / resistance.": {
             "published": 27,
@@ -48532,7 +48588,7 @@
             "avgMinutesToResult": null
           },
           "Sweep + reclaim di Demand / support.": {
-            "published": 25,
+            "published": 27,
             "triggered": 0,
             "counts": {
               "PENDING": 0,
@@ -48540,7 +48596,7 @@
               "SL": 0,
               "CANCELLED": 0,
               "EXPIRED": 0,
-              "INVALID": 25,
+              "INVALID": 27,
               "AMBIGUOUS": 0
             },
             "resolved": 0,
@@ -48890,10 +48946,10 @@
           },
           {
             "period": "2026-12-19",
-            "resolved": 6,
+            "resolved": 7,
             "tp": 3,
-            "sl": 3,
-            "totalR": 6.587617845039095
+            "sl": 4,
+            "totalR": 5.587617845039095
           }
         ],
         "weekly": [
@@ -48955,10 +49011,10 @@
           },
           {
             "period": "2026-W51",
-            "resolved": 34,
+            "resolved": 35,
             "tp": 8,
-            "sl": 26,
-            "totalR": -3.0760540304598276
+            "sl": 27,
+            "totalR": -4.076054030459828
           }
         ],
         "monthly": [
@@ -48978,10 +49034,10 @@
           },
           {
             "period": "2026-12",
-            "resolved": 71,
+            "resolved": 72,
             "tp": 24,
-            "sl": 47,
-            "totalR": 3.909200505839111
+            "sl": 48,
+            "totalR": 2.909200505839111
           }
         ],
         "curve": [
@@ -49900,34 +49956,38 @@
           [
             "2026-12-19T01:42:00.000Z",
             -32.061
+          ],
+          [
+            "2026-12-19T07:49:00.000Z",
+            -33.061
           ]
         ]
       },
       "crypto": {
         "summary": {
-          "published": 1961,
-          "triggered": 1011,
+          "published": 1964,
+          "triggered": 1012,
           "counts": {
-            "PENDING": 112,
+            "PENDING": 111,
             "TP": 185,
-            "SL": 758,
+            "SL": 762,
             "CANCELLED": 0,
             "EXPIRED": 871,
             "INVALID": 35,
             "AMBIGUOUS": 0
           },
-          "resolved": 943,
-          "winRate": 0.19618239660657477,
+          "resolved": 947,
+          "winRate": 0.19535374868004224,
           "winRateCI95": [
-            0.1720905464873202,
-            0.22273959194343745
+            0.17135368428052297,
+            0.22181548290778683
           ],
-          "expectancyR": -0.23395388155242997,
-          "avgR": -0.23395388155242997,
-          "totalR": -220.61851030394146,
-          "maxDrawdownR": 224.295717473894,
-          "avgMinutesToEntry": 827.8267332344228,
-          "avgMinutesToResult": 4238.21755563805
+          "expectancyR": -0.2371895568151441,
+          "avgR": -0.2371895568151441,
+          "totalR": -224.61851030394146,
+          "maxDrawdownR": 224.61851030394146,
+          "avgMinutesToEntry": 827.019692901846,
+          "avgMinutesToResult": 4276.777567388259
         },
         "byTicker": {
           "(tidak tersedia)": {
@@ -51478,10 +51538,10 @@
             "avgMinutesToResult": 13013.731075
           },
           "HYPE": {
-            "published": 45,
+            "published": 46,
             "triggered": 22,
             "counts": {
-              "PENDING": 1,
+              "PENDING": 2,
               "TP": 6,
               "SL": 15,
               "CANCELLED": 0,
@@ -51863,26 +51923,26 @@
             "published": 58,
             "triggered": 33,
             "counts": {
-              "PENDING": 4,
+              "PENDING": 2,
               "TP": 5,
-              "SL": 26,
+              "SL": 28,
               "CANCELLED": 0,
               "EXPIRED": 23,
               "INVALID": 0,
               "AMBIGUOUS": 0
             },
-            "resolved": 31,
-            "winRate": 0.16129032258064516,
+            "resolved": 33,
+            "winRate": 0.15151515151515152,
             "winRateCI95": [
-              0.07092519905439934,
-              0.3263470272497887
+              0.06650359257960956,
+              0.30920213138460484
             ],
-            "expectancyR": -0.43294691511151223,
-            "avgR": -0.43294691511151223,
-            "totalR": -13.421354368456878,
-            "maxDrawdownR": 13.421354368456878,
+            "expectancyR": -0.4673137687411175,
+            "avgR": -0.4673137687411175,
+            "totalR": -15.421354368456878,
+            "maxDrawdownR": 15.421354368456878,
             "avgMinutesToEntry": 762.4252126262631,
-            "avgMinutesToResult": 3474.2542725806447
+            "avgMinutesToResult": 3394.6070308080803
           },
           "LUNC": {
             "published": 3,
@@ -52333,10 +52393,10 @@
             "avgMinutesToResult": 5958.26145873016
           },
           "ONDO": {
-            "published": 11,
+            "published": 12,
             "triggered": 6,
             "counts": {
-              "PENDING": 0,
+              "PENDING": 1,
               "TP": 2,
               "SL": 4,
               "CANCELLED": 0,
@@ -53181,26 +53241,26 @@
             "published": 47,
             "triggered": 29,
             "counts": {
-              "PENDING": 4,
+              "PENDING": 3,
               "TP": 5,
-              "SL": 21,
+              "SL": 22,
               "CANCELLED": 0,
               "EXPIRED": 17,
               "INVALID": 0,
               "AMBIGUOUS": 0
             },
-            "resolved": 26,
-            "winRate": 0.19230769230769232,
+            "resolved": 27,
+            "winRate": 0.18518518518518517,
             "winRateCI95": [
-              0.08506935771788268,
-              0.3787663615465
+              0.0818058657428532,
+              0.36699056505191746
             ],
-            "expectancyR": -0.0632842509603071,
-            "avgR": -0.0632842509603071,
-            "totalR": -1.6453905249679845,
+            "expectancyR": -0.0979774268506661,
+            "avgR": -0.0979774268506661,
+            "totalR": -2.6453905249679845,
             "maxDrawdownR": 8,
             "avgMinutesToEntry": 621.1633005747127,
-            "avgMinutesToResult": 4208.441668589744
+            "avgMinutesToResult": 4540.22950617284
           },
           "SYN": {
             "published": 1,
@@ -53541,26 +53601,26 @@
             "published": 41,
             "triggered": 19,
             "counts": {
-              "PENDING": 4,
+              "PENDING": 3,
               "TP": 5,
-              "SL": 12,
+              "SL": 13,
               "CANCELLED": 0,
               "EXPIRED": 20,
               "INVALID": 0,
               "AMBIGUOUS": 0
             },
-            "resolved": 17,
-            "winRate": 0.29411764705882354,
+            "resolved": 18,
+            "winRate": 0.2777777777777778,
             "winRateCI95": [
-              0.13279793865556402,
-              0.5313353332621391
+              0.12499569146355474,
+              0.5087307754619452
             ],
-            "expectancyR": 0.7761609907120737,
-            "avgR": 0.7761609907120737,
-            "totalR": 13.194736842105252,
+            "expectancyR": 0.6774853801169585,
+            "avgR": 0.6774853801169585,
+            "totalR": 12.194736842105252,
             "maxDrawdownR": 4.105263157894731,
             "avgMinutesToEntry": 461.63423684210534,
-            "avgMinutesToResult": 3829.4734950980396
+            "avgMinutesToResult": 5615.743773148149
           },
           "WLFI": {
             "published": 5,
@@ -53708,7 +53768,7 @@
           },
           "XRP": {
             "published": 50,
-            "triggered": 30,
+            "triggered": 31,
             "counts": {
               "PENDING": 4,
               "TP": 10,
@@ -53728,7 +53788,7 @@
             "avgR": 0.3194549970541677,
             "totalR": 8.944739917516696,
             "maxDrawdownR": 7,
-            "avgMinutesToEntry": 811.63641,
+            "avgMinutesToEntry": 785.8127166666667,
             "avgMinutesToResult": 4983.285580952382
           },
           "YB": {
@@ -53779,10 +53839,10 @@
             "avgMinutesToResult": 17679.11863333333
           },
           "ZEC": {
-            "published": 45,
+            "published": 46,
             "triggered": 27,
             "counts": {
-              "PENDING": 3,
+              "PENDING": 4,
               "TP": 7,
               "SL": 19,
               "CANCELLED": 0,
@@ -53900,10 +53960,10 @@
         },
         "byDirection": {
           "LONG": {
-            "published": 1047,
+            "published": 1050,
             "triggered": 632,
             "counts": {
-              "PENDING": 84,
+              "PENDING": 87,
               "TP": 33,
               "SL": 558,
               "CANCELLED": 0,
@@ -53926,28 +53986,28 @@
           },
           "SHORT": {
             "published": 914,
-            "triggered": 379,
+            "triggered": 380,
             "counts": {
-              "PENDING": 28,
+              "PENDING": 24,
               "TP": 152,
-              "SL": 200,
+              "SL": 204,
               "CANCELLED": 0,
               "EXPIRED": 515,
               "INVALID": 19,
               "AMBIGUOUS": 0
             },
-            "resolved": 352,
-            "winRate": 0.4318181818181818,
+            "resolved": 356,
+            "winRate": 0.42696629213483145,
             "winRateCI95": [
-              0.3810828277535525,
-              0.48402569244195026
+              0.3766322295029413,
+              0.4788597425203045
             ],
-            "expectancyR": 0.6042235439320057,
-            "avgR": 0.6042235439320057,
-            "totalR": 212.686687464066,
-            "maxDrawdownR": 38.99207221916768,
-            "avgMinutesToEntry": 625.0200327616544,
-            "avgMinutesToResult": 4171.5084147253765
+            "expectancyR": 0.5861985602923202,
+            "avgR": 0.5861985602923202,
+            "totalR": 208.686687464066,
+            "maxDrawdownR": 42.99207221916768,
+            "avgMinutesToEntry": 623.4044587719308,
+            "avgMinutesToResult": 4274.831919475653
           }
         },
         "byReason": {
@@ -53955,26 +54015,26 @@
             "published": 190,
             "triggered": 158,
             "counts": {
-              "PENDING": 13,
+              "PENDING": 12,
               "TP": 65,
-              "SL": 77,
+              "SL": 78,
               "CANCELLED": 0,
               "EXPIRED": 34,
               "INVALID": 1,
               "AMBIGUOUS": 0
             },
-            "resolved": 142,
-            "winRate": 0.45774647887323944,
+            "resolved": 143,
+            "winRate": 0.45454545454545453,
             "winRateCI95": [
-              0.3779926865178647,
-              0.5397262633565194
+              0.37518809216689986,
+              0.536281137261273
             ],
-            "expectancyR": 0.5748445092354406,
-            "avgR": 0.5748445092354406,
-            "totalR": 81.62792031143256,
+            "expectancyR": 0.5638316105694585,
+            "avgR": 0.5638316105694585,
+            "totalR": 80.62792031143256,
             "maxDrawdownR": 24,
             "avgMinutesToEntry": 515.8411705696199,
-            "avgMinutesToResult": 5255.93505258216
+            "avgMinutesToResult": 5470.805006759907
           },
           "Breakout dengan acceptance, retest level": {
             "published": 13,
@@ -54078,34 +54138,34 @@
           },
           "Sweep Monday High, lalu kembali masuk": {
             "published": 489,
-            "triggered": 133,
+            "triggered": 134,
             "counts": {
-              "PENDING": 10,
+              "PENDING": 7,
               "TP": 55,
-              "SL": 70,
+              "SL": 73,
               "CANCELLED": 0,
               "EXPIRED": 347,
               "INVALID": 7,
               "AMBIGUOUS": 0
             },
-            "resolved": 125,
-            "winRate": 0.44,
+            "resolved": 128,
+            "winRate": 0.4296875,
             "winRateCI95": [
-              0.3560569897020464,
-              0.5275209851135412
+              0.34721027760971723,
+              0.5162622530634542
             ],
-            "expectancyR": 0.8142421843243837,
-            "avgR": 0.8142421843243837,
-            "totalR": 101.78027304054795,
-            "maxDrawdownR": 17,
-            "avgMinutesToEntry": 652.2718810776937,
-            "avgMinutesToResult": 3255.7418801333306
+            "expectancyR": 0.7717208831292809,
+            "avgR": 0.7717208831292809,
+            "totalR": 98.78027304054795,
+            "maxDrawdownR": 20,
+            "avgMinutesToEntry": 647.4870305970144,
+            "avgMinutesToResult": 3316.051545833331
           },
           "Sweep Monday Low, lalu reclaim": {
-            "published": 303,
+            "published": 305,
             "triggered": 163,
             "counts": {
-              "PENDING": 14,
+              "PENDING": 16,
               "TP": 21,
               "SL": 136,
               "CANCELLED": 0,
@@ -54177,10 +54237,10 @@
             "avgMinutesToResult": 6532.697710526316
           },
           "Three Tap: 2 sentuhan, lalu sweep dan reclaim": {
-            "published": 97,
+            "published": 98,
             "triggered": 65,
             "counts": {
-              "PENDING": 7,
+              "PENDING": 8,
               "TP": 0,
               "SL": 61,
               "CANCELLED": 0,
@@ -54658,10 +54718,10 @@
           },
           {
             "period": "2026-12-19",
-            "resolved": 22,
+            "resolved": 26,
             "tp": 5,
-            "sl": 17,
-            "totalR": -1.7261696313287018
+            "sl": 21,
+            "totalR": -5.726169631328702
           }
         ],
         "weekly": [
@@ -54723,10 +54783,10 @@
           },
           {
             "period": "2026-W51",
-            "resolved": 89,
+            "resolved": 93,
             "tp": 11,
-            "sl": 78,
-            "totalR": -40.90202563428018
+            "sl": 82,
+            "totalR": -44.90202563428018
           }
         ],
         "monthly": [
@@ -54746,10 +54806,10 @@
           },
           {
             "period": "2026-12",
-            "resolved": 272,
+            "resolved": 276,
             "tp": 55,
-            "sl": 217,
-            "totalR": -41.071130282223166
+            "sl": 221,
+            "totalR": -45.071130282223166
           }
         ],
         "curve": [
@@ -58524,6 +58584,22 @@
           [
             "2026-12-19T05:18:00.000Z",
             -220.619
+          ],
+          [
+            "2026-12-19T06:37:00.000Z",
+            -221.619
+          ],
+          [
+            "2026-12-19T06:37:00.000Z",
+            -222.619
+          ],
+          [
+            "2026-12-19T06:43:00.000Z",
+            -223.619
+          ],
+          [
+            "2026-12-19T07:51:00.000Z",
+            -224.619
           ]
         ]
       },
@@ -58532,26 +58608,26 @@
           "published": 1031,
           "triggered": 321,
           "counts": {
-            "PENDING": 29,
+            "PENDING": 28,
             "TP": 128,
-            "SL": 171,
+            "SL": 172,
             "CANCELLED": 0,
             "EXPIRED": 687,
             "INVALID": 16,
             "AMBIGUOUS": 0
           },
-          "resolved": 299,
-          "winRate": 0.4280936454849498,
+          "resolved": 300,
+          "winRate": 0.4266666666666667,
           "winRateCI95": [
-            0.3732694664644876,
-            0.4847421145072152
+            0.37197260006995525,
+            0.4832151029963794
           ],
-          "expectancyR": 0.28429292842196086,
-          "avgR": 0.28429292842196086,
-          "totalR": 85.0035855981663,
+          "expectancyR": 0.2800119519938877,
+          "avgR": 0.2800119519938877,
+          "totalR": 84.0035855981663,
           "maxDrawdownR": 16.999857365743267,
           "avgMinutesToEntry": 759.9825750259606,
-          "avgMinutesToResult": 5529.848082162764
+          "avgMinutesToResult": 5521.747433055555
         },
         "byTicker": {
           "(tidak tersedia)": {
@@ -60088,26 +60164,26 @@
             "published": 32,
             "triggered": 12,
             "counts": {
-              "PENDING": 1,
+              "PENDING": 0,
               "TP": 2,
-              "SL": 9,
+              "SL": 10,
               "CANCELLED": 0,
               "EXPIRED": 20,
               "INVALID": 0,
               "AMBIGUOUS": 0
             },
-            "resolved": 11,
-            "winRate": 0.18181818181818182,
+            "resolved": 12,
+            "winRate": 0.16666666666666666,
             "winRateCI95": [
-              0.05136660067100063,
-              0.4769861375782448
+              0.04696414761482223,
+              0.44803635738467273
             ],
-            "expectancyR": -0.45451387792478476,
-            "avgR": -0.45451387792478476,
-            "totalR": -4.999652657172632,
-            "maxDrawdownR": 9,
+            "expectancyR": -0.499971054764386,
+            "avgR": -0.499971054764386,
+            "totalR": -5.999652657172632,
+            "maxDrawdownR": 10,
             "avgMinutesToEntry": 453.2122888888889,
-            "avgMinutesToResult": 3473.0812833333334
+            "avgMinutesToResult": 3441.9622888888894
           },
           "LUNC": {
             "published": 1,
@@ -61484,26 +61560,26 @@
             "published": 590,
             "triggered": 153,
             "counts": {
-              "PENDING": 9,
+              "PENDING": 8,
               "TP": 92,
-              "SL": 52,
+              "SL": 53,
               "CANCELLED": 0,
               "EXPIRED": 427,
               "INVALID": 10,
               "AMBIGUOUS": 0
             },
-            "resolved": 144,
-            "winRate": 0.6388888888888888,
+            "resolved": 145,
+            "winRate": 0.6344827586206897,
             "winRateCI95": [
-              0.5577691416156233,
-              0.7127907008103244
+              0.5535665825588361,
+              0.7084569377473149
             ],
-            "expectancyR": 0.9166733365090091,
-            "avgR": 0.9166733365090091,
-            "totalR": 132.0009604572973,
-            "maxDrawdownR": 12,
+            "expectancyR": 0.9034548997054986,
+            "avgR": 0.9034548997054986,
+            "totalR": 131.0009604572973,
+            "maxDrawdownR": 13,
             "avgMinutesToEntry": 872.6949750544662,
-            "avgMinutesToResult": 6768.506726157407
+            "avgMinutesToResult": 6743.20428908046
           }
         },
         "byReason": {
@@ -63491,26 +63567,26 @@
             "published": 247,
             "triggered": 48,
             "counts": {
-              "PENDING": 3,
+              "PENDING": 2,
               "TP": 38,
-              "SL": 7,
+              "SL": 8,
               "CANCELLED": 0,
               "EXPIRED": 196,
               "INVALID": 3,
               "AMBIGUOUS": 0
             },
-            "resolved": 45,
-            "winRate": 0.8444444444444444,
+            "resolved": 46,
+            "winRate": 0.8260869565217391,
             "winRateCI95": [
-              0.712158094887512,
-              0.9225467468867133
+              0.6927636765607748,
+              0.9091431643111074
             ],
-            "expectancyR": 1.5334188900314725,
-            "avgR": 1.5334188900314725,
-            "totalR": 69.00385005141626,
+            "expectancyR": 1.4783445663351362,
+            "avgR": 1.4783445663351362,
+            "totalR": 68.00385005141626,
             "maxDrawdownR": 3,
             "avgMinutesToEntry": 911.0820743055557,
-            "avgMinutesToResult": 5436.143641851852
+            "avgMinutesToResult": 5385.350374637682
           },
           "sweep Monday High lalu reclaim": {
             "published": 58,
@@ -64216,10 +64292,10 @@
           },
           {
             "period": "2026-12-19",
-            "resolved": 7,
+            "resolved": 8,
             "tp": 1,
-            "sl": 6,
-            "totalR": -3.9992156862745105
+            "sl": 7,
+            "totalR": -4.9992156862745105
           }
         ],
         "weekly": [
@@ -64274,10 +64350,10 @@
           },
           {
             "period": "2026-W51",
-            "resolved": 45,
+            "resolved": 46,
             "tp": 12,
-            "sl": 33,
-            "totalR": -8.997981633009719
+            "sl": 34,
+            "totalR": -9.997981633009719
           }
         ],
         "monthly": [
@@ -64297,10 +64373,10 @@
           },
           {
             "period": "2026-12",
-            "resolved": 128,
+            "resolved": 129,
             "tp": 59,
-            "sl": 69,
-            "totalR": 49.00579649326945
+            "sl": 70,
+            "totalR": 48.00579649326945
           }
         ],
         "curve": [
@@ -65499,6 +65575,10 @@
           [
             "2026-12-19T04:37:00.000Z",
             85.004
+          ],
+          [
+            "2026-12-19T06:36:00.000Z",
+            84.004
           ]
         ]
       },
@@ -65552,69 +65632,69 @@
         "mesindeepseek": 0,
         "deepseek": 2,
         "grokberyl": 0,
-        "grok": 229,
-        "crypto": 1023,
-        "tn": 375,
+        "grok": 230,
+        "crypto": 1027,
+        "tn": 376,
         "tnv2": 0
       },
       "cells": [
         {
           "a": "gemini",
           "b": "grok",
-          "diff": -0.06403975283680516,
+          "diff": -0.06030063192039911,
           "ci": [
-            -0.6037464907264984,
-            0.5353801686309694
+            -0.5810973990737407,
+            0.5136999987010044
           ],
           "winner": null
         },
         {
           "a": "gemini",
           "b": "crypto",
-          "diff": 0.056385135982194856,
+          "diff": 0.05926565369185166,
           "ci": [
-            -0.436073200301321,
-            0.5962632928827665
+            -0.4298837327362483,
+            0.6255181520735911
           ],
           "winner": null
         },
         {
           "a": "gemini",
           "b": "tn",
-          "diff": -0.44405806671643866,
+          "diff": -0.44076015149129766,
           "ci": [
-            -0.9341976150129485,
-            0.10973073867609773
+            -0.967684638642575,
+            0.10503601015193209
           ],
           "winner": null
         },
         {
           "a": "grok",
           "b": "crypto",
-          "diff": 0.12042488881900001,
+          "diff": 0.11956628561225077,
           "ci": [
-            -0.1716801137453305,
-            0.42141857047130726
+            -0.1607675565910161,
+            0.4090628277404087
           ],
           "winner": null
         },
         {
           "a": "grok",
           "b": "tn",
-          "diff": -0.3800183138796335,
+          "diff": -0.3804595195708985,
           "ci": [
-            -0.6789284016539434,
-            -0.0593139878936028
+            -0.7034730189762883,
+            -0.06207366260785985
           ],
           "winner": "tn"
         },
         {
           "a": "crypto",
           "b": "tn",
-          "diff": -0.5004432026986335,
+          "diff": -0.5000258051831493,
           "ci": [
-            -0.7616619916109655,
-            -0.24441273784035739
+            -0.7530719746716075,
+            -0.23903773522827992
           ],
           "winner": "tn"
         }
@@ -65637,69 +65717,69 @@
         "mesindeepseek": 0,
         "deepseek": 2,
         "grokberyl": 0,
-        "grok": 392,
-        "crypto": 1872,
-        "tn": 424,
+        "grok": 393,
+        "crypto": 1878,
+        "tn": 425,
         "tnv2": 0
       },
       "cells": [
         {
           "a": "gemini",
           "b": "grok",
-          "diff": -0.07346369384287652,
+          "diff": -0.07103926473203512,
           "ci": [
-            -0.5669387856637285,
-            0.44446245999588524
+            -0.5890214232265266,
+            0.46626662980857453
           ],
           "winner": null
         },
         {
           "a": "gemini",
           "b": "crypto",
-          "diff": 0.13094986768049827,
+          "diff": 0.13334088071256628,
           "ci": [
-            -0.35330109762780076,
-            0.6340242364696502
+            -0.3494351916741884,
+            0.6489649255940693
           ],
           "winner": null
         },
         {
           "a": "gemini",
           "b": "tn",
-          "diff": -0.3518132685577932,
+          "diff": -0.34891644452185067,
           "ci": [
-            -0.845614414247529,
-            0.18011148729392606
+            -0.8380794973757687,
+            0.17075749650953687
           ],
           "winner": null
         },
         {
           "a": "grok",
           "b": "crypto",
-          "diff": 0.2044135615233748,
+          "diff": 0.2043801454446014,
           "ci": [
-            -0.022212942495896976,
-            0.42429322280123205
+            -0.016737677812617563,
+            0.4372466868353322
           ],
           "winner": null
         },
         {
           "a": "grok",
           "b": "tn",
-          "diff": -0.27834957471491667,
+          "diff": -0.2778771797898155,
           "ci": [
-            -0.5482655406777934,
-            -0.004234402861262837
+            -0.5543704103632024,
+            -0.005364317118971257
           ],
           "winner": "tn"
         },
         {
           "a": "crypto",
           "b": "tn",
-          "diff": -0.4827631362382915,
+          "diff": -0.48225732523441694,
           "ci": [
-            -0.7121644774423903,
-            -0.25665853937894784
+            -0.710079744344011,
+            -0.26028909139216555
           ],
           "winner": "tn"
         }
@@ -65721,39 +65801,39 @@
         "mesindeepseek": 0,
         "deepseek": 0,
         "grokberyl": 0,
-        "grok": 229,
-        "crypto": 943,
-        "tn": 299,
+        "grok": 230,
+        "crypto": 947,
+        "tn": 300,
         "tnv2": 0
       },
       "cells": [
         {
           "a": "grok",
           "b": "crypto",
-          "diff": 0.09395169232581602,
+          "diff": 0.09344824667212412,
           "ci": [
-            -0.17153273054813284,
-            0.361065545264666
+            -0.16884150934150768,
+            0.3555300713199141
           ],
           "winner": null
         },
         {
           "a": "grok",
           "b": "tn",
-          "diff": -0.42429511764857486,
+          "diff": -0.42375326213690767,
           "ci": [
-            -0.7295975065197537,
-            -0.13603064620127475
+            -0.7258859885065687,
+            -0.10676820327829142
           ],
           "winner": "tn"
         },
         {
           "a": "crypto",
           "b": "tn",
-          "diff": -0.5182468099743909,
+          "diff": -0.5172015088090318,
           "ci": [
-            -0.7713027451571002,
-            -0.26423276662993234
+            -0.7581767538445485,
+            -0.2650940418124192
           ],
           "winner": "tn"
         }
@@ -65762,62 +65842,6 @@
     }
   },
   "consensus": [
-    {
-      "symbol": "SOLUSDT",
-      "engines": 3,
-      "long": 2,
-      "short": 1,
-      "agreement": 0.6666666666666666,
-      "conflict": true,
-      "detail": [
-        {
-          "engine": "crypto",
-          "direction": "LONG",
-          "entry": 54.21,
-          "result": "PENDING"
-        },
-        {
-          "engine": "grok",
-          "direction": "SHORT",
-          "entry": 58.024,
-          "result": "SL"
-        },
-        {
-          "engine": "tn",
-          "direction": "LONG",
-          "entry": 54.21,
-          "result": "EXPIRED"
-        }
-      ]
-    },
-    {
-      "symbol": "AVAXUSDT",
-      "engines": 3,
-      "long": 3,
-      "short": 0,
-      "agreement": 1,
-      "conflict": false,
-      "detail": [
-        {
-          "engine": "crypto",
-          "direction": "LONG",
-          "entry": 5.474,
-          "result": "EXPIRED"
-        },
-        {
-          "engine": "grok",
-          "direction": "LONG",
-          "entry": 6.04805,
-          "result": "INVALID"
-        },
-        {
-          "engine": "tn",
-          "direction": "LONG",
-          "entry": 5.474,
-          "result": "EXPIRED"
-        }
-      ]
-    },
     {
       "symbol": "BTCUSDT",
       "engines": 3,
@@ -65905,16 +65929,16 @@
     {
       "symbol": "DOGEUSDT",
       "engines": 3,
-      "long": 2,
-      "short": 1,
-      "agreement": 0.6666666666666666,
-      "conflict": true,
+      "long": 3,
+      "short": 0,
+      "agreement": 1,
+      "conflict": false,
       "detail": [
         {
           "engine": "grok",
-          "direction": "SHORT",
-          "entry": 0.048255,
-          "result": "SL"
+          "direction": "LONG",
+          "entry": 0.050890000000000005,
+          "result": "INVALID"
         },
         {
           "engine": "crypto",
@@ -65931,7 +65955,35 @@
       ]
     },
     {
-      "symbol": "TAOUSDT",
+      "symbol": "AVAXUSDT",
+      "engines": 3,
+      "long": 3,
+      "short": 0,
+      "agreement": 1,
+      "conflict": false,
+      "detail": [
+        {
+          "engine": "grok",
+          "direction": "LONG",
+          "entry": 6.04785,
+          "result": "INVALID"
+        },
+        {
+          "engine": "crypto",
+          "direction": "LONG",
+          "entry": 5.474,
+          "result": "PENDING"
+        },
+        {
+          "engine": "tn",
+          "direction": "LONG",
+          "entry": 5.474,
+          "result": "EXPIRED"
+        }
+      ]
+    },
+    {
+      "symbol": "SOLUSDT",
       "engines": 3,
       "long": 2,
       "short": 1,
@@ -65939,10 +65991,38 @@
       "conflict": true,
       "detail": [
         {
+          "engine": "crypto",
+          "direction": "LONG",
+          "entry": 54.21,
+          "result": "PENDING"
+        },
+        {
           "engine": "grok",
           "direction": "SHORT",
-          "entry": 158.89499999999998,
+          "entry": 58.024,
           "result": "SL"
+        },
+        {
+          "engine": "tn",
+          "direction": "LONG",
+          "entry": 54.21,
+          "result": "EXPIRED"
+        }
+      ]
+    },
+    {
+      "symbol": "TAOUSDT",
+      "engines": 3,
+      "long": 3,
+      "short": 0,
+      "agreement": 1,
+      "conflict": false,
+      "detail": [
+        {
+          "engine": "grok",
+          "direction": "LONG",
+          "entry": 170.25115,
+          "result": "INVALID"
         },
         {
           "engine": "crypto",
@@ -65982,7 +66062,7 @@
           "engine": "grok",
           "direction": "SHORT",
           "entry": 0.7896,
-          "result": "PENDING"
+          "result": "SL"
         }
       ]
     },
@@ -66081,6 +66161,28 @@
       ]
     },
     {
+      "symbol": "UNIUSDT",
+      "engines": 2,
+      "long": 2,
+      "short": 0,
+      "agreement": 1,
+      "conflict": false,
+      "detail": [
+        {
+          "engine": "crypto",
+          "direction": "LONG",
+          "entry": 3.721,
+          "result": "EXPIRED"
+        },
+        {
+          "engine": "tn",
+          "direction": "LONG",
+          "entry": 3.724,
+          "result": "EXPIRED"
+        }
+      ]
+    },
+    {
       "symbol": "LTCUSDT",
       "engines": 2,
       "long": 2,
@@ -66098,28 +66200,6 @@
           "engine": "tn",
           "direction": "LONG",
           "entry": 38.99,
-          "result": "EXPIRED"
-        }
-      ]
-    },
-    {
-      "symbol": "ENAUSDT",
-      "engines": 2,
-      "long": 2,
-      "short": 0,
-      "agreement": 1,
-      "conflict": false,
-      "detail": [
-        {
-          "engine": "crypto",
-          "direction": "LONG",
-          "entry": 0.0974,
-          "result": "PENDING"
-        },
-        {
-          "engine": "tn",
-          "direction": "LONG",
-          "entry": 0.0974,
           "result": "EXPIRED"
         }
       ]
@@ -66147,28 +66227,6 @@
       ]
     },
     {
-      "symbol": "SUIUSDT",
-      "engines": 2,
-      "long": 2,
-      "short": 0,
-      "agreement": 1,
-      "conflict": false,
-      "detail": [
-        {
-          "engine": "crypto",
-          "direction": "LONG",
-          "entry": 0.527,
-          "result": "PENDING"
-        },
-        {
-          "engine": "tn",
-          "direction": "LONG",
-          "entry": 0.5275,
-          "result": "EXPIRED"
-        }
-      ]
-    },
-    {
       "symbol": "NEARUSDT",
       "engines": 2,
       "long": 2,
@@ -66191,72 +66249,6 @@
       ]
     },
     {
-      "symbol": "MSTRBUSDT",
-      "engines": 2,
-      "long": 2,
-      "short": 0,
-      "agreement": 1,
-      "conflict": false,
-      "detail": [
-        {
-          "engine": "crypto",
-          "direction": "LONG",
-          "entry": 57.55,
-          "result": "PENDING"
-        },
-        {
-          "engine": "tn",
-          "direction": "LONG",
-          "entry": 54.54,
-          "result": "EXPIRED"
-        }
-      ]
-    },
-    {
-      "symbol": "UNIUSDT",
-      "engines": 2,
-      "long": 2,
-      "short": 0,
-      "agreement": 1,
-      "conflict": false,
-      "detail": [
-        {
-          "engine": "crypto",
-          "direction": "LONG",
-          "entry": 3.721,
-          "result": "PENDING"
-        },
-        {
-          "engine": "tn",
-          "direction": "LONG",
-          "entry": 3.724,
-          "result": "EXPIRED"
-        }
-      ]
-    },
-    {
-      "symbol": "TRUMPUSDT",
-      "engines": 2,
-      "long": 2,
-      "short": 0,
-      "agreement": 1,
-      "conflict": false,
-      "detail": [
-        {
-          "engine": "crypto",
-          "direction": "LONG",
-          "entry": 0.721,
-          "result": "PENDING"
-        },
-        {
-          "engine": "tn",
-          "direction": "LONG",
-          "entry": 0.721,
-          "result": "EXPIRED"
-        }
-      ]
-    },
-    {
       "symbol": "CRCLBUSDT",
       "engines": 2,
       "long": 2,
@@ -66274,6 +66266,28 @@
           "engine": "tn",
           "direction": "LONG",
           "entry": 39.66,
+          "result": "EXPIRED"
+        }
+      ]
+    },
+    {
+      "symbol": "MSTRBUSDT",
+      "engines": 2,
+      "long": 2,
+      "short": 0,
+      "agreement": 1,
+      "conflict": false,
+      "detail": [
+        {
+          "engine": "crypto",
+          "direction": "LONG",
+          "entry": 57.55,
+          "result": "PENDING"
+        },
+        {
+          "engine": "tn",
+          "direction": "LONG",
+          "entry": 54.54,
           "result": "EXPIRED"
         }
       ]
@@ -66340,6 +66354,28 @@
           "engine": "tn",
           "direction": "LONG",
           "entry": 85.5,
+          "result": "EXPIRED"
+        }
+      ]
+    },
+    {
+      "symbol": "ENAUSDT",
+      "engines": 2,
+      "long": 2,
+      "short": 0,
+      "agreement": 1,
+      "conflict": false,
+      "detail": [
+        {
+          "engine": "crypto",
+          "direction": "LONG",
+          "entry": 0.0974,
+          "result": "EXPIRED"
+        },
+        {
+          "engine": "tn",
+          "direction": "LONG",
+          "entry": 0.0974,
           "result": "EXPIRED"
         }
       ]
@@ -66444,12 +66480,34 @@
           "engine": "crypto",
           "direction": "LONG",
           "entry": 0.00000345,
-          "result": "EXPIRED"
+          "result": "PENDING"
         },
         {
           "engine": "tn",
           "direction": "LONG",
           "entry": 0.00000345,
+          "result": "EXPIRED"
+        }
+      ]
+    },
+    {
+      "symbol": "SUIUSDT",
+      "engines": 2,
+      "long": 2,
+      "short": 0,
+      "agreement": 1,
+      "conflict": false,
+      "detail": [
+        {
+          "engine": "crypto",
+          "direction": "LONG",
+          "entry": 0.527,
+          "result": "PENDING"
+        },
+        {
+          "engine": "tn",
+          "direction": "LONG",
+          "entry": 0.5275,
           "result": "EXPIRED"
         }
       ]
@@ -66488,7 +66546,7 @@
           "engine": "crypto",
           "direction": "LONG",
           "entry": 123.3,
-          "result": "PENDING"
+          "result": "EXPIRED"
         },
         {
           "engine": "tn",
@@ -66539,6 +66597,28 @@
           "direction": "LONG",
           "entry": 6.858,
           "result": "EXPIRED"
+        }
+      ]
+    },
+    {
+      "symbol": "TRUMPUSDT",
+      "engines": 2,
+      "long": 2,
+      "short": 0,
+      "agreement": 1,
+      "conflict": false,
+      "detail": [
+        {
+          "engine": "tn",
+          "direction": "LONG",
+          "entry": 0.721,
+          "result": "EXPIRED"
+        },
+        {
+          "engine": "crypto",
+          "direction": "LONG",
+          "entry": 0.721,
+          "result": "PENDING"
         }
       ]
     },
@@ -66655,6 +66735,562 @@
   ],
   "setups": [
     {
+      "id": "crypto-1d1345d6be1b",
+      "engine": "crypto",
+      "analysisWib": "2026-12-19 18:23",
+      "analysisUtc": "2026-12-19T11:23:39.538Z",
+      "ticker": "MSTRB",
+      "direction": "LONG",
+      "entry": 57.55,
+      "entryRange": null,
+      "tp": [
+        69.845
+      ],
+      "sl": 51.276,
+      "rr": 1.96,
+      "reason": "Sweep Monday Low, lalu reclaim",
+      "timeframe": "4H",
+      "originalStatus": "Jauh",
+      "result": "PENDING",
+      "resultUtc": null,
+      "resultWib": null,
+      "resultTimeSource": null,
+      "r": null,
+      "notes": [
+        "Belum ada candle tertutup setelah waktu analisis."
+      ],
+      "reasonCode": "NO_CLOSED_CANDLES_YET",
+      "warnings": [],
+      "isPrimary": false,
+      "analysisTimeSource": "first_seen",
+      "sourceResult": null,
+      "priceDataError": null
+    },
+    {
+      "id": "crypto-b46e58c71342",
+      "engine": "crypto",
+      "analysisWib": "2026-12-19 18:23",
+      "analysisUtc": "2026-12-19T11:23:39.538Z",
+      "ticker": "NEAR",
+      "direction": "LONG",
+      "entry": 2.256,
+      "entryRange": null,
+      "tp": [
+        2.839
+      ],
+      "sl": 2.104,
+      "rr": 3.84,
+      "reason": "Sweep Monday Low, lalu reclaim",
+      "timeframe": "4H",
+      "originalStatus": "Jauh",
+      "result": "PENDING",
+      "resultUtc": null,
+      "resultWib": null,
+      "resultTimeSource": null,
+      "r": null,
+      "notes": [
+        "Belum ada candle tertutup setelah waktu analisis."
+      ],
+      "reasonCode": "NO_CLOSED_CANDLES_YET",
+      "warnings": [],
+      "isPrimary": false,
+      "analysisTimeSource": "first_seen",
+      "sourceResult": null,
+      "priceDataError": null
+    },
+    {
+      "id": "crypto-29ee191404d5",
+      "engine": "crypto",
+      "analysisWib": "2026-12-19 18:23",
+      "analysisUtc": "2026-12-19T11:23:39.538Z",
+      "ticker": "XAUT",
+      "direction": "LONG",
+      "entry": 3639,
+      "entryRange": null,
+      "tp": [
+        3700.4
+      ],
+      "sl": 3595.8,
+      "rr": 1.42,
+      "reason": "Sweep Monday Low, lalu reclaim",
+      "timeframe": "4H",
+      "originalStatus": "Aktif",
+      "result": "PENDING",
+      "resultUtc": null,
+      "resultWib": null,
+      "resultTimeSource": null,
+      "r": null,
+      "notes": [
+        "Belum ada candle tertutup setelah waktu analisis."
+      ],
+      "reasonCode": "NO_CLOSED_CANDLES_YET",
+      "warnings": [],
+      "isPrimary": false,
+      "analysisTimeSource": "first_seen",
+      "sourceResult": null,
+      "priceDataError": null
+    },
+    {
+      "id": "crypto-b38273dfecd5",
+      "engine": "crypto",
+      "analysisWib": "2026-12-19 18:23",
+      "analysisUtc": "2026-12-19T11:23:39.538Z",
+      "ticker": "MMT",
+      "direction": "LONG",
+      "entry": 0.105,
+      "entryRange": null,
+      "tp": [
+        0.12
+      ],
+      "sl": 0.094,
+      "rr": 1.36,
+      "reason": "Sweep Monday Low, lalu reclaim",
+      "timeframe": "4H",
+      "originalStatus": "Jauh",
+      "result": "PENDING",
+      "resultUtc": null,
+      "resultWib": null,
+      "resultTimeSource": null,
+      "r": null,
+      "notes": [
+        "Belum ada candle tertutup setelah waktu analisis."
+      ],
+      "reasonCode": "NO_CLOSED_CANDLES_YET",
+      "warnings": [],
+      "isPrimary": false,
+      "analysisTimeSource": "first_seen",
+      "sourceResult": null,
+      "priceDataError": null
+    },
+    {
+      "id": "crypto-ce849157c47d",
+      "engine": "crypto",
+      "analysisWib": "2026-12-19 18:23",
+      "analysisUtc": "2026-12-19T11:23:39.538Z",
+      "ticker": "PEPE",
+      "direction": "LONG",
+      "entry": 0.00000345,
+      "entryRange": null,
+      "tp": [
+        0.00000394
+      ],
+      "sl": 0.00000332,
+      "rr": 3.77,
+      "reason": "Sweep Monday Low, lalu reclaim",
+      "timeframe": "4H",
+      "originalStatus": "Jauh",
+      "result": "PENDING",
+      "resultUtc": null,
+      "resultWib": null,
+      "resultTimeSource": null,
+      "r": null,
+      "notes": [
+        "Belum ada candle tertutup setelah waktu analisis."
+      ],
+      "reasonCode": "NO_CLOSED_CANDLES_YET",
+      "warnings": [],
+      "isPrimary": false,
+      "analysisTimeSource": "first_seen",
+      "sourceResult": null,
+      "priceDataError": null
+    },
+    {
+      "id": "crypto-c9e8401c88b3",
+      "engine": "crypto",
+      "analysisWib": "2026-12-19 18:23",
+      "analysisUtc": "2026-12-19T11:23:39.538Z",
+      "ticker": "AVAX",
+      "direction": "LONG",
+      "entry": 5.474,
+      "entryRange": null,
+      "tp": [
+        5.857
+      ],
+      "sl": 5.378,
+      "rr": 3.99,
+      "reason": "Sweep Monday Low, lalu reclaim",
+      "timeframe": "4H",
+      "originalStatus": "Jauh",
+      "result": "PENDING",
+      "resultUtc": null,
+      "resultWib": null,
+      "resultTimeSource": null,
+      "r": null,
+      "notes": [
+        "Belum ada candle tertutup setelah waktu analisis."
+      ],
+      "reasonCode": "NO_CLOSED_CANDLES_YET",
+      "warnings": [],
+      "isPrimary": false,
+      "analysisTimeSource": "first_seen",
+      "sourceResult": null,
+      "priceDataError": null
+    },
+    {
+      "id": "crypto-19f86ef1d14c",
+      "engine": "crypto",
+      "analysisWib": "2026-12-19 18:23",
+      "analysisUtc": "2026-12-19T11:23:39.538Z",
+      "ticker": "ZEC",
+      "direction": "LONG",
+      "entry": 607.8,
+      "entryRange": null,
+      "tp": [
+        788.9
+      ],
+      "sl": 588.1,
+      "rr": 9.19,
+      "reason": "Sweep Monday Low, lalu reclaim",
+      "timeframe": "4H",
+      "originalStatus": "Jauh",
+      "result": "PENDING",
+      "resultUtc": null,
+      "resultWib": null,
+      "resultTimeSource": null,
+      "r": null,
+      "notes": [
+        "Belum ada candle tertutup setelah waktu analisis."
+      ],
+      "reasonCode": "NO_CLOSED_CANDLES_YET",
+      "warnings": [],
+      "isPrimary": true,
+      "analysisTimeSource": "first_seen",
+      "sourceResult": null,
+      "priceDataError": null
+    },
+    {
+      "id": "crypto-5fd471824b2e",
+      "engine": "crypto",
+      "analysisWib": "2026-12-19 18:23",
+      "analysisUtc": "2026-12-19T11:23:39.538Z",
+      "ticker": "LTC",
+      "direction": "LONG",
+      "entry": 38.99,
+      "entryRange": null,
+      "tp": [
+        44.61
+      ],
+      "sl": 38.165,
+      "rr": 6.81,
+      "reason": "Sweep Monday Low, lalu reclaim",
+      "timeframe": "4H",
+      "originalStatus": "Jauh",
+      "result": "PENDING",
+      "resultUtc": null,
+      "resultWib": null,
+      "resultTimeSource": null,
+      "r": null,
+      "notes": [
+        "Belum ada candle tertutup setelah waktu analisis."
+      ],
+      "reasonCode": "NO_CLOSED_CANDLES_YET",
+      "warnings": [],
+      "isPrimary": false,
+      "analysisTimeSource": "first_seen",
+      "sourceResult": null,
+      "priceDataError": null
+    },
+    {
+      "id": "crypto-e20e85aa1490",
+      "engine": "crypto",
+      "analysisWib": "2026-12-19 18:23",
+      "analysisUtc": "2026-12-19T11:23:39.538Z",
+      "ticker": "HYPE",
+      "direction": "LONG",
+      "entry": 60.21,
+      "entryRange": null,
+      "tp": [
+        63.425
+      ],
+      "sl": 58.745,
+      "rr": 2.19,
+      "reason": "Sweep Monday Low, lalu reclaim",
+      "timeframe": "4H",
+      "originalStatus": "Jauh",
+      "result": "PENDING",
+      "resultUtc": null,
+      "resultWib": null,
+      "resultTimeSource": null,
+      "r": null,
+      "notes": [
+        "Belum ada candle tertutup setelah waktu analisis."
+      ],
+      "reasonCode": "NO_CLOSED_CANDLES_YET",
+      "warnings": [],
+      "isPrimary": true,
+      "analysisTimeSource": "first_seen",
+      "sourceResult": null,
+      "priceDataError": null
+    },
+    {
+      "id": "crypto-5d57ce1c1265",
+      "engine": "crypto",
+      "analysisWib": "2026-12-19 18:23",
+      "analysisUtc": "2026-12-19T11:23:39.538Z",
+      "ticker": "CRCLB",
+      "direction": "LONG",
+      "entry": 42.58,
+      "entryRange": null,
+      "tp": [
+        45.8
+      ],
+      "sl": 39,
+      "rr": 0.9,
+      "reason": "Sweep Monday Low, lalu reclaim",
+      "timeframe": "4H",
+      "originalStatus": "Jauh",
+      "result": "PENDING",
+      "resultUtc": null,
+      "resultWib": null,
+      "resultTimeSource": null,
+      "r": null,
+      "notes": [
+        "Belum ada candle tertutup setelah waktu analisis."
+      ],
+      "reasonCode": "NO_CLOSED_CANDLES_YET",
+      "warnings": [],
+      "isPrimary": false,
+      "analysisTimeSource": "first_seen",
+      "sourceResult": null,
+      "priceDataError": null
+    },
+    {
+      "id": "crypto-ecd548a57eb2",
+      "engine": "crypto",
+      "analysisWib": "2026-12-19 18:23",
+      "analysisUtc": "2026-12-19T11:23:39.538Z",
+      "ticker": "ONDO",
+      "direction": "LONG",
+      "entry": 0.204,
+      "entryRange": null,
+      "tp": [
+        0.407
+      ],
+      "sl": 0.191,
+      "rr": 15.62,
+      "reason": "Three Tap: 2 sentuhan, lalu sweep dan reclaim",
+      "timeframe": "1D",
+      "originalStatus": "Jauh",
+      "result": "PENDING",
+      "resultUtc": null,
+      "resultWib": null,
+      "resultTimeSource": null,
+      "r": null,
+      "notes": [
+        "Belum ada candle tertutup setelah waktu analisis."
+      ],
+      "reasonCode": "NO_CLOSED_CANDLES_YET",
+      "warnings": [],
+      "isPrimary": true,
+      "analysisTimeSource": "first_seen",
+      "sourceResult": null,
+      "priceDataError": null
+    },
+    {
+      "id": "crypto-1e62e5dba782",
+      "engine": "crypto",
+      "analysisWib": "2026-12-19 18:23",
+      "analysisUtc": "2026-12-19T11:23:39.538Z",
+      "ticker": "SNDKB",
+      "direction": "SHORT",
+      "entry": 94.4,
+      "entryRange": null,
+      "tp": [
+        80.34
+      ],
+      "sl": 99.264,
+      "rr": 2.89,
+      "reason": "Sweep Monday High, lalu kembali masuk",
+      "timeframe": "4H",
+      "originalStatus": "Menunggu retest",
+      "result": "PENDING",
+      "resultUtc": null,
+      "resultWib": null,
+      "resultTimeSource": null,
+      "r": null,
+      "notes": [
+        "Belum ada candle tertutup setelah waktu analisis."
+      ],
+      "reasonCode": "NO_CLOSED_CANDLES_YET",
+      "warnings": [],
+      "isPrimary": false,
+      "analysisTimeSource": "first_seen",
+      "sourceResult": null,
+      "priceDataError": null
+    },
+    {
+      "id": "crypto-97f666382358",
+      "engine": "crypto",
+      "analysisWib": "2026-12-19 18:23",
+      "analysisUtc": "2026-12-19T11:23:39.538Z",
+      "ticker": "LISTA",
+      "direction": "LONG",
+      "entry": 0.0782,
+      "entryRange": null,
+      "tp": [
+        0.0876
+      ],
+      "sl": 0.0693,
+      "rr": 1.06,
+      "reason": "Sweep Monday Low, lalu reclaim",
+      "timeframe": "4H",
+      "originalStatus": "Jauh",
+      "result": "PENDING",
+      "resultUtc": null,
+      "resultWib": null,
+      "resultTimeSource": null,
+      "r": null,
+      "notes": [
+        "Belum ada candle tertutup setelah waktu analisis."
+      ],
+      "reasonCode": "NO_CLOSED_CANDLES_YET",
+      "warnings": [],
+      "isPrimary": false,
+      "analysisTimeSource": "first_seen",
+      "sourceResult": null,
+      "priceDataError": null
+    },
+    {
+      "id": "crypto-bbcb9150f8ee",
+      "engine": "crypto",
+      "analysisWib": "2026-12-19 18:23",
+      "analysisUtc": "2026-12-19T11:23:39.538Z",
+      "ticker": "SOXSB",
+      "direction": "LONG",
+      "entry": 32.53,
+      "entryRange": null,
+      "tp": [
+        45.7
+      ],
+      "sl": 30.952,
+      "rr": 8.35,
+      "reason": "Double Deviation: sweep ke-2 lebih dangkal, tekanan jual melemah",
+      "timeframe": "4H",
+      "originalStatus": "Aktif",
+      "result": "PENDING",
+      "resultUtc": null,
+      "resultWib": null,
+      "resultTimeSource": null,
+      "r": null,
+      "notes": [
+        "Belum ada candle tertutup setelah waktu analisis."
+      ],
+      "reasonCode": "NO_CLOSED_CANDLES_YET",
+      "warnings": [],
+      "isPrimary": false,
+      "analysisTimeSource": "first_seen",
+      "sourceResult": null,
+      "priceDataError": null
+    },
+    {
+      "id": "grok-b9a0facf1c2a",
+      "engine": "grok",
+      "analysisWib": "2026-12-19 18:23",
+      "analysisUtc": "2026-12-19T11:23:39.538Z",
+      "ticker": "TAO",
+      "direction": "LONG",
+      "entry": 170.25115,
+      "entryRange": [
+        167.2023,
+        173.3
+      ],
+      "tp": null,
+      "sl": 163.6077,
+      "rr": null,
+      "reason": "Sweep + reclaim di Demand / support.",
+      "timeframe": "4h",
+      "originalStatus": "SETUP",
+      "result": "INVALID",
+      "resultUtc": null,
+      "resultWib": null,
+      "resultTimeSource": null,
+      "r": null,
+      "notes": [
+        "Setup tidak valid: MISSING_TP_OR_SL"
+      ],
+      "reasonCode": "MISSING_TP_OR_SL",
+      "warnings": [
+        "NO_TARGET: sumber tidak memberi target; tidak bisa dievaluasi.",
+        "LEVELS_ROUNDED_BY_UI: harga dibulatkan oleh tampilan sumber."
+      ],
+      "isPrimary": true,
+      "analysisTimeSource": "first_seen",
+      "sourceResult": null,
+      "priceDataError": null
+    },
+    {
+      "id": "grok-669cdefd4ec4",
+      "engine": "grok",
+      "analysisWib": "2026-12-19 18:23",
+      "analysisUtc": "2026-12-19T11:23:39.538Z",
+      "ticker": "AVAX",
+      "direction": "LONG",
+      "entry": 6.04785,
+      "entryRange": [
+        5.9632,
+        6.1325
+      ],
+      "tp": null,
+      "sl": 5.9401,
+      "rr": null,
+      "reason": "Sweep + reclaim di Demand / support.",
+      "timeframe": "4h",
+      "originalStatus": "SETUP",
+      "result": "INVALID",
+      "resultUtc": null,
+      "resultWib": null,
+      "resultTimeSource": null,
+      "r": null,
+      "notes": [
+        "Setup tidak valid: MISSING_TP_OR_SL"
+      ],
+      "reasonCode": "MISSING_TP_OR_SL",
+      "warnings": [
+        "NO_TARGET: sumber tidak memberi target; tidak bisa dievaluasi.",
+        "LEVELS_ROUNDED_BY_UI: harga dibulatkan oleh tampilan sumber."
+      ],
+      "isPrimary": false,
+      "analysisTimeSource": "first_seen",
+      "sourceResult": null,
+      "priceDataError": null
+    },
+    {
+      "id": "grok-72c08eb40acf",
+      "engine": "grok",
+      "analysisWib": "2026-12-19 18:23",
+      "analysisUtc": "2026-12-19T11:23:39.538Z",
+      "ticker": "DOGE",
+      "direction": "LONG",
+      "entry": 0.050890000000000005,
+      "entryRange": [
+        0.05029,
+        0.05149
+      ],
+      "tp": null,
+      "sl": 0.04977,
+      "rr": null,
+      "reason": "Sweep + reclaim di Demand / support.",
+      "timeframe": "4h",
+      "originalStatus": "SETUP",
+      "result": "INVALID",
+      "resultUtc": null,
+      "resultWib": null,
+      "resultTimeSource": null,
+      "r": null,
+      "notes": [
+        "Setup tidak valid: MISSING_TP_OR_SL"
+      ],
+      "reasonCode": "MISSING_TP_OR_SL",
+      "warnings": [
+        "NO_TARGET: sumber tidak memberi target; tidak bisa dievaluasi.",
+        "LEVELS_ROUNDED_BY_UI: harga dibulatkan oleh tampilan sumber."
+      ],
+      "isPrimary": true,
+      "analysisTimeSource": "first_seen",
+      "sourceResult": null,
+      "priceDataError": null
+    },
+    {
       "id": "crypto-187bdcf703cd",
       "engine": "crypto",
       "analysisWib": "2026-12-19 12:33",
@@ -66677,9 +67313,9 @@
       "resultTimeSource": null,
       "r": null,
       "notes": [
-        "Belum ada candle tertutup setelah waktu analisis."
+        "Menunggu entry tersentuh."
       ],
-      "reasonCode": "NO_CLOSED_CANDLES_YET",
+      "reasonCode": "WAITING_ENTRY",
       "warnings": [],
       "isPrimary": false,
       "analysisTimeSource": "first_seen",
@@ -66709,9 +67345,9 @@
       "resultTimeSource": null,
       "r": null,
       "notes": [
-        "Belum ada candle tertutup setelah waktu analisis."
+        "Menunggu entry tersentuh."
       ],
-      "reasonCode": "NO_CLOSED_CANDLES_YET",
+      "reasonCode": "WAITING_ENTRY",
       "warnings": [],
       "isPrimary": true,
       "analysisTimeSource": "first_seen",
@@ -66735,15 +67371,15 @@
       "reason": "Sweep Monday Low, lalu reclaim",
       "timeframe": "4H",
       "originalStatus": "Jauh",
-      "result": "PENDING",
-      "resultUtc": null,
-      "resultWib": null,
-      "resultTimeSource": null,
+      "result": "EXPIRED",
+      "resultUtc": "2026-12-19T05:34:00.000Z",
+      "resultWib": "2026-12-19 12:34",
+      "resultTimeSource": "candle",
       "r": null,
       "notes": [
-        "Belum ada candle tertutup setelah waktu analisis."
+        "EXPIRED: TP_REACHED_BEFORE_ENTRY"
       ],
-      "reasonCode": "NO_CLOSED_CANDLES_YET",
+      "reasonCode": "TP_REACHED_BEFORE_ENTRY",
       "warnings": [],
       "isPrimary": false,
       "analysisTimeSource": "first_seen",
@@ -66767,15 +67403,15 @@
       "reason": "Sweep Monday Low, lalu reclaim",
       "timeframe": "4H",
       "originalStatus": "Jauh",
-      "result": "PENDING",
-      "resultUtc": null,
-      "resultWib": null,
-      "resultTimeSource": null,
+      "result": "EXPIRED",
+      "resultUtc": "2026-12-19T05:34:00.000Z",
+      "resultWib": "2026-12-19 12:34",
+      "resultTimeSource": "candle",
       "r": null,
       "notes": [
-        "Belum ada candle tertutup setelah waktu analisis."
+        "EXPIRED: TP_REACHED_BEFORE_ENTRY"
       ],
-      "reasonCode": "NO_CLOSED_CANDLES_YET",
+      "reasonCode": "TP_REACHED_BEFORE_ENTRY",
       "warnings": [],
       "isPrimary": false,
       "analysisTimeSource": "first_seen",
@@ -66799,15 +67435,15 @@
       "reason": "Sweep Monday Low, lalu reclaim",
       "timeframe": "4H",
       "originalStatus": "Jauh",
-      "result": "PENDING",
-      "resultUtc": null,
-      "resultWib": null,
-      "resultTimeSource": null,
+      "result": "EXPIRED",
+      "resultUtc": "2026-12-19T05:34:00.000Z",
+      "resultWib": "2026-12-19 12:34",
+      "resultTimeSource": "candle",
       "r": null,
       "notes": [
-        "Belum ada candle tertutup setelah waktu analisis."
+        "EXPIRED: TP_REACHED_BEFORE_ENTRY"
       ],
-      "reasonCode": "NO_CLOSED_CANDLES_YET",
+      "reasonCode": "TP_REACHED_BEFORE_ENTRY",
       "warnings": [],
       "isPrimary": false,
       "analysisTimeSource": "first_seen",
@@ -66831,15 +67467,15 @@
       "reason": "Sweep Monday Low, lalu reclaim",
       "timeframe": "4H",
       "originalStatus": "Jauh",
-      "result": "PENDING",
-      "resultUtc": null,
-      "resultWib": null,
-      "resultTimeSource": null,
+      "result": "EXPIRED",
+      "resultUtc": "2026-12-19T05:34:00.000Z",
+      "resultWib": "2026-12-19 12:34",
+      "resultTimeSource": "candle",
       "r": null,
       "notes": [
-        "Belum ada candle tertutup setelah waktu analisis."
+        "EXPIRED: TP_REACHED_BEFORE_ENTRY"
       ],
-      "reasonCode": "NO_CLOSED_CANDLES_YET",
+      "reasonCode": "TP_REACHED_BEFORE_ENTRY",
       "warnings": [],
       "isPrimary": false,
       "analysisTimeSource": "first_seen",
@@ -66869,9 +67505,9 @@
       "resultTimeSource": null,
       "r": null,
       "notes": [
-        "Belum ada candle tertutup setelah waktu analisis."
+        "Menunggu entry tersentuh."
       ],
-      "reasonCode": "NO_CLOSED_CANDLES_YET",
+      "reasonCode": "WAITING_ENTRY",
       "warnings": [],
       "isPrimary": false,
       "analysisTimeSource": "first_seen",
@@ -66895,15 +67531,15 @@
       "reason": "Sweep Monday Low, lalu reclaim",
       "timeframe": "4H",
       "originalStatus": "Jauh",
-      "result": "PENDING",
-      "resultUtc": null,
-      "resultWib": null,
-      "resultTimeSource": null,
+      "result": "EXPIRED",
+      "resultUtc": "2026-12-19T05:34:00.000Z",
+      "resultWib": "2026-12-19 12:34",
+      "resultTimeSource": "candle",
       "r": null,
       "notes": [
-        "Belum ada candle tertutup setelah waktu analisis."
+        "EXPIRED: TP_REACHED_BEFORE_ENTRY"
       ],
-      "reasonCode": "NO_CLOSED_CANDLES_YET",
+      "reasonCode": "TP_REACHED_BEFORE_ENTRY",
       "warnings": [],
       "isPrimary": false,
       "analysisTimeSource": "first_seen",
@@ -66933,9 +67569,9 @@
       "resultTimeSource": null,
       "r": null,
       "notes": [
-        "Belum ada candle tertutup setelah waktu analisis."
+        "Menunggu entry tersentuh."
       ],
-      "reasonCode": "NO_CLOSED_CANDLES_YET",
+      "reasonCode": "WAITING_ENTRY",
       "warnings": [],
       "isPrimary": false,
       "analysisTimeSource": "first_seen",
@@ -66959,15 +67595,15 @@
       "reason": "Sweep Monday Low, lalu reclaim",
       "timeframe": "4H",
       "originalStatus": "Jauh",
-      "result": "PENDING",
-      "resultUtc": null,
-      "resultWib": null,
-      "resultTimeSource": null,
+      "result": "EXPIRED",
+      "resultUtc": "2026-12-19T05:34:00.000Z",
+      "resultWib": "2026-12-19 12:34",
+      "resultTimeSource": "candle",
       "r": null,
       "notes": [
-        "Belum ada candle tertutup setelah waktu analisis."
+        "EXPIRED: TP_REACHED_BEFORE_ENTRY"
       ],
-      "reasonCode": "NO_CLOSED_CANDLES_YET",
+      "reasonCode": "TP_REACHED_BEFORE_ENTRY",
       "warnings": [],
       "isPrimary": false,
       "analysisTimeSource": "first_seen",
@@ -66997,9 +67633,9 @@
       "resultTimeSource": null,
       "r": null,
       "notes": [
-        "Belum ada candle tertutup setelah waktu analisis."
+        "Menunggu entry tersentuh."
       ],
-      "reasonCode": "NO_CLOSED_CANDLES_YET",
+      "reasonCode": "WAITING_ENTRY",
       "warnings": [],
       "isPrimary": true,
       "analysisTimeSource": "first_seen",
@@ -67029,9 +67665,9 @@
       "resultTimeSource": null,
       "r": null,
       "notes": [
-        "Belum ada candle tertutup setelah waktu analisis."
+        "Menunggu entry tersentuh."
       ],
-      "reasonCode": "NO_CLOSED_CANDLES_YET",
+      "reasonCode": "WAITING_ENTRY",
       "warnings": [],
       "isPrimary": true,
       "analysisTimeSource": "first_seen",
@@ -67055,15 +67691,15 @@
       "reason": "Sweep Monday Low, lalu reclaim",
       "timeframe": "4H",
       "originalStatus": "Jauh",
-      "result": "PENDING",
-      "resultUtc": null,
-      "resultWib": null,
-      "resultTimeSource": null,
+      "result": "EXPIRED",
+      "resultUtc": "2026-12-19T05:34:00.000Z",
+      "resultWib": "2026-12-19 12:34",
+      "resultTimeSource": "candle",
       "r": null,
       "notes": [
-        "Belum ada candle tertutup setelah waktu analisis."
+        "EXPIRED: TP_REACHED_BEFORE_ENTRY"
       ],
-      "reasonCode": "NO_CLOSED_CANDLES_YET",
+      "reasonCode": "TP_REACHED_BEFORE_ENTRY",
       "warnings": [],
       "isPrimary": false,
       "analysisTimeSource": "first_seen",
@@ -67093,9 +67729,9 @@
       "resultTimeSource": null,
       "r": null,
       "notes": [
-        "Belum ada candle tertutup setelah waktu analisis."
+        "Menunggu entry tersentuh."
       ],
-      "reasonCode": "NO_CLOSED_CANDLES_YET",
+      "reasonCode": "WAITING_ENTRY",
       "warnings": [],
       "isPrimary": true,
       "analysisTimeSource": "first_seen",
@@ -67125,9 +67761,9 @@
       "resultTimeSource": null,
       "r": null,
       "notes": [
-        "Belum ada candle tertutup setelah waktu analisis."
+        "Menunggu entry tersentuh."
       ],
-      "reasonCode": "NO_CLOSED_CANDLES_YET",
+      "reasonCode": "WAITING_ENTRY",
       "warnings": [],
       "isPrimary": true,
       "analysisTimeSource": "first_seen",
@@ -67157,9 +67793,9 @@
       "resultTimeSource": null,
       "r": null,
       "notes": [
-        "Belum ada candle tertutup setelah waktu analisis."
+        "Menunggu entry tersentuh."
       ],
-      "reasonCode": "NO_CLOSED_CANDLES_YET",
+      "reasonCode": "WAITING_ENTRY",
       "warnings": [],
       "isPrimary": true,
       "analysisTimeSource": "first_seen",
@@ -67189,9 +67825,9 @@
       "resultTimeSource": null,
       "r": null,
       "notes": [
-        "Belum ada candle tertutup setelah waktu analisis."
+        "Menunggu entry tersentuh."
       ],
-      "reasonCode": "NO_CLOSED_CANDLES_YET",
+      "reasonCode": "WAITING_ENTRY",
       "warnings": [],
       "isPrimary": true,
       "analysisTimeSource": "first_seen",
@@ -67221,9 +67857,9 @@
       "resultTimeSource": null,
       "r": null,
       "notes": [
-        "Belum ada candle tertutup setelah waktu analisis."
+        "Entry terpicu; menunggu TP/SL."
       ],
-      "reasonCode": "NO_CLOSED_CANDLES_YET",
+      "reasonCode": "IN_TRADE",
       "warnings": [],
       "isPrimary": true,
       "analysisTimeSource": "first_seen",
@@ -67322,15 +67958,16 @@
       "reason": "Break Monday High, deviation, lalu kembali masuk range.",
       "timeframe": "4h",
       "originalStatus": "SETUP",
-      "result": "PENDING",
-      "resultUtc": null,
-      "resultWib": null,
-      "resultTimeSource": null,
-      "r": null,
+      "result": "SL",
+      "resultUtc": "2026-12-19T07:49:00.000Z",
+      "resultWib": "2026-12-19 14:49",
+      "resultTimeSource": "candle",
+      "r": -1,
       "notes": [
-        "Belum ada candle tertutup setelah waktu analisis."
+        "SL tersentuh setelah entry terpicu; waktu dan harga diverifikasi menggunakan data candle.",
+        "Waktu = awal candle 1m tempat level pertama kali tersentuh. Harga eksekusi teoretis = level TP/SL; tanpa fee/slippage."
       ],
-      "reasonCode": "NO_CLOSED_CANDLES_YET",
+      "reasonCode": null,
       "warnings": [
         "LEVELS_ROUNDED_BY_UI: harga dibulatkan oleh tampilan sumber."
       ],
@@ -71042,15 +71679,16 @@
       "reason": "Sweep Monday High, lalu kembali masuk",
       "timeframe": "4H",
       "originalStatus": "Menunggu retest",
-      "result": "PENDING",
-      "resultUtc": null,
-      "resultWib": null,
-      "resultTimeSource": null,
-      "r": null,
+      "result": "SL",
+      "resultUtc": "2026-12-19T06:37:00.000Z",
+      "resultWib": "2026-12-19 13:37",
+      "resultTimeSource": "candle",
+      "r": -1,
       "notes": [
-        "Entry terpicu; menunggu TP/SL."
+        "SL tersentuh setelah entry terpicu; waktu dan harga diverifikasi menggunakan data candle.",
+        "Waktu = awal candle 1m tempat level pertama kali tersentuh. Harga eksekusi teoretis = level TP/SL; tanpa fee/slippage."
       ],
-      "reasonCode": "IN_TRADE",
+      "reasonCode": null,
       "warnings": [],
       "isPrimary": true,
       "analysisTimeSource": "first_seen",
@@ -75250,15 +75888,16 @@
       "reason": "Sweep Monday High, lalu kembali masuk",
       "timeframe": "4H",
       "originalStatus": "Menunggu retest",
-      "result": "PENDING",
-      "resultUtc": null,
-      "resultWib": null,
-      "resultTimeSource": null,
-      "r": null,
+      "result": "SL",
+      "resultUtc": "2026-12-19T06:37:00.000Z",
+      "resultWib": "2026-12-19 13:37",
+      "resultTimeSource": "candle",
+      "r": -1,
       "notes": [
-        "Entry terpicu; menunggu TP/SL."
+        "SL tersentuh setelah entry terpicu; waktu dan harga diverifikasi menggunakan data candle.",
+        "Waktu = awal candle 1m tempat level pertama kali tersentuh. Harga eksekusi teoretis = level TP/SL; tanpa fee/slippage."
       ],
-      "reasonCode": "IN_TRADE",
+      "reasonCode": null,
       "warnings": [],
       "isPrimary": false,
       "analysisTimeSource": "first_seen",
@@ -75798,15 +76437,16 @@
       "reason": "Sweep Monday High, lalu kembali masuk",
       "timeframe": "4H",
       "originalStatus": "Menunggu retest",
-      "result": "PENDING",
-      "resultUtc": null,
-      "resultWib": null,
-      "resultTimeSource": null,
-      "r": null,
+      "result": "SL",
+      "resultUtc": "2026-12-19T06:37:00.000Z",
+      "resultWib": "2026-12-19 13:37",
+      "resultTimeSource": "candle",
+      "r": -1,
       "notes": [
-        "Entry terpicu; menunggu TP/SL."
+        "SL tersentuh setelah entry terpicu; waktu dan harga diverifikasi menggunakan data candle.",
+        "Waktu = awal candle 1m tempat level pertama kali tersentuh. Harga eksekusi teoretis = level TP/SL; tanpa fee/slippage."
       ],
-      "reasonCode": "IN_TRADE",
+      "reasonCode": null,
       "warnings": [],
       "isPrimary": true,
       "analysisTimeSource": "first_seen",
@@ -76907,15 +77547,16 @@
       "reason": "sweep Monday High lalu reclaim, searah tren",
       "timeframe": null,
       "originalStatus": "menunggu",
-      "result": "PENDING",
-      "resultUtc": null,
-      "resultWib": null,
-      "resultTimeSource": null,
-      "r": null,
+      "result": "SL",
+      "resultUtc": "2026-12-19T06:36:00.000Z",
+      "resultWib": "2026-12-19 13:36",
+      "resultTimeSource": "candle",
+      "r": -1,
       "notes": [
-        "Entry terpicu; menunggu TP/SL."
+        "SL tersentuh setelah entry terpicu; waktu dan harga diverifikasi menggunakan data candle.",
+        "Waktu = awal candle 1m tempat level pertama kali tersentuh. Harga eksekusi teoretis = level TP/SL; tanpa fee/slippage."
       ],
-      "reasonCode": "IN_TRADE",
+      "reasonCode": null,
       "warnings": [],
       "isPrimary": true,
       "analysisTimeSource": "source",
@@ -91536,15 +92177,16 @@
       "reason": "Sweep Monday High, lalu kembali masuk",
       "timeframe": "4H",
       "originalStatus": "Aktif",
-      "result": "PENDING",
-      "resultUtc": null,
-      "resultWib": null,
-      "resultTimeSource": null,
-      "r": null,
+      "result": "SL",
+      "resultUtc": "2026-12-19T07:51:00.000Z",
+      "resultWib": "2026-12-19 14:51",
+      "resultTimeSource": "candle",
+      "r": -1,
       "notes": [
-        "Entry terpicu; menunggu TP/SL."
+        "SL tersentuh setelah entry terpicu; waktu dan harga diverifikasi menggunakan data candle.",
+        "Waktu = awal candle 1m tempat level pertama kali tersentuh. Harga eksekusi teoretis = level TP/SL; tanpa fee/slippage."
       ],
-      "reasonCode": "IN_TRADE",
+      "reasonCode": null,
       "warnings": [],
       "isPrimary": true,
       "analysisTimeSource": "first_seen",
@@ -133759,15 +134401,16 @@
       "reason": "Breakdown, retest gagal (failed reclaim)",
       "timeframe": "1D",
       "originalStatus": "Menunggu retest",
-      "result": "PENDING",
-      "resultUtc": null,
-      "resultWib": null,
-      "resultTimeSource": null,
-      "r": null,
+      "result": "SL",
+      "resultUtc": "2026-12-19T06:43:00.000Z",
+      "resultWib": "2026-12-19 13:43",
+      "resultTimeSource": "candle",
+      "r": -1,
       "notes": [
-        "Entry terpicu; menunggu TP/SL."
+        "SL tersentuh setelah entry terpicu; waktu dan harga diverifikasi menggunakan data candle.",
+        "Waktu = awal candle 1m tempat level pertama kali tersentuh. Harga eksekusi teoretis = level TP/SL; tanpa fee/slippage."
       ],
-      "reasonCode": "IN_TRADE",
+      "reasonCode": null,
       "warnings": [],
       "isPrimary": false,
       "analysisTimeSource": "first_seen",
@@ -134420,15 +135063,16 @@
       "reason": "Breakdown, retest gagal (failed reclaim)",
       "timeframe": "1D",
       "originalStatus": "Aktif",
-      "result": "PENDING",
-      "resultUtc": null,
-      "resultWib": null,
-      "resultTimeSource": null,
-      "r": null,
+      "result": "SL",
+      "resultUtc": "2026-12-19T06:43:00.000Z",
+      "resultWib": "2026-12-19 13:43",
+      "resultTimeSource": "candle",
+      "r": -1,
       "notes": [
-        "Entry terpicu; menunggu TP/SL."
+        "SL tersentuh setelah entry terpicu; waktu dan harga diverifikasi menggunakan data candle.",
+        "Waktu = awal candle 1m tempat level pertama kali tersentuh. Harga eksekusi teoretis = level TP/SL; tanpa fee/slippage."
       ],
-      "reasonCode": "IN_TRADE",
+      "reasonCode": null,
       "warnings": [],
       "isPrimary": true,
       "analysisTimeSource": "first_seen",
@@ -278625,6 +279269,114 @@
   "quality": {
     "invalid": [
       {
+        "id": "grok-b9a0facf1c2a",
+        "engine": "grok",
+        "analysisWib": "2026-12-19 18:23",
+        "analysisUtc": "2026-12-19T11:23:39.538Z",
+        "ticker": "TAO",
+        "direction": "LONG",
+        "entry": 170.25115,
+        "entryRange": [
+          167.2023,
+          173.3
+        ],
+        "tp": null,
+        "sl": 163.6077,
+        "rr": null,
+        "reason": "Sweep + reclaim di Demand / support.",
+        "timeframe": "4h",
+        "originalStatus": "SETUP",
+        "result": "INVALID",
+        "resultUtc": null,
+        "resultWib": null,
+        "resultTimeSource": null,
+        "r": null,
+        "notes": [
+          "Setup tidak valid: MISSING_TP_OR_SL"
+        ],
+        "reasonCode": "MISSING_TP_OR_SL",
+        "warnings": [
+          "NO_TARGET: sumber tidak memberi target; tidak bisa dievaluasi.",
+          "LEVELS_ROUNDED_BY_UI: harga dibulatkan oleh tampilan sumber."
+        ],
+        "isPrimary": true,
+        "analysisTimeSource": "first_seen",
+        "sourceResult": null,
+        "priceDataError": null
+      },
+      {
+        "id": "grok-669cdefd4ec4",
+        "engine": "grok",
+        "analysisWib": "2026-12-19 18:23",
+        "analysisUtc": "2026-12-19T11:23:39.538Z",
+        "ticker": "AVAX",
+        "direction": "LONG",
+        "entry": 6.04785,
+        "entryRange": [
+          5.9632,
+          6.1325
+        ],
+        "tp": null,
+        "sl": 5.9401,
+        "rr": null,
+        "reason": "Sweep + reclaim di Demand / support.",
+        "timeframe": "4h",
+        "originalStatus": "SETUP",
+        "result": "INVALID",
+        "resultUtc": null,
+        "resultWib": null,
+        "resultTimeSource": null,
+        "r": null,
+        "notes": [
+          "Setup tidak valid: MISSING_TP_OR_SL"
+        ],
+        "reasonCode": "MISSING_TP_OR_SL",
+        "warnings": [
+          "NO_TARGET: sumber tidak memberi target; tidak bisa dievaluasi.",
+          "LEVELS_ROUNDED_BY_UI: harga dibulatkan oleh tampilan sumber."
+        ],
+        "isPrimary": false,
+        "analysisTimeSource": "first_seen",
+        "sourceResult": null,
+        "priceDataError": null
+      },
+      {
+        "id": "grok-72c08eb40acf",
+        "engine": "grok",
+        "analysisWib": "2026-12-19 18:23",
+        "analysisUtc": "2026-12-19T11:23:39.538Z",
+        "ticker": "DOGE",
+        "direction": "LONG",
+        "entry": 0.050890000000000005,
+        "entryRange": [
+          0.05029,
+          0.05149
+        ],
+        "tp": null,
+        "sl": 0.04977,
+        "rr": null,
+        "reason": "Sweep + reclaim di Demand / support.",
+        "timeframe": "4h",
+        "originalStatus": "SETUP",
+        "result": "INVALID",
+        "resultUtc": null,
+        "resultWib": null,
+        "resultTimeSource": null,
+        "r": null,
+        "notes": [
+          "Setup tidak valid: MISSING_TP_OR_SL"
+        ],
+        "reasonCode": "MISSING_TP_OR_SL",
+        "warnings": [
+          "NO_TARGET: sumber tidak memberi target; tidak bisa dievaluasi.",
+          "LEVELS_ROUNDED_BY_UI: harga dibulatkan oleh tampilan sumber."
+        ],
+        "isPrimary": true,
+        "analysisTimeSource": "first_seen",
+        "sourceResult": null,
+        "priceDataError": null
+      },
+      {
         "id": "grok-60d6f9a38780",
         "engine": "grok",
         "analysisWib": "2026-12-19 12:33",
@@ -288511,6 +289263,114 @@
     "unverified": [],
     "withWarnings": [
       {
+        "id": "grok-b9a0facf1c2a",
+        "engine": "grok",
+        "analysisWib": "2026-12-19 18:23",
+        "analysisUtc": "2026-12-19T11:23:39.538Z",
+        "ticker": "TAO",
+        "direction": "LONG",
+        "entry": 170.25115,
+        "entryRange": [
+          167.2023,
+          173.3
+        ],
+        "tp": null,
+        "sl": 163.6077,
+        "rr": null,
+        "reason": "Sweep + reclaim di Demand / support.",
+        "timeframe": "4h",
+        "originalStatus": "SETUP",
+        "result": "INVALID",
+        "resultUtc": null,
+        "resultWib": null,
+        "resultTimeSource": null,
+        "r": null,
+        "notes": [
+          "Setup tidak valid: MISSING_TP_OR_SL"
+        ],
+        "reasonCode": "MISSING_TP_OR_SL",
+        "warnings": [
+          "NO_TARGET: sumber tidak memberi target; tidak bisa dievaluasi.",
+          "LEVELS_ROUNDED_BY_UI: harga dibulatkan oleh tampilan sumber."
+        ],
+        "isPrimary": true,
+        "analysisTimeSource": "first_seen",
+        "sourceResult": null,
+        "priceDataError": null
+      },
+      {
+        "id": "grok-669cdefd4ec4",
+        "engine": "grok",
+        "analysisWib": "2026-12-19 18:23",
+        "analysisUtc": "2026-12-19T11:23:39.538Z",
+        "ticker": "AVAX",
+        "direction": "LONG",
+        "entry": 6.04785,
+        "entryRange": [
+          5.9632,
+          6.1325
+        ],
+        "tp": null,
+        "sl": 5.9401,
+        "rr": null,
+        "reason": "Sweep + reclaim di Demand / support.",
+        "timeframe": "4h",
+        "originalStatus": "SETUP",
+        "result": "INVALID",
+        "resultUtc": null,
+        "resultWib": null,
+        "resultTimeSource": null,
+        "r": null,
+        "notes": [
+          "Setup tidak valid: MISSING_TP_OR_SL"
+        ],
+        "reasonCode": "MISSING_TP_OR_SL",
+        "warnings": [
+          "NO_TARGET: sumber tidak memberi target; tidak bisa dievaluasi.",
+          "LEVELS_ROUNDED_BY_UI: harga dibulatkan oleh tampilan sumber."
+        ],
+        "isPrimary": false,
+        "analysisTimeSource": "first_seen",
+        "sourceResult": null,
+        "priceDataError": null
+      },
+      {
+        "id": "grok-72c08eb40acf",
+        "engine": "grok",
+        "analysisWib": "2026-12-19 18:23",
+        "analysisUtc": "2026-12-19T11:23:39.538Z",
+        "ticker": "DOGE",
+        "direction": "LONG",
+        "entry": 0.050890000000000005,
+        "entryRange": [
+          0.05029,
+          0.05149
+        ],
+        "tp": null,
+        "sl": 0.04977,
+        "rr": null,
+        "reason": "Sweep + reclaim di Demand / support.",
+        "timeframe": "4h",
+        "originalStatus": "SETUP",
+        "result": "INVALID",
+        "resultUtc": null,
+        "resultWib": null,
+        "resultTimeSource": null,
+        "r": null,
+        "notes": [
+          "Setup tidak valid: MISSING_TP_OR_SL"
+        ],
+        "reasonCode": "MISSING_TP_OR_SL",
+        "warnings": [
+          "NO_TARGET: sumber tidak memberi target; tidak bisa dievaluasi.",
+          "LEVELS_ROUNDED_BY_UI: harga dibulatkan oleh tampilan sumber."
+        ],
+        "isPrimary": true,
+        "analysisTimeSource": "first_seen",
+        "sourceResult": null,
+        "priceDataError": null
+      },
+      {
         "id": "grok-60d6f9a38780",
         "engine": "grok",
         "analysisWib": "2026-12-19 12:33",
@@ -288602,15 +289462,16 @@
         "reason": "Break Monday High, deviation, lalu kembali masuk range.",
         "timeframe": "4h",
         "originalStatus": "SETUP",
-        "result": "PENDING",
-        "resultUtc": null,
-        "resultWib": null,
-        "resultTimeSource": null,
-        "r": null,
+        "result": "SL",
+        "resultUtc": "2026-12-19T07:49:00.000Z",
+        "resultWib": "2026-12-19 14:49",
+        "resultTimeSource": "candle",
+        "r": -1,
         "notes": [
-          "Belum ada candle tertutup setelah waktu analisis."
+          "SL tersentuh setelah entry terpicu; waktu dan harga diverifikasi menggunakan data candle.",
+          "Waktu = awal candle 1m tempat level pertama kali tersentuh. Harga eksekusi teoretis = level TP/SL; tanpa fee/slippage."
         ],
-        "reasonCode": "NO_CLOSED_CANDLES_YET",
+        "reasonCode": null,
         "warnings": [
           "LEVELS_ROUNDED_BY_UI: harga dibulatkan oleh tampilan sumber."
         ],
@@ -318636,6 +319497,394 @@
     ],
     "nearDuplicates": [
       {
+        "id": "crypto-1d1345d6be1b",
+        "engine": "crypto",
+        "analysisWib": "2026-12-19 18:23",
+        "analysisUtc": "2026-12-19T11:23:39.538Z",
+        "ticker": "MSTRB",
+        "direction": "LONG",
+        "entry": 57.55,
+        "entryRange": null,
+        "tp": [
+          69.845
+        ],
+        "sl": 51.276,
+        "rr": 1.96,
+        "reason": "Sweep Monday Low, lalu reclaim",
+        "timeframe": "4H",
+        "originalStatus": "Jauh",
+        "result": "PENDING",
+        "resultUtc": null,
+        "resultWib": null,
+        "resultTimeSource": null,
+        "r": null,
+        "notes": [
+          "Belum ada candle tertutup setelah waktu analisis."
+        ],
+        "reasonCode": "NO_CLOSED_CANDLES_YET",
+        "warnings": [],
+        "isPrimary": false,
+        "analysisTimeSource": "first_seen",
+        "sourceResult": null,
+        "priceDataError": null
+      },
+      {
+        "id": "crypto-b46e58c71342",
+        "engine": "crypto",
+        "analysisWib": "2026-12-19 18:23",
+        "analysisUtc": "2026-12-19T11:23:39.538Z",
+        "ticker": "NEAR",
+        "direction": "LONG",
+        "entry": 2.256,
+        "entryRange": null,
+        "tp": [
+          2.839
+        ],
+        "sl": 2.104,
+        "rr": 3.84,
+        "reason": "Sweep Monday Low, lalu reclaim",
+        "timeframe": "4H",
+        "originalStatus": "Jauh",
+        "result": "PENDING",
+        "resultUtc": null,
+        "resultWib": null,
+        "resultTimeSource": null,
+        "r": null,
+        "notes": [
+          "Belum ada candle tertutup setelah waktu analisis."
+        ],
+        "reasonCode": "NO_CLOSED_CANDLES_YET",
+        "warnings": [],
+        "isPrimary": false,
+        "analysisTimeSource": "first_seen",
+        "sourceResult": null,
+        "priceDataError": null
+      },
+      {
+        "id": "crypto-29ee191404d5",
+        "engine": "crypto",
+        "analysisWib": "2026-12-19 18:23",
+        "analysisUtc": "2026-12-19T11:23:39.538Z",
+        "ticker": "XAUT",
+        "direction": "LONG",
+        "entry": 3639,
+        "entryRange": null,
+        "tp": [
+          3700.4
+        ],
+        "sl": 3595.8,
+        "rr": 1.42,
+        "reason": "Sweep Monday Low, lalu reclaim",
+        "timeframe": "4H",
+        "originalStatus": "Aktif",
+        "result": "PENDING",
+        "resultUtc": null,
+        "resultWib": null,
+        "resultTimeSource": null,
+        "r": null,
+        "notes": [
+          "Belum ada candle tertutup setelah waktu analisis."
+        ],
+        "reasonCode": "NO_CLOSED_CANDLES_YET",
+        "warnings": [],
+        "isPrimary": false,
+        "analysisTimeSource": "first_seen",
+        "sourceResult": null,
+        "priceDataError": null
+      },
+      {
+        "id": "crypto-b38273dfecd5",
+        "engine": "crypto",
+        "analysisWib": "2026-12-19 18:23",
+        "analysisUtc": "2026-12-19T11:23:39.538Z",
+        "ticker": "MMT",
+        "direction": "LONG",
+        "entry": 0.105,
+        "entryRange": null,
+        "tp": [
+          0.12
+        ],
+        "sl": 0.094,
+        "rr": 1.36,
+        "reason": "Sweep Monday Low, lalu reclaim",
+        "timeframe": "4H",
+        "originalStatus": "Jauh",
+        "result": "PENDING",
+        "resultUtc": null,
+        "resultWib": null,
+        "resultTimeSource": null,
+        "r": null,
+        "notes": [
+          "Belum ada candle tertutup setelah waktu analisis."
+        ],
+        "reasonCode": "NO_CLOSED_CANDLES_YET",
+        "warnings": [],
+        "isPrimary": false,
+        "analysisTimeSource": "first_seen",
+        "sourceResult": null,
+        "priceDataError": null
+      },
+      {
+        "id": "crypto-ce849157c47d",
+        "engine": "crypto",
+        "analysisWib": "2026-12-19 18:23",
+        "analysisUtc": "2026-12-19T11:23:39.538Z",
+        "ticker": "PEPE",
+        "direction": "LONG",
+        "entry": 0.00000345,
+        "entryRange": null,
+        "tp": [
+          0.00000394
+        ],
+        "sl": 0.00000332,
+        "rr": 3.77,
+        "reason": "Sweep Monday Low, lalu reclaim",
+        "timeframe": "4H",
+        "originalStatus": "Jauh",
+        "result": "PENDING",
+        "resultUtc": null,
+        "resultWib": null,
+        "resultTimeSource": null,
+        "r": null,
+        "notes": [
+          "Belum ada candle tertutup setelah waktu analisis."
+        ],
+        "reasonCode": "NO_CLOSED_CANDLES_YET",
+        "warnings": [],
+        "isPrimary": false,
+        "analysisTimeSource": "first_seen",
+        "sourceResult": null,
+        "priceDataError": null
+      },
+      {
+        "id": "crypto-c9e8401c88b3",
+        "engine": "crypto",
+        "analysisWib": "2026-12-19 18:23",
+        "analysisUtc": "2026-12-19T11:23:39.538Z",
+        "ticker": "AVAX",
+        "direction": "LONG",
+        "entry": 5.474,
+        "entryRange": null,
+        "tp": [
+          5.857
+        ],
+        "sl": 5.378,
+        "rr": 3.99,
+        "reason": "Sweep Monday Low, lalu reclaim",
+        "timeframe": "4H",
+        "originalStatus": "Jauh",
+        "result": "PENDING",
+        "resultUtc": null,
+        "resultWib": null,
+        "resultTimeSource": null,
+        "r": null,
+        "notes": [
+          "Belum ada candle tertutup setelah waktu analisis."
+        ],
+        "reasonCode": "NO_CLOSED_CANDLES_YET",
+        "warnings": [],
+        "isPrimary": false,
+        "analysisTimeSource": "first_seen",
+        "sourceResult": null,
+        "priceDataError": null
+      },
+      {
+        "id": "crypto-5fd471824b2e",
+        "engine": "crypto",
+        "analysisWib": "2026-12-19 18:23",
+        "analysisUtc": "2026-12-19T11:23:39.538Z",
+        "ticker": "LTC",
+        "direction": "LONG",
+        "entry": 38.99,
+        "entryRange": null,
+        "tp": [
+          44.61
+        ],
+        "sl": 38.165,
+        "rr": 6.81,
+        "reason": "Sweep Monday Low, lalu reclaim",
+        "timeframe": "4H",
+        "originalStatus": "Jauh",
+        "result": "PENDING",
+        "resultUtc": null,
+        "resultWib": null,
+        "resultTimeSource": null,
+        "r": null,
+        "notes": [
+          "Belum ada candle tertutup setelah waktu analisis."
+        ],
+        "reasonCode": "NO_CLOSED_CANDLES_YET",
+        "warnings": [],
+        "isPrimary": false,
+        "analysisTimeSource": "first_seen",
+        "sourceResult": null,
+        "priceDataError": null
+      },
+      {
+        "id": "crypto-5d57ce1c1265",
+        "engine": "crypto",
+        "analysisWib": "2026-12-19 18:23",
+        "analysisUtc": "2026-12-19T11:23:39.538Z",
+        "ticker": "CRCLB",
+        "direction": "LONG",
+        "entry": 42.58,
+        "entryRange": null,
+        "tp": [
+          45.8
+        ],
+        "sl": 39,
+        "rr": 0.9,
+        "reason": "Sweep Monday Low, lalu reclaim",
+        "timeframe": "4H",
+        "originalStatus": "Jauh",
+        "result": "PENDING",
+        "resultUtc": null,
+        "resultWib": null,
+        "resultTimeSource": null,
+        "r": null,
+        "notes": [
+          "Belum ada candle tertutup setelah waktu analisis."
+        ],
+        "reasonCode": "NO_CLOSED_CANDLES_YET",
+        "warnings": [],
+        "isPrimary": false,
+        "analysisTimeSource": "first_seen",
+        "sourceResult": null,
+        "priceDataError": null
+      },
+      {
+        "id": "crypto-1e62e5dba782",
+        "engine": "crypto",
+        "analysisWib": "2026-12-19 18:23",
+        "analysisUtc": "2026-12-19T11:23:39.538Z",
+        "ticker": "SNDKB",
+        "direction": "SHORT",
+        "entry": 94.4,
+        "entryRange": null,
+        "tp": [
+          80.34
+        ],
+        "sl": 99.264,
+        "rr": 2.89,
+        "reason": "Sweep Monday High, lalu kembali masuk",
+        "timeframe": "4H",
+        "originalStatus": "Menunggu retest",
+        "result": "PENDING",
+        "resultUtc": null,
+        "resultWib": null,
+        "resultTimeSource": null,
+        "r": null,
+        "notes": [
+          "Belum ada candle tertutup setelah waktu analisis."
+        ],
+        "reasonCode": "NO_CLOSED_CANDLES_YET",
+        "warnings": [],
+        "isPrimary": false,
+        "analysisTimeSource": "first_seen",
+        "sourceResult": null,
+        "priceDataError": null
+      },
+      {
+        "id": "crypto-97f666382358",
+        "engine": "crypto",
+        "analysisWib": "2026-12-19 18:23",
+        "analysisUtc": "2026-12-19T11:23:39.538Z",
+        "ticker": "LISTA",
+        "direction": "LONG",
+        "entry": 0.0782,
+        "entryRange": null,
+        "tp": [
+          0.0876
+        ],
+        "sl": 0.0693,
+        "rr": 1.06,
+        "reason": "Sweep Monday Low, lalu reclaim",
+        "timeframe": "4H",
+        "originalStatus": "Jauh",
+        "result": "PENDING",
+        "resultUtc": null,
+        "resultWib": null,
+        "resultTimeSource": null,
+        "r": null,
+        "notes": [
+          "Belum ada candle tertutup setelah waktu analisis."
+        ],
+        "reasonCode": "NO_CLOSED_CANDLES_YET",
+        "warnings": [],
+        "isPrimary": false,
+        "analysisTimeSource": "first_seen",
+        "sourceResult": null,
+        "priceDataError": null
+      },
+      {
+        "id": "crypto-bbcb9150f8ee",
+        "engine": "crypto",
+        "analysisWib": "2026-12-19 18:23",
+        "analysisUtc": "2026-12-19T11:23:39.538Z",
+        "ticker": "SOXSB",
+        "direction": "LONG",
+        "entry": 32.53,
+        "entryRange": null,
+        "tp": [
+          45.7
+        ],
+        "sl": 30.952,
+        "rr": 8.35,
+        "reason": "Double Deviation: sweep ke-2 lebih dangkal, tekanan jual melemah",
+        "timeframe": "4H",
+        "originalStatus": "Aktif",
+        "result": "PENDING",
+        "resultUtc": null,
+        "resultWib": null,
+        "resultTimeSource": null,
+        "r": null,
+        "notes": [
+          "Belum ada candle tertutup setelah waktu analisis."
+        ],
+        "reasonCode": "NO_CLOSED_CANDLES_YET",
+        "warnings": [],
+        "isPrimary": false,
+        "analysisTimeSource": "first_seen",
+        "sourceResult": null,
+        "priceDataError": null
+      },
+      {
+        "id": "grok-669cdefd4ec4",
+        "engine": "grok",
+        "analysisWib": "2026-12-19 18:23",
+        "analysisUtc": "2026-12-19T11:23:39.538Z",
+        "ticker": "AVAX",
+        "direction": "LONG",
+        "entry": 6.04785,
+        "entryRange": [
+          5.9632,
+          6.1325
+        ],
+        "tp": null,
+        "sl": 5.9401,
+        "rr": null,
+        "reason": "Sweep + reclaim di Demand / support.",
+        "timeframe": "4h",
+        "originalStatus": "SETUP",
+        "result": "INVALID",
+        "resultUtc": null,
+        "resultWib": null,
+        "resultTimeSource": null,
+        "r": null,
+        "notes": [
+          "Setup tidak valid: MISSING_TP_OR_SL"
+        ],
+        "reasonCode": "MISSING_TP_OR_SL",
+        "warnings": [
+          "NO_TARGET: sumber tidak memberi target; tidak bisa dievaluasi.",
+          "LEVELS_ROUNDED_BY_UI: harga dibulatkan oleh tampilan sumber."
+        ],
+        "isPrimary": false,
+        "analysisTimeSource": "first_seen",
+        "sourceResult": null,
+        "priceDataError": null
+      },
+      {
         "id": "crypto-187bdcf703cd",
         "engine": "crypto",
         "analysisWib": "2026-12-19 12:33",
@@ -318658,9 +319907,9 @@
         "resultTimeSource": null,
         "r": null,
         "notes": [
-          "Belum ada candle tertutup setelah waktu analisis."
+          "Menunggu entry tersentuh."
         ],
-        "reasonCode": "NO_CLOSED_CANDLES_YET",
+        "reasonCode": "WAITING_ENTRY",
         "warnings": [],
         "isPrimary": false,
         "analysisTimeSource": "first_seen",
@@ -318684,15 +319933,15 @@
         "reason": "Sweep Monday Low, lalu reclaim",
         "timeframe": "4H",
         "originalStatus": "Jauh",
-        "result": "PENDING",
-        "resultUtc": null,
-        "resultWib": null,
-        "resultTimeSource": null,
+        "result": "EXPIRED",
+        "resultUtc": "2026-12-19T05:34:00.000Z",
+        "resultWib": "2026-12-19 12:34",
+        "resultTimeSource": "candle",
         "r": null,
         "notes": [
-          "Belum ada candle tertutup setelah waktu analisis."
+          "EXPIRED: TP_REACHED_BEFORE_ENTRY"
         ],
-        "reasonCode": "NO_CLOSED_CANDLES_YET",
+        "reasonCode": "TP_REACHED_BEFORE_ENTRY",
         "warnings": [],
         "isPrimary": false,
         "analysisTimeSource": "first_seen",
@@ -318716,15 +319965,15 @@
         "reason": "Sweep Monday Low, lalu reclaim",
         "timeframe": "4H",
         "originalStatus": "Jauh",
-        "result": "PENDING",
-        "resultUtc": null,
-        "resultWib": null,
-        "resultTimeSource": null,
+        "result": "EXPIRED",
+        "resultUtc": "2026-12-19T05:34:00.000Z",
+        "resultWib": "2026-12-19 12:34",
+        "resultTimeSource": "candle",
         "r": null,
         "notes": [
-          "Belum ada candle tertutup setelah waktu analisis."
+          "EXPIRED: TP_REACHED_BEFORE_ENTRY"
         ],
-        "reasonCode": "NO_CLOSED_CANDLES_YET",
+        "reasonCode": "TP_REACHED_BEFORE_ENTRY",
         "warnings": [],
         "isPrimary": false,
         "analysisTimeSource": "first_seen",
@@ -318748,15 +319997,15 @@
         "reason": "Sweep Monday Low, lalu reclaim",
         "timeframe": "4H",
         "originalStatus": "Jauh",
-        "result": "PENDING",
-        "resultUtc": null,
-        "resultWib": null,
-        "resultTimeSource": null,
+        "result": "EXPIRED",
+        "resultUtc": "2026-12-19T05:34:00.000Z",
+        "resultWib": "2026-12-19 12:34",
+        "resultTimeSource": "candle",
         "r": null,
         "notes": [
-          "Belum ada candle tertutup setelah waktu analisis."
+          "EXPIRED: TP_REACHED_BEFORE_ENTRY"
         ],
-        "reasonCode": "NO_CLOSED_CANDLES_YET",
+        "reasonCode": "TP_REACHED_BEFORE_ENTRY",
         "warnings": [],
         "isPrimary": false,
         "analysisTimeSource": "first_seen",
@@ -318780,15 +320029,15 @@
         "reason": "Sweep Monday Low, lalu reclaim",
         "timeframe": "4H",
         "originalStatus": "Jauh",
-        "result": "PENDING",
-        "resultUtc": null,
-        "resultWib": null,
-        "resultTimeSource": null,
+        "result": "EXPIRED",
+        "resultUtc": "2026-12-19T05:34:00.000Z",
+        "resultWib": "2026-12-19 12:34",
+        "resultTimeSource": "candle",
         "r": null,
         "notes": [
-          "Belum ada candle tertutup setelah waktu analisis."
+          "EXPIRED: TP_REACHED_BEFORE_ENTRY"
         ],
-        "reasonCode": "NO_CLOSED_CANDLES_YET",
+        "reasonCode": "TP_REACHED_BEFORE_ENTRY",
         "warnings": [],
         "isPrimary": false,
         "analysisTimeSource": "first_seen",
@@ -318818,9 +320067,9 @@
         "resultTimeSource": null,
         "r": null,
         "notes": [
-          "Belum ada candle tertutup setelah waktu analisis."
+          "Menunggu entry tersentuh."
         ],
-        "reasonCode": "NO_CLOSED_CANDLES_YET",
+        "reasonCode": "WAITING_ENTRY",
         "warnings": [],
         "isPrimary": false,
         "analysisTimeSource": "first_seen",
@@ -318844,15 +320093,15 @@
         "reason": "Sweep Monday Low, lalu reclaim",
         "timeframe": "4H",
         "originalStatus": "Jauh",
-        "result": "PENDING",
-        "resultUtc": null,
-        "resultWib": null,
-        "resultTimeSource": null,
+        "result": "EXPIRED",
+        "resultUtc": "2026-12-19T05:34:00.000Z",
+        "resultWib": "2026-12-19 12:34",
+        "resultTimeSource": "candle",
         "r": null,
         "notes": [
-          "Belum ada candle tertutup setelah waktu analisis."
+          "EXPIRED: TP_REACHED_BEFORE_ENTRY"
         ],
-        "reasonCode": "NO_CLOSED_CANDLES_YET",
+        "reasonCode": "TP_REACHED_BEFORE_ENTRY",
         "warnings": [],
         "isPrimary": false,
         "analysisTimeSource": "first_seen",
@@ -318882,9 +320131,9 @@
         "resultTimeSource": null,
         "r": null,
         "notes": [
-          "Belum ada candle tertutup setelah waktu analisis."
+          "Menunggu entry tersentuh."
         ],
-        "reasonCode": "NO_CLOSED_CANDLES_YET",
+        "reasonCode": "WAITING_ENTRY",
         "warnings": [],
         "isPrimary": false,
         "analysisTimeSource": "first_seen",
@@ -318908,15 +320157,15 @@
         "reason": "Sweep Monday Low, lalu reclaim",
         "timeframe": "4H",
         "originalStatus": "Jauh",
-        "result": "PENDING",
-        "resultUtc": null,
-        "resultWib": null,
-        "resultTimeSource": null,
+        "result": "EXPIRED",
+        "resultUtc": "2026-12-19T05:34:00.000Z",
+        "resultWib": "2026-12-19 12:34",
+        "resultTimeSource": "candle",
         "r": null,
         "notes": [
-          "Belum ada candle tertutup setelah waktu analisis."
+          "EXPIRED: TP_REACHED_BEFORE_ENTRY"
         ],
-        "reasonCode": "NO_CLOSED_CANDLES_YET",
+        "reasonCode": "TP_REACHED_BEFORE_ENTRY",
         "warnings": [],
         "isPrimary": false,
         "analysisTimeSource": "first_seen",
@@ -318940,15 +320189,15 @@
         "reason": "Sweep Monday Low, lalu reclaim",
         "timeframe": "4H",
         "originalStatus": "Jauh",
-        "result": "PENDING",
-        "resultUtc": null,
-        "resultWib": null,
-        "resultTimeSource": null,
+        "result": "EXPIRED",
+        "resultUtc": "2026-12-19T05:34:00.000Z",
+        "resultWib": "2026-12-19 12:34",
+        "resultTimeSource": "candle",
         "r": null,
         "notes": [
-          "Belum ada candle tertutup setelah waktu analisis."
+          "EXPIRED: TP_REACHED_BEFORE_ENTRY"
         ],
-        "reasonCode": "NO_CLOSED_CANDLES_YET",
+        "reasonCode": "TP_REACHED_BEFORE_ENTRY",
         "warnings": [],
         "isPrimary": false,
         "analysisTimeSource": "first_seen",
@@ -321861,15 +323110,16 @@
         "reason": "Sweep Monday High, lalu kembali masuk",
         "timeframe": "4H",
         "originalStatus": "Menunggu retest",
-        "result": "PENDING",
-        "resultUtc": null,
-        "resultWib": null,
-        "resultTimeSource": null,
-        "r": null,
+        "result": "SL",
+        "resultUtc": "2026-12-19T06:37:00.000Z",
+        "resultWib": "2026-12-19 13:37",
+        "resultTimeSource": "candle",
+        "r": -1,
         "notes": [
-          "Entry terpicu; menunggu TP/SL."
+          "SL tersentuh setelah entry terpicu; waktu dan harga diverifikasi menggunakan data candle.",
+          "Waktu = awal candle 1m tempat level pertama kali tersentuh. Harga eksekusi teoretis = level TP/SL; tanpa fee/slippage."
         ],
-        "reasonCode": "IN_TRADE",
+        "reasonCode": null,
         "warnings": [],
         "isPrimary": false,
         "analysisTimeSource": "first_seen",
@@ -339827,15 +341077,16 @@
         "reason": "Breakdown, retest gagal (failed reclaim)",
         "timeframe": "1D",
         "originalStatus": "Menunggu retest",
-        "result": "PENDING",
-        "resultUtc": null,
-        "resultWib": null,
-        "resultTimeSource": null,
-        "r": null,
+        "result": "SL",
+        "resultUtc": "2026-12-19T06:43:00.000Z",
+        "resultWib": "2026-12-19 13:43",
+        "resultTimeSource": "candle",
+        "r": -1,
         "notes": [
-          "Entry terpicu; menunggu TP/SL."
+          "SL tersentuh setelah entry terpicu; waktu dan harga diverifikasi menggunakan data candle.",
+          "Waktu = awal candle 1m tempat level pertama kali tersentuh. Harga eksekusi teoretis = level TP/SL; tanpa fee/slippage."
         ],
-        "reasonCode": "IN_TRADE",
+        "reasonCode": null,
         "warnings": [],
         "isPrimary": false,
         "analysisTimeSource": "first_seen",
@@ -404289,7 +405540,7 @@
   },
   "diagnostics": {
     "lastRun": {
-      "runAtUtc": "2026-12-19T05:33:53.597Z",
+      "runAtUtc": "2026-12-19T11:23:39.309Z",
       "engines": {
         "gemini": {
           "status": "OK",
@@ -404300,7 +405551,7 @@
           "warnings": [],
           "emptyKind": null,
           "httpStatus": 200,
-          "durationMs": 186,
+          "durationMs": 214,
           "forward": {
             "ready": false,
             "locked": true,
@@ -404328,7 +405579,7 @@
           ],
           "emptyKind": "NO_SETUPS",
           "httpStatus": 200,
-          "durationMs": 1248,
+          "durationMs": 1266,
           "forward": null,
           "trackingStarted": false
         },
@@ -404343,7 +405594,7 @@
           "warnings": [],
           "emptyKind": "ZERO_CARDS_UNCONFIRMED",
           "httpStatus": 200,
-          "durationMs": 119,
+          "durationMs": 191,
           "forward": null,
           "trackingStarted": false
         },
@@ -404356,7 +405607,7 @@
           "warnings": [],
           "emptyKind": null,
           "httpStatus": 200,
-          "durationMs": 161,
+          "durationMs": 209,
           "forward": {
             "ready": false,
             "locked": true,
@@ -404385,20 +405636,20 @@
           ],
           "emptyKind": "NEEDS_SELECTOR_VERIFICATION",
           "httpStatus": 200,
-          "durationMs": 15145,
+          "durationMs": 15250,
           "forward": null,
           "trackingStarted": false
         },
         "grok": {
           "status": "OK",
-          "cards": 13,
-          "parsed": 13,
+          "cards": 14,
+          "parsed": 14,
           "added": 3,
           "errors": [],
           "warnings": [],
           "emptyKind": null,
           "httpStatus": 200,
-          "durationMs": 9939,
+          "durationMs": 10117,
           "forward": null,
           "trackingStarted": false
         },
@@ -404406,12 +405657,12 @@
           "status": "OK",
           "cards": 34,
           "parsed": 34,
-          "added": 18,
+          "added": 14,
           "errors": [],
           "warnings": [],
           "emptyKind": null,
           "httpStatus": 200,
-          "durationMs": 8952,
+          "durationMs": 8617,
           "forward": null,
           "trackingStarted": false
         },
@@ -404419,12 +405670,12 @@
           "status": "OK",
           "cards": 1428,
           "parsed": 1428,
-          "added": 34,
+          "added": 0,
           "errors": [],
           "warnings": [],
           "emptyKind": null,
           "httpStatus": 200,
-          "durationMs": 304,
+          "durationMs": 423,
           "forward": {
             "ready": false,
             "locked": true,
@@ -404452,195 +405703,19 @@
           "warnings": [],
           "emptyKind": "FETCH_FAILED",
           "httpStatus": 404,
-          "durationMs": 7207,
+          "durationMs": 7236,
           "forward": null,
           "trackingStarted": false
         }
       },
       "evaluation": {
-        "checked": 286,
-        "changed": 72,
+        "checked": 231,
+        "changed": 18,
         "errors": []
       },
       "fatal": null
     },
     "runs": [
-      {
-        "runAtUtc": "2026-11-28T04:50:21.378Z",
-        "engines": {
-          "gemini": {
-            "status": "OK",
-            "cards": 118,
-            "parsed": 118,
-            "added": 0,
-            "errors": [],
-            "warnings": [],
-            "emptyKind": null,
-            "httpStatus": 200,
-            "durationMs": 135,
-            "forward": {
-              "ready": false,
-              "locked": true,
-              "counts": {
-                "tercatat_sesuai_protokol": 59,
-                "selesai": 35,
-                "menunggu": 24,
-                "terisi": 35,
-                "minggu_berbeda": 2,
-                "diabaikan_mesin_lain": 0,
-                "dilewati_dedupe": 44
-              },
-              "dibuat": "2026-10-20T00:03:25.001Z"
-            },
-            "trackingStarted": false
-          },
-          "chatgpt": {
-            "status": "OK_NO_SETUPS",
-            "cards": 0,
-            "parsed": 0,
-            "added": 0,
-            "errors": [],
-            "warnings": [
-              "FORWARD_REPORT_UNAVAILABLE: HTTP_404"
-            ],
-            "emptyKind": "NO_SETUPS",
-            "httpStatus": 200,
-            "durationMs": 1189,
-            "forward": null,
-            "trackingStarted": false
-          },
-          "mesindeepseek": {
-            "status": "ZERO_CARDS_UNCONFIRMED",
-            "cards": 0,
-            "parsed": 0,
-            "added": 0,
-            "errors": [
-              "NO_COIN_CARDS: struktur halaman berubah atau laporan kosong"
-            ],
-            "warnings": [],
-            "emptyKind": "ZERO_CARDS_UNCONFIRMED",
-            "httpStatus": 200,
-            "durationMs": 81,
-            "forward": null,
-            "trackingStarted": false
-          },
-          "deepseek": {
-            "status": "OK",
-            "cards": 2,
-            "parsed": 2,
-            "added": 0,
-            "errors": [],
-            "warnings": [],
-            "emptyKind": null,
-            "httpStatus": 200,
-            "durationMs": 150,
-            "forward": {
-              "ready": false,
-              "locked": true,
-              "counts": {
-                "tercatat_sesuai_protokol": 2,
-                "selesai": 0,
-                "menunggu": 2,
-                "terisi": 0,
-                "minggu_berbeda": 0,
-                "diabaikan_mesin_lain": 0,
-                "dilewati_dedupe": 0
-              },
-              "dibuat": "2026-10-20T12:59:42.163Z"
-            },
-            "trackingStarted": false
-          },
-          "grokberyl": {
-            "status": "NEEDS_SELECTOR_VERIFICATION",
-            "cards": 0,
-            "parsed": 0,
-            "added": 0,
-            "errors": [],
-            "warnings": [
-              "Tombol 'Pindai ulang' tidak ditemukan/tidak bisa diklik; mengandalkan pemindaian saat load.",
-              "Extractor belum tersedia untuk sumber ini."
-            ],
-            "emptyKind": "NEEDS_SELECTOR_VERIFICATION",
-            "httpStatus": 200,
-            "durationMs": 15041,
-            "forward": null,
-            "trackingStarted": false
-          },
-          "grok": {
-            "status": "OK",
-            "cards": 8,
-            "parsed": 8,
-            "added": 0,
-            "errors": [],
-            "warnings": [],
-            "emptyKind": null,
-            "httpStatus": 200,
-            "durationMs": 9614,
-            "forward": null,
-            "trackingStarted": false
-          },
-          "crypto": {
-            "status": "OK",
-            "cards": 30,
-            "parsed": 30,
-            "added": 27,
-            "errors": [],
-            "warnings": [],
-            "emptyKind": null,
-            "httpStatus": 200,
-            "durationMs": 8706,
-            "forward": null,
-            "trackingStarted": false
-          },
-          "tn": {
-            "status": "OK",
-            "cards": 957,
-            "parsed": 957,
-            "added": 31,
-            "errors": [],
-            "warnings": [],
-            "emptyKind": null,
-            "httpStatus": 200,
-            "durationMs": 124,
-            "forward": {
-              "ready": false,
-              "locked": true,
-              "counts": {
-                "tercatat_sesuai_protokol": 356,
-                "selesai": 302,
-                "menunggu": 54,
-                "terisi": 189,
-                "minggu_berbeda": 7,
-                "diabaikan_mesin_lain": 0,
-                "dilewati_dedupe": 586
-              },
-              "dibuat": "2026-11-28T02:51:04.915Z"
-            },
-            "trackingStarted": false
-          },
-          "tnv2": {
-            "status": "FAILED",
-            "cards": 0,
-            "parsed": 0,
-            "added": 0,
-            "errors": [
-              "JOURNAL_HTTP_404: HTTP_404"
-            ],
-            "warnings": [],
-            "emptyKind": "FETCH_FAILED",
-            "httpStatus": 404,
-            "durationMs": 7089,
-            "forward": null,
-            "trackingStarted": false
-          }
-        },
-        "evaluation": {
-          "checked": 342,
-          "changed": 21,
-          "errors": []
-        },
-        "fatal": null
-      },
       {
         "runAtUtc": "2026-11-28T13:50:09.234Z",
         "engines": {
@@ -413508,6 +414583,182 @@
         "evaluation": {
           "checked": 286,
           "changed": 72,
+          "errors": []
+        },
+        "fatal": null
+      },
+      {
+        "runAtUtc": "2026-12-19T11:23:39.309Z",
+        "engines": {
+          "gemini": {
+            "status": "OK",
+            "cards": 118,
+            "parsed": 118,
+            "added": 0,
+            "errors": [],
+            "warnings": [],
+            "emptyKind": null,
+            "httpStatus": 200,
+            "durationMs": 214,
+            "forward": {
+              "ready": false,
+              "locked": true,
+              "counts": {
+                "tercatat_sesuai_protokol": 59,
+                "selesai": 35,
+                "menunggu": 24,
+                "terisi": 35,
+                "minggu_berbeda": 2,
+                "diabaikan_mesin_lain": 0,
+                "dilewati_dedupe": 44
+              },
+              "dibuat": "2026-10-20T00:03:25.001Z"
+            },
+            "trackingStarted": false
+          },
+          "chatgpt": {
+            "status": "OK_NO_SETUPS",
+            "cards": 0,
+            "parsed": 0,
+            "added": 0,
+            "errors": [],
+            "warnings": [
+              "FORWARD_REPORT_UNAVAILABLE: HTTP_404"
+            ],
+            "emptyKind": "NO_SETUPS",
+            "httpStatus": 200,
+            "durationMs": 1266,
+            "forward": null,
+            "trackingStarted": false
+          },
+          "mesindeepseek": {
+            "status": "ZERO_CARDS_UNCONFIRMED",
+            "cards": 0,
+            "parsed": 0,
+            "added": 0,
+            "errors": [
+              "NO_COIN_CARDS: struktur halaman berubah atau laporan kosong"
+            ],
+            "warnings": [],
+            "emptyKind": "ZERO_CARDS_UNCONFIRMED",
+            "httpStatus": 200,
+            "durationMs": 191,
+            "forward": null,
+            "trackingStarted": false
+          },
+          "deepseek": {
+            "status": "OK",
+            "cards": 2,
+            "parsed": 2,
+            "added": 0,
+            "errors": [],
+            "warnings": [],
+            "emptyKind": null,
+            "httpStatus": 200,
+            "durationMs": 209,
+            "forward": {
+              "ready": false,
+              "locked": true,
+              "counts": {
+                "tercatat_sesuai_protokol": 2,
+                "selesai": 0,
+                "menunggu": 2,
+                "terisi": 0,
+                "minggu_berbeda": 0,
+                "diabaikan_mesin_lain": 0,
+                "dilewati_dedupe": 0
+              },
+              "dibuat": "2026-10-20T12:59:42.163Z"
+            },
+            "trackingStarted": false
+          },
+          "grokberyl": {
+            "status": "NEEDS_SELECTOR_VERIFICATION",
+            "cards": 0,
+            "parsed": 0,
+            "added": 0,
+            "errors": [],
+            "warnings": [
+              "Tombol 'Pindai ulang' tidak ditemukan/tidak bisa diklik; mengandalkan pemindaian saat load.",
+              "Extractor belum tersedia untuk sumber ini."
+            ],
+            "emptyKind": "NEEDS_SELECTOR_VERIFICATION",
+            "httpStatus": 200,
+            "durationMs": 15250,
+            "forward": null,
+            "trackingStarted": false
+          },
+          "grok": {
+            "status": "OK",
+            "cards": 14,
+            "parsed": 14,
+            "added": 3,
+            "errors": [],
+            "warnings": [],
+            "emptyKind": null,
+            "httpStatus": 200,
+            "durationMs": 10117,
+            "forward": null,
+            "trackingStarted": false
+          },
+          "crypto": {
+            "status": "OK",
+            "cards": 34,
+            "parsed": 34,
+            "added": 14,
+            "errors": [],
+            "warnings": [],
+            "emptyKind": null,
+            "httpStatus": 200,
+            "durationMs": 8617,
+            "forward": null,
+            "trackingStarted": false
+          },
+          "tn": {
+            "status": "OK",
+            "cards": 1428,
+            "parsed": 1428,
+            "added": 0,
+            "errors": [],
+            "warnings": [],
+            "emptyKind": null,
+            "httpStatus": 200,
+            "durationMs": 423,
+            "forward": {
+              "ready": false,
+              "locked": true,
+              "counts": {
+                "tercatat_sesuai_protokol": 524,
+                "selesai": 475,
+                "menunggu": 49,
+                "terisi": 290,
+                "minggu_berbeda": 10,
+                "diabaikan_mesin_lain": 0,
+                "dilewati_dedupe": 889
+              },
+              "dibuat": "2026-12-19T04:36:51.960Z"
+            },
+            "trackingStarted": false
+          },
+          "tnv2": {
+            "status": "FAILED",
+            "cards": 0,
+            "parsed": 0,
+            "added": 0,
+            "errors": [
+              "JOURNAL_HTTP_404: HTTP_404"
+            ],
+            "warnings": [],
+            "emptyKind": "FETCH_FAILED",
+            "httpStatus": 404,
+            "durationMs": 7236,
+            "forward": null,
+            "trackingStarted": false
+          }
+        },
+        "evaluation": {
+          "checked": 231,
+          "changed": 18,
           "errors": []
         },
         "fatal": null
