@@ -1,0 +1,131 @@
+{
+  "status": "OK",
+  "diagnostics": {
+    "httpStatus": 200,
+    "errors": [],
+    "warnings": [
+      "SOLUSDT: SHORT potensial — skor 95",
+      "XRPUSDT: SHORT potensial — skor 92",
+      "ADAUSDT: SHORT potensial — skor 93",
+      "DOGEUSDT: SHORT potensial — skor 95",
+      "AVAXUSDT: SHORT potensial — skor 90",
+      "TAOUSDT: SHORT potensial — skor 90"
+    ],
+    "durationMs": 6886,
+    "meta": {
+      "perPair": {
+        "BTCUSDT": 2,
+        "ETHUSDT": 2,
+        "BNBUSDT": 2,
+        "LINKUSDT": 2
+      },
+      "confirmedEmpty": false
+    }
+  },
+  "items": [
+    {
+      "direction": "LONG",
+      "score": 95,
+      "reason": "Sweep Monday Low lalu reclaim ke dalam range.",
+      "entryLow": 44673.05,
+      "entryHigh": 44942.99,
+      "sl": 43730.16,
+      "tp": 46472.66,
+      "symbol": "BTC/USDT",
+      "interval": "4h",
+      "status": "SETUP",
+      "roundedByUi": true
+    },
+    {
+      "direction": "SHORT",
+      "score": 88,
+      "reason": "Break Monday High, deviation, lalu kembali masuk range.",
+      "entryLow": 46202.72,
+      "entryHigh": 46472.66,
+      "sl": 47052.92,
+      "tp": 44673.05,
+      "symbol": "BTC/USDT",
+      "interval": "4h",
+      "status": "SETUP",
+      "roundedByUi": true
+    },
+    {
+      "direction": "LONG",
+      "score": 100,
+      "reason": "Sweep Monday Low lalu reclaim ke dalam range.",
+      "entryLow": 1470,
+      "entryHigh": 1480.92,
+      "sl": 1416.69,
+      "tp": 1542.78,
+      "symbol": "ETH/USDT",
+      "interval": "4h",
+      "status": "SETUP",
+      "roundedByUi": true
+    },
+    {
+      "direction": "SHORT",
+      "score": 88,
+      "reason": "Break Monday High, deviation, lalu kembali masuk range.",
+      "entryLow": 1531.86,
+      "entryHigh": 1542.78,
+      "sl": 1562.25,
+      "tp": 1470,
+      "symbol": "ETH/USDT",
+      "interval": "4h",
+      "status": "SETUP",
+      "roundedByUi": true
+    },
+    {
+      "direction": "LONG",
+      "score": 95,
+      "reason": "Sweep Monday Low lalu reclaim ke dalam range.",
+      "entryLow": 436.4,
+      "entryHigh": 438.68,
+      "sl": 427.2438,
+      "tp": 451.6,
+      "symbol": "BNB/USDT",
+      "interval": "4h",
+      "status": "SETUP",
+      "roundedByUi": true
+    },
+    {
+      "direction": "SHORT",
+      "score": 85,
+      "reason": "Break Monday High, deviation, lalu kembali masuk range.",
+      "entryLow": 449.32,
+      "entryHigh": 451.6,
+      "sl": 455.5092,
+      "tp": 436.4,
+      "symbol": "BNB/USDT",
+      "interval": "4h",
+      "status": "SETUP",
+      "roundedByUi": true
+    },
+    {
+      "direction": "LONG",
+      "score": 97,
+      "reason": "Sweep Monday Low lalu reclaim ke dalam range.",
+      "entryLow": 7.634,
+      "entryHigh": 7.6721,
+      "sl": 7.4591,
+      "tp": 7.888,
+      "symbol": "LINK/USDT",
+      "interval": "4h",
+      "status": "SETUP",
+      "roundedByUi": true
+    },
+    {
+      "direction": "SHORT",
+      "score": 90,
+      "reason": "Break Monday High, deviation, lalu kembali masuk range.",
+      "entryLow": 7.8499,
+      "entryHigh": 7.888,
+      "sl": 8.007,
+      "tp": 7.634,
+      "symbol": "LINK/USDT",
+      "interval": "4h",
+      "status": "SETUP",
+      "roundedByUi": true
+    }
+  ]
+}
