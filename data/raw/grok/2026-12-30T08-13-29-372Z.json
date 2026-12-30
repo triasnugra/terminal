@@ -1,0 +1,170 @@
+{
+  "status": "OK",
+  "diagnostics": {
+    "httpStatus": 200,
+    "errors": [],
+    "warnings": [
+      "SOLUSDT: SHORT potensial — skor 83",
+      "XRPUSDT: SHORT potensial — skor 95",
+      "DOGEUSDT: SHORT potensial — skor 91",
+      "TAOUSDT: SHORT potensial — skor 100"
+    ],
+    "durationMs": 8237,
+    "meta": {
+      "perPair": {
+        "BTCUSDT": 2,
+        "ETHUSDT": 2,
+        "BNBUSDT": 1,
+        "ADAUSDT": 2,
+        "AVAXUSDT": 2,
+        "LINKUSDT": 2
+      },
+      "confirmedEmpty": false
+    }
+  },
+  "items": [
+    {
+      "direction": "SHORT",
+      "score": 94,
+      "reason": "Break Monday High, deviation, lalu kembali masuk range.",
+      "entryLow": 49177.48,
+      "entryHigh": 49442.39,
+      "sl": 50417.88,
+      "tp": 47676.34,
+      "symbol": "BTC/USDT",
+      "interval": "4h",
+      "status": "SETUP",
+      "roundedByUi": true
+    },
+    {
+      "direction": "LONG",
+      "score": 89,
+      "reason": "Sweep Monday Low lalu reclaim ke dalam range.",
+      "entryLow": 47676.34,
+      "entryHigh": 47941.25,
+      "sl": 47038.51,
+      "tp": 49442.39,
+      "symbol": "BTC/USDT",
+      "interval": "4h",
+      "status": "SETUP",
+      "roundedByUi": true
+    },
+    {
+      "direction": "LONG",
+      "score": 85,
+      "reason": "Sweep Monday Low lalu reclaim ke dalam range.",
+      "entryLow": 1521.8,
+      "entryHigh": 1531.11,
+      "sl": 1509.05,
+      "tp": 1583.89,
+      "symbol": "ETH/USDT",
+      "interval": "4h",
+      "status": "SETUP",
+      "roundedByUi": true
+    },
+    {
+      "direction": "SHORT",
+      "score": 81,
+      "reason": "Break Monday High, deviation, lalu kembali masuk range.",
+      "entryLow": 1574.58,
+      "entryHigh": 1583.89,
+      "sl": 1589.66,
+      "tp": 1521.8,
+      "symbol": "ETH/USDT",
+      "interval": "4h",
+      "status": "SETUP",
+      "roundedByUi": true
+    },
+    {
+      "direction": "SHORT",
+      "score": 89,
+      "reason": "Break Monday High, deviation, lalu kembali masuk range.",
+      "entryLow": 464.095,
+      "entryHigh": 466.3,
+      "sl": 472.6434,
+      "tp": 451.6,
+      "symbol": "BNB/USDT",
+      "interval": "4h",
+      "status": "SETUP",
+      "roundedByUi": true
+    },
+    {
+      "direction": "LONG",
+      "score": 83,
+      "reason": "Sweep Monday Low lalu reclaim ke dalam range.",
+      "entryLow": 0.1214,
+      "entryHigh": 0.1219,
+      "sl": 0.1208,
+      "tp": 0.1245,
+      "symbol": "ADA/USDT",
+      "interval": "4h",
+      "status": "SETUP",
+      "roundedByUi": true
+    },
+    {
+      "direction": "SHORT",
+      "score": 83,
+      "reason": "Break Monday High, deviation, lalu kembali masuk range.",
+      "entryLow": 0.124,
+      "entryHigh": 0.1245,
+      "sl": 0.1251,
+      "tp": 0.1214,
+      "symbol": "ADA/USDT",
+      "interval": "4h",
+      "status": "SETUP",
+      "roundedByUi": true
+    },
+    {
+      "direction": "SHORT",
+      "score": 93,
+      "reason": "Break Monday High, deviation, lalu kembali masuk range.",
+      "entryLow": 5.6949,
+      "entryHigh": 5.728,
+      "sl": 5.8336,
+      "tp": 5.507,
+      "symbol": "AVAX/USDT",
+      "interval": "4h",
+      "status": "SETUP",
+      "roundedByUi": true
+    },
+    {
+      "direction": "LONG",
+      "score": 86,
+      "reason": "Sweep Monday Low lalu reclaim ke dalam range.",
+      "entryLow": 5.507,
+      "entryHigh": 5.5402,
+      "sl": 5.4531,
+      "tp": 5.728,
+      "symbol": "AVAX/USDT",
+      "interval": "4h",
+      "status": "SETUP",
+      "roundedByUi": true
+    },
+    {
+      "direction": "LONG",
+      "score": 87,
+      "reason": "Sweep Monday Low lalu reclaim ke dalam range.",
+      "entryLow": 7.4,
+      "entryHigh": 7.4497,
+      "sl": 7.3163,
+      "tp": 7.731,
+      "symbol": "LINK/USDT",
+      "interval": "4h",
+      "status": "SETUP",
+      "roundedByUi": true
+    },
+    {
+      "direction": "SHORT",
+      "score": 84,
+      "reason": "Break Monday High, deviation, lalu kembali masuk range.",
+      "entryLow": 7.6814,
+      "entryHigh": 7.731,
+      "sl": 7.7815,
+      "tp": 7.4,
+      "symbol": "LINK/USDT",
+      "interval": "4h",
+      "status": "SETUP",
+      "roundedByUi": true
+    }
+  ]
+}
