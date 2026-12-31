@@ -1,0 +1,92 @@
+{
+  "status": "OK",
+  "diagnostics": {
+    "httpStatus": 200,
+    "errors": [],
+    "warnings": [
+      "BTCUSDT: SHORT potensial — skor 85",
+      "SOLUSDT: SHORT potensial — skor 84",
+      "XRPUSDT: SHORT potensial — skor 95",
+      "DOGEUSDT: SHORT potensial — skor 91",
+      "LINKUSDT: SHORT potensial — skor 88",
+      "TAOUSDT: SHORT potensial — skor 100"
+    ],
+    "durationMs": 7383,
+    "meta": {
+      "perPair": {
+        "ETHUSDT": 1,
+        "BNBUSDT": 1,
+        "ADAUSDT": 1,
+        "AVAXUSDT": 2
+      },
+      "confirmedEmpty": false
+    }
+  },
+  "items": [
+    {
+      "direction": "LONG",
+      "score": 77,
+      "reason": "Sweep + reclaim di Demand / support.",
+      "entryLow": 1576.06,
+      "entryHigh": 1607.85,
+      "sl": 1551.38,
+      "tp": null,
+      "symbol": "ETH/USDT",
+      "interval": "4h",
+      "status": "SETUP",
+      "roundedByUi": true
+    },
+    {
+      "direction": "SHORT",
+      "score": 97,
+      "reason": "Break Monday High, deviation, lalu kembali masuk range.",
+      "entryLow": 464.095,
+      "entryHigh": 466.3,
+      "sl": 477.0522,
+      "tp": 451.6,
+      "symbol": "BNB/USDT",
+      "interval": "4h",
+      "status": "SETUP",
+      "roundedByUi": true
+    },
+    {
+      "direction": "LONG",
+      "score": 83,
+      "reason": "Sweep Monday Low lalu reclaim ke dalam range.",
+      "entryLow": 0.1214,
+      "entryHigh": 0.1219,
+      "sl": 0.1208,
+      "tp": 0.1245,
+      "symbol": "ADA/USDT",
+      "interval": "4h",
+      "status": "SETUP",
+      "roundedByUi": true
+    },
+    {
+      "direction": "LONG",
+      "score": 85,
+      "reason": "Sweep Monday Low lalu reclaim ke dalam range.",
+      "entryLow": 5.507,
+      "entryHigh": 5.5402,
+      "sl": 5.464,
+      "tp": 5.728,
+      "symbol": "AVAX/USDT",
+      "interval": "4h",
+      "status": "SETUP",
+      "roundedByUi": true
+    },
+    {
+      "direction": "SHORT",
+      "score": 83,
+      "reason": "Break Monday High, deviation, lalu kembali masuk range.",
+      "entryLow": 5.6949,
+      "entryHigh": 5.728,
+      "sl": 5.7605,
+      "tp": 5.507,
+      "symbol": "AVAX/USDT",
+      "interval": "4h",
+      "status": "SETUP",
+      "roundedByUi": true
+    }
+  ]
+}
