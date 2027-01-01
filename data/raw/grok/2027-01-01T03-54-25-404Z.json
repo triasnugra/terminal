@@ -1,0 +1,40 @@
+{
+  "status": "OK",
+  "diagnostics": {
+    "httpStatus": 200,
+    "errors": [],
+    "warnings": [
+      "BTCUSDT: SHORT potensial — skor 81",
+      "SOLUSDT: SHORT potensial — skor 84",
+      "BNBUSDT: SHORT potensial — skor 97",
+      "XRPUSDT: SHORT potensial — skor 95",
+      "ADAUSDT: SHORT potensial — skor 86",
+      "DOGEUSDT: SHORT potensial — skor 91",
+      "AVAXUSDT: SHORT potensial — skor 83",
+      "LINKUSDT: SHORT potensial — skor 88",
+      "TAOUSDT: SHORT potensial — skor 100"
+    ],
+    "durationMs": 5477,
+    "meta": {
+      "perPair": {
+        "ETHUSDT": 1
+      },
+      "confirmedEmpty": false
+    }
+  },
+  "items": [
+    {
+      "direction": "LONG",
+      "score": 77,
+      "reason": "Sweep + reclaim di Demand / support.",
+      "entryLow": 1577.43,
+      "entryHigh": 1607.85,
+      "sl": 1551.38,
+      "tp": null,
+      "symbol": "ETH/USDT",
+      "interval": "4h",
+      "status": "SETUP",
+      "roundedByUi": true
+    }
+  ]
+}
