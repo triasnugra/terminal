@@ -1,0 +1,40 @@
+{
+  "status": "OK",
+  "diagnostics": {
+    "httpStatus": 200,
+    "errors": [],
+    "warnings": [
+      "BTCUSDT: SHORT potensial — skor 83",
+      "SOLUSDT: SHORT potensial — skor 88",
+      "BNBUSDT: SHORT potensial — skor 97",
+      "XRPUSDT: SHORT potensial — skor 95",
+      "ADAUSDT: SHORT potensial — skor 100",
+      "DOGEUSDT: SHORT potensial — skor 91",
+      "AVAXUSDT: SHORT potensial — skor 83",
+      "LINKUSDT: SHORT potensial — skor 88",
+      "TAOUSDT: SHORT potensial — skor 100"
+    ],
+    "durationMs": 5783,
+    "meta": {
+      "perPair": {
+        "ETHUSDT": 1
+      },
+      "confirmedEmpty": false
+    }
+  },
+  "items": [
+    {
+      "direction": "SHORT",
+      "score": 95,
+      "reason": "Break Monday High, deviation, lalu kembali masuk range.",
+      "entryLow": 1574.58,
+      "entryHigh": 1583.89,
+      "sl": 1616.99,
+      "tp": 1521.8,
+      "symbol": "ETH/USDT",
+      "interval": "4h",
+      "status": "SETUP",
+      "roundedByUi": true
+    }
+  ]
+}
